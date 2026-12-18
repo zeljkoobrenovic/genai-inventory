@@ -1,0 +1,21 @@
+docs/index.html
+  s_12987f4b2427ad::t_3cf72ca2ab6b64 359-360
+templates/template.html
+  s_12987f4b2427ad::t_8c743313f0ca62 359-360
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "281d2f38c8d72cb1974884a62aca83e9ff65b6c2",
+  "prompts": {},
+  "sessions": {
+    "s_12987f4b2427ad": {
+      "agent_id": {
+        "tool": "codex",
+        "id": "01a2881b-ff4e-73f2-a35a-8e3af4f90f46",
+        "model": "gpt-6-astra"
+      },
+      "human_author": "Zeljko Obrenovic <zeljkoobrenovic@yahoo.com>"
+    }
+  }
+}
