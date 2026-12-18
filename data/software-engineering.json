@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-10-10",
+    "updated_at": "2026-12-18",
     "scope": "software_engineering_sdlc_support",
     "description": "SDLC-support products that help plan, implement, review, test, secure, modernize, or maintain software. General-purpose agent application platforms, frameworks, eval tools, and guardrails live in agents.json.",
     "categories": [
@@ -36,7 +36,7 @@
                 "IDE plugins",
                 "Cloud tasks"
             ],
-            "notes": "Coding agent for CLI, desktop, IDE, and cloud tasks with skills, plugins, MCP, and repository tools. GPT-6 Sol and Luna arrived in Codex on September 22 at lower token prices than GPT-5.6, followed by GPT-6.1 Sol (September 29) and an Ultrafast mode for it on eligible plans (October 8); GPT-5.3-Codex-Spark was deprecated September 14 and GPT-5.5 retires from Codex on October 14.",
+            "notes": "Coding agent for terminal, desktop, IDE, and cloud workflows. GPT-6.3 Astra became the bundled default on December 11; CLI 0.179.0 (December 17) adds cloud-task pins, transcript navigation, and MCP login completion, with fixes for sandbox approvals and read-only symlink restrictions.",
             "url": "https://learn.chatgpt.com/docs/changelog",
             "sources": [
                 {
@@ -48,6 +48,11 @@
                     "title": "Official release notes",
                     "url": "https://learn.chatgpt.com/docs/changelog",
                     "date": "2026-07-31"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://learn.chatgpt.com/docs/changelog",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -63,7 +68,7 @@
                 "Slack",
                 "CI/CD"
             ],
-            "notes": "Coding agent spanning CLI, IDE, desktop, web, remote sessions, and team workflows, with subagents, skills, plugins, and MCP. Opus 5.5 (v2.1.280, September 22) and Sonnet 5.5 (v2.1.284, September 28) became the default models, AGENTS.md is read when no CLAUDE.md exists (September 18), and v2.1.287 (October 1) introduced Claude Mods that let plugins change deeper behaviour; Haiku 5.5 became the default Haiku in v2.1.293 (October 7).",
+            "notes": "Coding agent for terminal, IDE, desktop, and cloud workflows with skills, plugins, MCP, and subagents. v2.1.352 (December 17) adds stacked-branch code review, parameter-specific MCP permission rules, managed plugin redirects, and multi-repository diff tabs.",
             "url": "https://docs.anthropic.com/en/docs/claude-code/overview",
             "sources": [
                 {
@@ -75,6 +80,11 @@
                     "title": "Official release notes",
                     "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.263",
                     "date": "2026-09-06"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/anthropics/claude-code/releases/tag/v2.1.352",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -91,13 +101,23 @@
                 "GitHub CLI",
                 "MCP"
             ],
-            "notes": "Background coding agent for issues, pull requests, and repository tasks across GitHub and supported developer tools. The week of September 21 brought mid-conversation model switching, duplicate-issue checks, and clearer plan status for the cloud agent in Slack and Microsoft Teams; Claude Sonnet 5.5 became selectable for the coding agent on September 28.",
+            "notes": "Cloud coding agent for delegated implementation, testing, and pull-request work. December 15 adds desktop and browser computer use with screenshot/video evidence in cloud sessions; December 17 adds personal skills, agents, and instructions synchronized from dotfiles across cloud projects.",
             "url": "https://docs.github.com/en/copilot/using-github-copilot/coding-agent/about-assigning-tasks-to-copilot",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.blog/changelog/2026-09-04-github-copilot-weekly-releases-august-31/",
                     "date": "2026-09-04"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/",
+                    "date": "2026-12-15"
+                },
+                {
+                    "title": "Cloud dotfiles customization",
+                    "url": "https://blog.github.com/changelog/2026-12-17-sync-your-copilot-customizations-to-the-cloud-with-dotfiles/",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -111,7 +131,7 @@
                 "Cloud development environment",
                 "Jira/Linear workflows"
             ],
-            "notes": "Autonomous software engineering agent for implementation, remediation, review, and maintenance tasks, with cloud, desktop, and customer-hosted Outpost execution. September updates add installable plugins bundling skills, rules, hooks, and MCPs (September 9), PagerDuty-triggered automations (September 11), a SWE-2 research preview in the agent selector (September 21), and a native Jira agent (September 30); October 5 adds a Terminal tab on Devin's machine.",
+            "notes": "Software engineering agent for implementation, remediation, review, and automated maintenance. December 17 adds GitLab deployment triggers for Automations, multiple organization roles, and opt-in MCP identity headers for session and automation attribution.",
             "url": "https://docs.devin.ai/",
             "sources": [
                 {
@@ -123,6 +143,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.devin.ai/release-notes/overview",
                     "date": "2026-08-21"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.devin.ai/release-notes/overview",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -140,7 +165,7 @@
                 "Linear",
                 "Enterprise deployment"
             ],
-            "notes": "Software development agents for CLI, desktop, web, IDE, CI/CD, and enterprise workflows. September releases add managed computers on the Pro plan (CLI 0.216.0, September 9), session forking, Databricks and ServiceNow connectors, and a /migrate command (September 26); CLI 0.237.0/Desktop 0.194.0 shipped October 9.",
+            "notes": "Development agents for CLI, desktop, web, and enterprise workflows. CLI/Desktop 1.33.0 (December 12) adds GitLab auto-merge controls, unified Connectors and MCP navigation, SDK forks at selected messages, and editing of existing Office files.",
             "url": "https://docs.factory.ai/",
             "sources": [
                 {
@@ -152,6 +177,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.factory.ai/changelog/release-notes",
                     "date": "2026-08-25"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.factory.com/changelog/release-notes",
+                    "date": "2026-12-12"
                 }
             ]
         },
@@ -164,19 +194,24 @@
                 "Hosted workspace",
                 "App builder"
             ],
-            "notes": "App-building agent that writes code, configures infrastructure, tests, and deploys projects from Replit workspaces. Since October 2, Agent users can build with Claude Sonnet 5.5 (Power Mode) and GPT-6.1 Sol (Max Mode), and can have Agent wire the Jev decision model into apps through Replit AI Integrations.",
+            "notes": "App-building agent for code, infrastructure, testing, and deployment. December 11 adds GPT-6.3 Astra in Max Mode, more than 30 selectable models, Microsoft Work IQ context on paid and Enterprise plans, and importing existing Anything apps.",
             "url": "https://docs.replit.com/core-concepts/agent",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://docs.replit.com/updates/2026/09/04/changelog",
                     "date": "2026-09-04"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.replit.com/updates/2026/12/11/changelog",
+                    "date": "2026-12-11"
                 }
             ]
         },
         {
-            "name": "Cursor Background Agents",
-            "provider": "Cursor",
+            "name": "Grok Build Cloud Agents (formerly Cursor)",
+            "provider": "xAI",
             "category": "autonomous_swe_agent",
             "deployment_modes": [
                 "Desktop IDE",
@@ -185,7 +220,7 @@
                 "Customer-managed machines",
                 "Team worker pools"
             ],
-            "notes": "Asynchronous coding agents with cloud environments, branch workflows, scheduled or event-triggered subscriptions, steering, and subagents, which can also run on customer-managed machines. Cloud agents power Cursor Projects (beta, September 10), where a coordinator agent plans long-running work and delegates it to implementing agents; Rollouts (September 23) can hand detected deploy regressions to a cloud agent for a fix.",
+            "notes": "Cloud coding agents, now part of Grok Build following Cursor's November 30 rebrand, for asynchronous and customer-managed execution. December 7 adds shared steering across collaboration tools, team-owned service accounts, and the steering user's authorization and billing.",
             "url": "https://docs.cursor.com/en/background-agents",
             "sources": [
                 {
@@ -197,7 +232,20 @@
                     "title": "Official release notes",
                     "url": "https://cursor.com/changelog",
                     "date": "2026-08-19"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://cursor.com/changelog",
+                    "date": "2026-12-07"
+                },
+                {
+                    "title": "Cursor is now Grok Build",
+                    "url": "https://grok.com/news/cursor-is-now-grok-build?full=1",
+                    "date": "2026-11-30"
                 }
+            ],
+            "aliases": [
+                "Cursor Background Agents"
             ]
         },
         {
@@ -211,7 +259,7 @@
                 "Managed cloud agents",
                 "Scheduled tasks"
             ],
-            "notes": "Development environment with parallel agents, custom agents, scheduling, CLI/SDK access, and managed cloud execution. September releases add Windows sandboxing, a /plan mode that drafts plans before coding (v2.17.0, September 22), and a plugin marketplace (v2.18.1, September 28); v2.21.1 (October 7) renames Scheduled Tasks to Automations and adds advanced search, and v2.22.0 (October 8) lets plugins show UI extensions.",
+            "notes": "Development environment with parallel agents, CLI/SDK access, managed cloud execution, and automations. App 2.42.0 (December 17) adds browser-selection context, interactive automation cards, sixteen partner plugins, and stronger browser and enterprise permission controls.",
             "url": "https://antigravity.google/changelog",
             "sources": [
                 {
@@ -228,6 +276,11 @@
                     "title": "Official release notes",
                     "url": "https://antigravity.google/changelog",
                     "date": "2026-08-24"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://antigravity.google/docs/changelog/",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -241,25 +294,30 @@
                 "Web",
                 "Remote cloud agents"
             ],
-            "notes": "Work and coding agent with local and remote sessions, long-running tasks, skills, MCP, and file and terminal tools. September releases add /branch conversation forking, smart-approve escalation and stricter shell permission checks (v2.25.4, September 12), and readable subagent transcripts; v2.26.0 (October 6) adds /teleport to Vibe Code Web, /loop scheduling, and per-model thinking levels.",
+            "notes": "Coding and work agent for local and remote sessions with skills, MCP, and terminal tools. v3.2.4 (December 15) adds organization-managed configuration and hooks, workspace selection during OIDC sign-in, and session tracking of GitHub pull requests.",
             "url": "https://mistral.ai/news/vibe-remote-agents-mistral-medium-3-5/",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://mistral.ai/news/agentic-search/",
                     "date": "2026-08-20"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/mistralai/mistral-vibe/releases/tag/v3.2.4",
+                    "date": "2026-12-15"
                 }
             ]
         },
         {
-            "name": "Cursor",
-            "provider": "Cursor",
+            "name": "Grok Build Desktop (formerly Cursor)",
+            "provider": "xAI",
             "category": "ide_cli_coding_agent",
             "deployment_modes": [
                 "Desktop IDE",
                 "SaaS backend"
             ],
-            "notes": "Agentic IDE and development workspace for coding, debugging, repository chat, and multi-agent work. Projects (beta, September 10) let a coordinator agent run months-long features or migrations on cloud agents; September 23 added Rollouts deploy monitoring and per-PR Security Review for Teams and Enterprise, and October 6 added remote control of local agents from the iOS app.",
+            "notes": "Cursor became the Grok Build desktop app on November 30, unifying its agent harness with the Grok Build terminal product. The new Agents Window entered open beta; December 7 adds multiplayer cloud-agent steering across collaboration tools with team accounts and per-user authorization.",
             "url": "https://www.cursor.com/",
             "sources": [
                 {
@@ -276,7 +334,20 @@
                     "title": "Official release notes",
                     "url": "https://cursor.com/changelog",
                     "date": "2026-09-02"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://cursor.com/changelog",
+                    "date": "2026-12-07"
+                },
+                {
+                    "title": "Cursor is now Grok Build",
+                    "url": "https://grok.com/news/cursor-is-now-grok-build?full=1",
+                    "date": "2026-11-30"
                 }
+            ],
+            "aliases": [
+                "Cursor"
             ]
         },
         {
@@ -288,8 +359,15 @@
                 "VS Code-style editor",
                 "JetBrains plugin"
             ],
-            "notes": "Windsurf is now Devin Desktop (renamed June 2, 2026 after Cognition's acquisition); Devin Local has replaced Cascade as the default local agent, with Cascade-specific configuration being phased out. Devin Desktop v3.7.x (Aug 2026) adds shareable Devin Local conversations, editor-file context awareness, persistent 'Always Allow' permissions, and MCP auth fixes.",
-            "url": "https://docs.windsurf.com/windsurf/cascade"
+            "notes": "Cognition’s agentic editor, formerly Windsurf, with Devin Local and cloud agents. v3.17.19 (December 14) adds Devin Outcomes with budget approvals and archived Bot conversations; December 9 added remote SSH/WSL worktrees, a session-title hook, and MCP authentication improvements.",
+            "url": "https://docs.windsurf.com/windsurf/cascade",
+            "sources": [
+                {
+                    "title": "Official product release notes",
+                    "url": "https://docs.devin.ai/desktop/changelog",
+                    "date": "2026-12-14"
+                }
+            ]
         },
         {
             "name": "Cline",
@@ -301,8 +379,15 @@
                 "JetBrains",
                 "CLI"
             ],
-            "notes": "Open-source coding agent that runs in the editor, a CLI, and a desktop app, reads and writes files, executes terminal commands with user approval, supports MCP, and works with user-provided model keys. Desktop v0.0.42 (October 2) makes Connectors the default Customize tab and adds /compact; the October 7-8 releases (extension v4.1.23, CLI v3.0.70, Desktop v0.0.45) page large MCP tool output, render Mermaid diagrams inline, and move the CLI dashboard to `cline hub dashboard`.",
-            "url": "https://docs.cline.bot/introduction/overview"
+            "notes": "Open-source coding agent for editors, CLI, and desktop, with user-provided model keys and local-model setup. Its team joined Replit on December 16; new Cline accounts are closed and existing credits and ClinePass remain usable until January 15, 2027, while the Apache-2.0 source and documentation remain available.",
+            "url": "https://docs.cline.bot/introduction/overview",
+            "sources": [
+                {
+                    "title": "Official product release notes",
+                    "url": "https://cline.bot/announcement",
+                    "date": "2026-12-16"
+                }
+            ]
         },
         {
             "name": "Aider",
@@ -339,8 +424,17 @@
                 "CLI",
                 "Enterprise"
             ],
-            "notes": "AI coding assistant backed by Sourcegraph code search and codebase context. Helps understand, write, debug, and maintain code across local and remote repositories.",
-            "url": "https://sourcegraph.com/docs/cody/overview"
+            "notes": "Coding assistant backed by Sourcegraph code search and repository context. Sourcegraph announced on November 9 that Cody reaches end of life on January 31, 2027, as it shifts focus to code intelligence and tools for other coding agents.",
+            "url": "https://sourcegraph.com/docs/cody/overview",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence",
+                    "date": "2026-11-09"
+                }
+            ],
+            "status": "deprecated",
+            "eol_date": "2027-01-31"
         },
         {
             "name": "JetBrains Junie",
@@ -351,13 +445,23 @@
                 "CLI",
                 "Local inference (M5 Mac, 64 GB+ RAM)"
             ],
-            "notes": "Coding agent for JetBrains IDEs and CLI that plans, edits, tests, and debugs projects. Junie Local launched August 24 with a tuned Qwen3.6-27B model running on an M5 Mac; release 26.9.22 (September 22-October 1) adds Grok 4.7, Claude Opus 5.5 and Sonnet 5.5, and GPT-6.1 Sol, and release 26.10.5 (October 6) adds a Notification Center and mid-run steering.",
+            "notes": "JetBrains coding agent available inside Air, through its CLI, and in GitHub Actions and GitLab CI/CD. The standalone IDE plugin retired on December 3, with accounts, AI plans, and .junie configuration carried into Air; the December 13 Air changelog adds a customizable OpenRouter model list for Junie.",
             "url": "https://www.jetbrains.com/help/ai-assistant/junie-agent.html",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://junie.jetbrains.com/blog/junie-local-launch/",
                     "date": "2026-08-24"
+                },
+                {
+                    "title": "Official product release notes",
+                    "url": "https://junie.jetbrains.com/",
+                    "date": "2026-12-03"
+                },
+                {
+                    "title": "Junie models in Air weekly changelog",
+                    "url": "https://www.jetbrains.com/help/air/changelog-2026-12-13.html",
+                    "date": "2026-12-13"
                 }
             ]
         },
@@ -370,8 +474,15 @@
                 "Open source",
                 "Local workspace"
             ],
-            "notes": "Local-first coding agent with planning and review modes, repository edits, shell execution, skills, plugins, hooks, MCP, and subagents. xAI open-sourced Grok Build in July 2026.",
-            "url": "https://x.ai/news/grok-build-open-source"
+            "notes": "Coding environment combining Cursor's agent harness with the Grok Build terminal interface from November 30. The unified TUI adds third-party models, JavaScript workflows, dynamic memory, agent-to-agent messaging, remote control, and importing or resuming Claude Code and Codex sessions.",
+            "url": "https://x.ai/news/grok-build-open-source",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://grok.com/news/cursor-is-now-grok-build?full=1",
+                    "date": "2026-11-30"
+                }
+            ]
         },
         {
             "name": "Qwen Code",
@@ -382,13 +493,18 @@
                 "VS Code",
                 "Open source"
             ],
-            "notes": "Open-source coding agent for terminal, editor, desktop, and Web Shell with tools, memory, plugins, MCP, subagents, and scheduling. Desktop v0.25.0 (October 5) adds Qwen Live screen sharing into browser voice calls, in-conversation search in the Web Shell, and worktree management from the git dialog.",
+            "notes": "Open-source coding agent for terminal, desktop, editor, and web workflows. v0.30.6 (December 17) adds a SubSessions view for coordinating child sessions, live shell-command cards, context-compaction controls, and per-model usage charts.",
             "url": "https://qwenlm.github.io/qwen-code-docs/en/",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.23.0",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/QwenLM/qwen-code/releases/tag/v0.30.6",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -403,7 +519,7 @@
                 "JetBrains",
                 "Open source"
             ],
-            "notes": "Moonshot AI's coding agent with terminal, web, desktop, and IDE workflows, plugins, tools, and subagents. Remote Control became generally available in v0.42 (September 9), K2.8 Preview rolled out with a 1M-token context on September 11, a Kimi Code Desktop app for macOS and Windows launched with CLI v2.0 on September 17, and CLI v2.1 (September 23) adds an experimental fullscreen mode.",
+            "notes": "Coding agent with terminal, desktop, web, and IDE interfaces. November releases add remote SSH/Docker tool execution, SSH projects, Amazon Bedrock access, and mid-run steering; CLI 2.10.0 (December 10) applies hook changes to running sessions without a restart.",
             "url": "https://www.kimi.com/code/docs/en/",
             "sources": [
                 {
@@ -420,6 +536,11 @@
                     "title": "Official release notes",
                     "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
                     "date": "2026-08-27"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://www.kimi.com/code/docs/en/kimi-code/whats-new.html",
+                    "date": "2026-12-10"
                 }
             ]
         },
@@ -436,7 +557,7 @@
                 "Eclipse",
                 "CLI"
             ],
-            "notes": "Developer-platform assistant for completion, chat, coding-agent delegation, repository context, and code review across GitHub, IDEs, the Copilot CLI, and the Copilot app. October 1 brought dynamic multi-agent workflows and desktop-app computer use in public preview, and local sandboxing of agent tools became generally available October 7 for the CLI, Copilot app, and VS Code Agent Host sessions.",
+            "notes": "Developer assistant spanning GitHub, IDEs, terminal, and the Copilot app. December 16 makes Copilot generally available in Xcode 27.3 and introduces interactive MCP Apps in the Copilot app as a public preview.",
             "url": "https://docs.github.com/en/copilot",
             "sources": [
                 {
@@ -448,6 +569,16 @@
                     "title": "Official release notes",
                     "url": "https://github.blog/changelog/2026-09-01-copilot-code-review-can-now-approve-pull-requests/",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/",
+                    "date": "2026-12-16"
+                },
+                {
+                    "title": "MCP Apps in the GitHub Copilot app",
+                    "url": "https://blog.github.com/changelog/2026-12-16-mcp-apps-in-ghcp-app-public-preview/",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -478,7 +609,7 @@
                 "Cloud agents",
                 "Enterprise management"
             ],
-            "notes": "AWS development environment (IDE, CLI, and web) for specifications, steering, hooks, powers, plugins, and governed agent workflows. Opt-in Workflows arrived in the IDE, CLI, and cloud sessions on September 30, followed by saved prompts as slash commands (CLI 2.27, October 1) and memory across chat sessions (CLI 2.29, October 9).",
+            "notes": "AWS development environment spanning IDE, CLI, web, and cloud agents. CLI 3.11.0 (December 15) adds organizational device sign-in and untrusted headless runs; 3.11.1 (December 16) opens MCP App views in the browser, while IDE 1.7.43 improves dev-container setup and memory management.",
             "url": "https://kiro.dev/",
             "sources": [
                 {
@@ -490,6 +621,11 @@
                     "title": "Official release notes",
                     "url": "https://kiro.dev/changelog/",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://kiro.dev/changelog/",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -529,8 +665,15 @@
                 "CLI",
                 "Slack"
             ],
-            "notes": "AI code review and agentic change-management platform: context-aware PR review, IDE/CLI review, Triage, Change Stack, and CodeRabbit Security. CodeRabbit Triage (September 15) ranks open PRs across repositories and gained auto-merge and auto-fix rules on September 28; CLI v0.8 (September 22) adds deep reviews and local-to-cloud Coding Agent handoff, and Security checks can block merges from October 5.",
-            "url": "https://docs.coderabbit.ai/"
+            "notes": "AI code review platform with CLI, MCP, security, and verification tools. The V2 Review Harness (December 7) adds deeper multi-round investigation with usage-based pricing; December 14 adds repository-managed Verify setup scripts, followed by base-review price caps on December 17.",
+            "url": "https://docs.coderabbit.ai/",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.coderabbit.ai/changelog",
+                    "date": "2026-12-17"
+                }
+            ]
         },
         {
             "name": "Qodo",
@@ -543,8 +686,15 @@
                 "CI/CD",
                 "On-premise"
             ],
-            "notes": "AI code review and governance platform with multi-agent review, repository context, Rule Miner, review effort modes, and standards governance across IDE, CLI, and Git providers. Qodo 2.10 (September 15) adds a cross-repository Software Map in beta, and Qodo 3.0 (October 1) adds PR Triage as a research preview, a review analytics dashboard, and Gerrit support.",
-            "url": "https://docs.qodo.ai/"
+            "notes": "AI code review and governance platform with repository context, rules, and analytics. Qodo 3.5 (December 13) adds pull-request velocity analytics, configurable branches for importing rules, and centralized account management for single-tenant and on-premises deployments.",
+            "url": "https://docs.qodo.ai/",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.qodo.ai/changelog",
+                    "date": "2026-12-13"
+                }
+            ]
         },
         {
             "name": "Lovable",
@@ -555,7 +705,7 @@
                 "iOS/Android app",
                 "Hosted cloud"
             ],
-            "notes": "App-creation agent with hosting, integrations, security scanning, and enterprise controls. September updates add Drafts for trying changes in a project copy (September 9), a Lovable API for workspace automation (September 17), and chats outside projects (September 21); October adds EU inference for Enterprise (October 1) and workspace credit limits and alerts (October 7).",
+            "notes": "App-building agent with hosted deployment, integrations, and security controls. December 17 adds native iPhone and Android app building in beta, bidirectional Azure DevOps synchronization, and templates for image and video generation.",
             "url": "https://docs.lovable.dev/changelog",
             "sources": [
                 {
@@ -567,6 +717,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.lovable.dev/changelog",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.lovable.dev/changelog",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -581,13 +736,18 @@
                 "Cloud agents",
                 "Enterprise"
             ],
-            "notes": "Coding platform combining Auggie CLI and IDE integrations with the Cosmos cloud workspace, repository context, MCP integrations, and remote agents. Cosmos added admin model controls and user groups (September 10) and Azure DevOps for all organizations, service accounts, and GitHub Enterprise Server connectors (September 17); the IDE plugins now ask for approval before reading sensitive files (September 14).",
+            "notes": "Coding platform combining Auggie CLI, IDE integrations, cloud agents, and repository context. Auggie 1.3.0 (December 17) adds workspace trust prompts, JavaScript code mode for batching tools, ACP prompt enhancement, and server-side virtual-filesystem filtering.",
             "url": "https://www.augmentcode.com/changelog",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://www.augmentcode.com/changelog",
                     "date": "2026-08-21"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://www.augmentcode.com/changelog",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -598,7 +758,7 @@
             "deployment_modes": [
                 "CLI (macOS/Linux)"
             ],
-            "notes": "Meta's terminal coding agent with background subagents, persistent session history, and planning tools. Muse Spark 1.3 with max reasoning became available September 2, and Muse Voice Transcribe powers voice dictation from September 1.",
+            "notes": "Meta’s terminal coding agent with subagents, persistent sessions, and planning tools. Muse Ember 1.1 became available in Muse Code on December 8, adding a more efficient model option for coding and subagent workloads.",
             "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
             "sources": [
                 {
@@ -610,6 +770,11 @@
                     "title": "Official release notes",
                     "url": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Official product release notes",
+                    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+                    "date": "2026-12-08"
                 }
             ]
         },
@@ -621,13 +786,63 @@
                 "Databricks workspace",
                 "Scheduled tasks"
             ],
-            "notes": "Databricks assistant for code, analysis, and workspace tasks. Scheduled tasks became generally available September 1, chat branching and /btw side questions arrived September 9, and from September 25 Genie Code can build end-to-end document-processing pipelines that check extraction quality against labeled data.",
+            "notes": "Agentic assistant for code, analysis, and Databricks workspace tasks. December adds Databricks-hosted agentic models, model and reasoning-effort selection, generally available web search, and Okta-managed authorization for supported MCP connectors.",
             "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Official product release notes",
+                    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
+                    "date": "2026-12-17"
+                }
+            ]
+        },
+        {
+            "name": "GitLab Duo Agent Platform",
+            "provider": "GitLab",
+            "category": "enterprise_dev_platform_agent",
+            "deployment_modes": [
+                "GitLab.com",
+                "GitLab Self-Managed",
+                "GitLab Dedicated",
+                "Slack"
+            ],
+            "notes": "Agent platform for software implementation, security remediation, and configurable development workflows. GitLab 19.6 (November 19) adds scheduled automations and MCP-tool governance in beta, extends security remediation, and makes the GitLab for Slack integration generally available on GitLab.com.",
+            "url": "https://docs.gitlab.com/releases/19/gitlab-19-6-released/",
+            "sources": [
+                {
+                    "title": "GitLab 19.6 release notes",
+                    "url": "https://docs.gitlab.com/releases/19/gitlab-19-6-released/",
+                    "date": "2026-11-19"
+                }
+            ]
+        },
+        {
+            "name": "JetBrains Air",
+            "provider": "JetBrains",
+            "category": "enterprise_dev_platform_agent",
+            "deployment_modes": [
+                "IDE",
+                "CLI",
+                "Cloud",
+                "Mobile"
+            ],
+            "notes": "Platform for running Junie and third-party coding agents across IDE, CLI, and cloud sessions, with shared context, budgets, and organization governance. The December 13 changelog adds sessions from multiple projects in one window, context compaction, GitLab repositories for Kite, and Antigravity support in Air CLI.",
+            "url": "https://www.jetbrains.com/help/air/about-air.html",
+            "sources": [
+                {
+                    "title": "About JetBrains Air",
+                    "url": "https://www.jetbrains.com/help/air/about-air.html",
+                    "date": "2026-12-17"
+                },
+                {
+                    "title": "JetBrains Air weekly changelog",
+                    "url": "https://www.jetbrains.com/help/air/changelog-2026-12-13.html",
+                    "date": "2026-12-13"
                 }
             ]
         }

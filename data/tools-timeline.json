@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-10-10",
+    "updated_at": "2026-12-18",
     "milestones": [
         {
             "domain": "hosting",
@@ -1080,6 +1080,528 @@
             "provider": "Google",
             "summary": "Google stops selling new Gemini Code Assist Standard and Enterprise subscriptions and points users to Antigravity.",
             "url": "https://docs.cloud.google.com/gemini/docs/codeassist/release-notes"
+        },
+        {
+            "domain": "hosting",
+            "category": "inference_cloud",
+            "date": "2026-11-03",
+            "name": "Fireworks Forge inference and Sovereign previews",
+            "provider": "Fireworks AI",
+            "summary": "Introduced Ultra-fast inference, Background Mode, multi-day caching and a private preview of Sovereign deployment.",
+            "url": "https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence"
+        },
+        {
+            "domain": "hosting",
+            "category": "inference_cloud",
+            "date": "2026-11-05",
+            "name": "Baseten Sandboxes",
+            "provider": "Baseten",
+            "summary": "Launched isolated code and application execution environments for agents.",
+            "url": "https://www.baseten.co/resources/changelog/baseten-sandboxes-are-now-available/"
+        },
+        {
+            "domain": "hosting",
+            "category": "model_router_gateway",
+            "date": "2026-11-09",
+            "name": "Langfuse AI Gateway public beta",
+            "provider": "Langfuse",
+            "summary": "Opened a model gateway with governance and tracing for cloud or self-hosted deployments.",
+            "url": "https://langfuse.com/blog/introducing-gateway"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-09",
+            "name": "Claude Fable 5.2 and Mythos 5.2",
+            "provider": "Anthropic",
+            "summary": "Released Fable 5.2 and restricted-access Mythos 5.2 with always-on adaptive reasoning and 1M-token context.",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-10",
+            "name": "Gemini 4 Carbon",
+            "provider": "Google",
+            "summary": "Made Gemini 4 Carbon generally available; Fairwind approval is required for Carbon for Cyber.",
+            "url": "https://aistudio.google.com/docs/changelog"
+        },
+        {
+            "domain": "hosting",
+            "category": "model_router_gateway",
+            "date": "2026-11-16",
+            "name": "Hugging Face Inference Providers powered by OpenRouter",
+            "provider": "Hugging Face",
+            "summary": "Moved language-model traffic and provider routing to OpenRouter while retaining Hugging Face authentication.",
+            "url": "https://huggingface.co/blog/openrouter"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-17",
+            "name": "GPT-6.2 Astra and Sol",
+            "provider": "OpenAI",
+            "summary": "Added GPT-6.2 reasoning and coding models to the API.",
+            "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+            "domain": "hosting",
+            "category": "cloud_model_platform",
+            "date": "2026-11-17",
+            "name": "Microsoft Foundry Ignite releases",
+            "provider": "Microsoft",
+            "summary": "Added GPT-6.2, generally available managed compute and preview Baseten serving and automatic model routing.",
+            "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/"
+        },
+        {
+            "domain": "hosting",
+            "category": "inference_cloud",
+            "date": "2026-11-17",
+            "name": "Cerebras disaggregated inference",
+            "provider": "Cerebras",
+            "summary": "Launched production serving that separates GPU prefill from Cerebras decoding.",
+            "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-30",
+            "name": "Claude API Sonnet 4.5 retirement",
+            "provider": "Anthropic",
+            "summary": "Retired Sonnet 4.5 and the fast mode of Opus 4.8 from the Claude API; standard Opus 4.8 remains available.",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-07",
+            "name": "Bienenelfe 1.1 on Opper",
+            "provider": "Aleph Alpha",
+            "summary": "Opened developer API access with European routing and inference infrastructure.",
+            "url": "https://aleph-alpha.com/en/news/aleph-alpha-x-opper/"
+        },
+        {
+            "domain": "hosting",
+            "category": "cloud_model_platform",
+            "date": "2026-12-08",
+            "name": "Tools for Cortex AI Gateway GA",
+            "provider": "Snowflake",
+            "summary": "Made governed tool access generally available through Cortex AI Gateway.",
+            "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-11",
+            "name": "GPT-6.3 Astra",
+            "provider": "OpenAI",
+            "summary": "Released the latest Astra model and persistent inference in beta.",
+            "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+            "domain": "hosting",
+            "category": "cloud_model_platform",
+            "date": "2026-12-11",
+            "name": "GPT-6.3 Astra on Amazon Bedrock",
+            "provider": "AWS",
+            "summary": "Made Astra available through Mantle and Bedrock Runtime inference profiles.",
+            "url": "https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html"
+        },
+        {
+            "domain": "hosting",
+            "category": "inference_cloud",
+            "date": "2026-12-11",
+            "name": "Clef 2 on Workers AI",
+            "provider": "Cloudflare",
+            "summary": "Added text/image structured extraction and classification with downloadable Apache-2.0 weights.",
+            "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
+        },
+        {
+            "domain": "hosting",
+            "category": "model_router_gateway",
+            "date": "2026-12-15",
+            "name": "OpenRouter Decisions API v1",
+            "provider": "OpenRouter",
+            "summary": "Introduced typed questions for extraction and classification across supported models.",
+            "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-10-23",
+            "name": "Kimi K3.1 Pro API",
+            "provider": "Moonshot AI",
+            "summary": "Kimi K3.1 Pro and Highspeed add long-context multimodal coding and agent models to the managed API.",
+            "url": "https://www.kimi.com/en-cn/blog/kimi-k3-1-pro"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-04",
+            "name": "Tencent Hy4 API",
+            "provider": "Tencent",
+            "summary": "Native multimodal Hy4 launches with 1M context for coding and knowledge work.",
+            "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-13",
+            "name": "DeepSeek application APIs",
+            "provider": "DeepSeek",
+            "summary": "Hosted search, URL and file processing, OCR, ASR and TTS broaden the application API surface.",
+            "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-16",
+            "name": "Qwen4 Max API",
+            "provider": "Qwen",
+            "summary": "Qwen4 Max launches with native vision, 1M context and agentic tool use.",
+            "url": "https://docs.qwencloud.com/changelog/models"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-11-16",
+            "name": "Tencent Hy4 Flash API",
+            "provider": "Tencent",
+            "summary": "Hy4 Flash adds a faster multimodal model with 1M context.",
+            "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-02",
+            "name": "GLM-5.4 API",
+            "provider": "Z.ai",
+            "summary": "GLM-5.4 becomes available through the managed API after its Coding Plan and chat launch.",
+            "url": "https://x.com/Zai_org/status/2127978422441767192"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-07",
+            "name": "HappyWan API",
+            "provider": "Qwen",
+            "summary": "HappyWan and HappyWan Prime provide multimodal-reference video generation and editing.",
+            "url": "https://docs.qwencloud.com/changelog/models"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-14",
+            "name": "DeepSeek V4.1 Flash 1214",
+            "provider": "DeepSeek",
+            "summary": "The rolling Flash API moves to the checkpoint with improved computer use and parallel tool calling.",
+            "url": "https://api-docs.deepseek.com/updates/"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-12-08",
+            "name": "Red Hat AI 3.6",
+            "provider": "Red Hat",
+            "category": "on_prem_platform",
+            "summary": "Batch inference and prefill/decode disaggregation reach general availability; multi-cluster model services and agent isolation expand in preview.",
+            "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-11-20",
+            "name": "TensorRT-LLM 1.3.0",
+            "provider": "NVIDIA",
+            "category": "open_source_inference_engine",
+            "summary": "Stable release expands model support and Mamba-hybrid prefix caching, with preview support for Rubin.",
+            "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-12-08",
+            "name": "vLLM 0.35.0",
+            "provider": "vLLM Project",
+            "category": "open_source_inference_engine",
+            "summary": "Expanded model and accelerator support, speculative decoding, cache offloading and readiness checks.",
+            "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-12-04",
+            "name": "SGLang 1.0",
+            "provider": "SGLang Project",
+            "category": "open_source_inference_engine",
+            "summary": "The 1.x line adds a unified router, experimental Rust serving frontend and stricter configuration and API validation.",
+            "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-10-24",
+            "name": "Ollama adds speech models",
+            "provider": "Ollama",
+            "category": "local_runtime_app",
+            "summary": "Streamed local text-to-speech launches on macOS with Gradium Phonon.",
+            "url": "https://ollama.com/blog/speech-models"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-11-16",
+            "name": "LM Studio Agent Remote Control",
+            "provider": "LM Studio",
+            "category": "local_runtime_app",
+            "summary": "Bionic sessions can run on a remote machine and be managed through encrypted LM Link.",
+            "url": "https://lmstudio.ai/blog/agent-remote-control"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-11-14",
+            "name": "ONNX Runtime GenAI 0.20",
+            "provider": "Microsoft",
+            "category": "edge_on_device",
+            "summary": "Engine APIs gain image inputs, native speculative decoding, streaming ASR timestamps and memory controls.",
+            "url": "https://github.com/microsoft/onnxruntime-genai/releases/tag/v0.20.0"
+        },
+        {
+            "domain": "hosting",
+            "date": "2026-12-07",
+            "name": "llm-d 1.1",
+            "provider": "llm-d Project",
+            "category": "open_source_inference_engine",
+            "summary": "Distributed inference adds bounded tenant queues and improved operations, with opt-in alpha fairness and peer-state synchronization.",
+            "url": "https://github.com/llm-d/llm-d/releases/tag/v1.1.0"
+        },
+        {
+            "domain": "hosting",
+            "category": "managed_api_llm",
+            "date": "2026-12-17",
+            "name": "Hy Image 3.5 API",
+            "provider": "Tencent",
+            "summary": "TokenHub adds image generation and editing with transparent backgrounds and consistent image sets.",
+            "url": "https://cloud.tencent.cn/document/product/1823/130675"
+        },
+        {
+            "domain": "app_agents",
+            "category": "tool_context_protocol",
+            "date": "2026-10-30",
+            "name": "MCP Ruby Tier 1 announcement",
+            "provider": "Model Context Protocol",
+            "summary": "The maintainers document full July 2026 specification coverage and Tier 1 support for the official Ruby SDK.",
+            "url": "https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1/"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-11-02",
+            "name": "Managed Deep Agents public-beta update",
+            "provider": "LangChain",
+            "summary": "LangSmith documents public-beta deployment with durable threads, sandbox execution, persistent memory, schedules, and per-user identity.",
+            "url": "https://www.langchain.com/blog/introducing-managed-deep-agents"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-11-05",
+            "name": "Mistral Studio Managed Agents",
+            "provider": "Mistral AI",
+            "summary": "Studio adds managed agents alongside HTTP connectors, tracing, managed datasets, and offline and online evaluations.",
+            "url": "https://docs.mistral.ai/resources/release-notes"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "ide_cli_coding_agent",
+            "date": "2026-11-09",
+            "name": "Sourcegraph announces Cody retirement",
+            "provider": "Sourcegraph",
+            "summary": "Cody is scheduled to reach end of life January 31, 2027 as Sourcegraph focuses on code intelligence for other agents.",
+            "url": "https://sourcegraph.com/blog/sunsetting-cody-future-of-code-intelligence"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_framework",
+            "date": "2026-11-10",
+            "name": "DSPy 3.5",
+            "provider": "Stanford NLP",
+            "summary": "RLM, Flex, and GEPA graduate to stable APIs, with persistent conversation history and richer tool results.",
+            "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.0"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "enterprise_dev_platform_agent",
+            "date": "2026-11-19",
+            "name": "GitLab Duo Agent Platform in 19.6",
+            "provider": "GitLab",
+            "summary": "Adds beta scheduled automations and MCP-tool governance, expanded security remediation, and generally available Slack integration on GitLab.com.",
+            "url": "https://docs.gitlab.com/releases/19/gitlab-19-6-released/"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_guardrails_safety",
+            "date": "2026-11-19",
+            "name": "NeMo Guardrails 0.25",
+            "provider": "NVIDIA",
+            "summary": "Adds policy checks for agent tool calls and results, coding-agent hooks, and an experimental gateway.",
+            "url": "https://github.com/NVIDIA-NeMo/Guardrails/releases/tag/v0.25.0"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_framework",
+            "date": "2026-11-20",
+            "name": "AutoGen repository archived",
+            "provider": "Microsoft",
+            "summary": "Microsoft makes AutoGen read-only and directs new development to Microsoft Agent Framework.",
+            "url": "https://github.com/microsoft/autogen/releases"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_eval_observability",
+            "date": "2026-11-30",
+            "name": "OpenAI Evals and Agent Builder shutdown",
+            "provider": "OpenAI",
+            "summary": "Hosted Evals, Agent Builder, and reusable prompt objects shut down; OpenAI lists Promptfoo and Agents SDK or Workspace Agents as replacements.",
+            "url": "https://developers.openai.com/api/docs/deprecations"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "ide_cli_coding_agent",
+            "date": "2026-11-30",
+            "name": "Cursor becomes Grok Build",
+            "provider": "XAI",
+            "summary": "Cursor's desktop app and agent harness join the Grok Build terminal product, with the new Agents Window in open beta.",
+            "url": "https://grok.com/news/cursor-is-now-grok-build?full=1"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-12-01",
+            "name": "Claude Managed Agents on Bedrock beta",
+            "provider": "Anthropic",
+            "summary": "Managed Agents becomes available through Amazon Bedrock in beta.",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "ide_cli_coding_agent",
+            "date": "2026-12-03",
+            "name": "Junie plugin retires into Air",
+            "provider": "JetBrains",
+            "summary": "The standalone Junie plugin retires while the coding agent continues inside Air, the CLI, and CI integrations.",
+            "url": "https://junie.jetbrains.com/"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "code_review_quality_agent",
+            "date": "2026-12-07",
+            "name": "CodeRabbit V2 Review Harness",
+            "provider": "CodeRabbit",
+            "summary": "Introduces multi-round investigation and usage-based review pricing.",
+            "url": "https://docs.coderabbit.ai/changelog"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "enterprise_dev_platform_agent",
+            "date": "2026-12-07",
+            "name": "Genie Code web search GA",
+            "provider": "Databricks",
+            "summary": "Web search reaches general availability for eligible Genie Code and Genie One workspaces, with administrator controls.",
+            "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "autonomous_swe_agent",
+            "date": "2026-12-11",
+            "name": "GPT-6.3 Astra becomes Codex default",
+            "provider": "OpenAI",
+            "summary": "GPT-6.3 Astra becomes the bundled default model in Codex.",
+            "url": "https://learn.chatgpt.com/docs/changelog"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-12-11",
+            "name": "Gemini agent semantic governance GA",
+            "provider": "Google",
+            "summary": "Semantic governance policies reach general availability on Gemini Enterprise Agent Platform.",
+            "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_framework",
+            "date": "2026-12-11",
+            "name": "crewAI conversational agents graduate",
+            "provider": "crewAI",
+            "summary": "v1.15.52 moves conversational agents and agent projects out of experimental status.",
+            "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-12-14",
+            "name": "OpenAI Agents API outcome evaluation",
+            "provider": "OpenAI",
+            "summary": "A separate evaluator checks completed work against supplied criteria and can request revisions within an iteration limit.",
+            "url": "https://developers.openai.com/api/docs/changelog"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "autonomous_swe_agent",
+            "date": "2026-12-15",
+            "name": "Copilot cloud computer use",
+            "provider": "GitHub",
+            "summary": "Cloud agent sessions gain desktop and browser interaction with screenshot and video evidence.",
+            "url": "https://blog.github.com/changelog/2026-12-15-github-copilot-computer-use-available-on-linux-and-in-the-cloud-select-an-option/"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "ide_cli_coding_agent",
+            "date": "2026-12-16",
+            "name": "Cline joins Replit",
+            "provider": "Cline",
+            "summary": "The team joins Replit and closes new Cline signups; credits and ClinePass remain usable until January 15, 2027, and Apache-2.0 source remains available.",
+            "url": "https://cline.bot/announcement"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "enterprise_dev_platform_agent",
+            "date": "2026-12-16",
+            "name": "GitHub Copilot in Xcode GA",
+            "provider": "GitHub",
+            "summary": "Copilot becomes generally available in Xcode 27.3.",
+            "url": "https://blog.github.com/changelog/2026-12-16-github-copilot-in-xcode-now-in-stable-ga/"
+        },
+        {
+            "domain": "app_agents",
+            "category": "app_agent_platform",
+            "date": "2026-12-16",
+            "name": "Volcano Managed Agents",
+            "provider": "ByteDance / Volcano Engine",
+            "summary": "Managed agent hosting combines cross-session memory, search, observability, and optional customer-side execution of tools and files.",
+            "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh"
+        },
+        {
+            "domain": "app_agents",
+            "category": "tool_context_protocol",
+            "date": "2026-12-17",
+            "name": "MCP Swift SDK 1.0 and Tier 1",
+            "provider": "Model Context Protocol",
+            "summary": "The Swift SDK reaches 1.0 and Tier 1, with July 2026 specification coverage on Apple platforms and Linux.",
+            "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/"
+        },
+        {
+            "domain": "app_agents",
+            "category": "workflow_lowcode",
+            "date": "2026-12-17",
+            "name": "Mistral Studio Workflows GA",
+            "provider": "Mistral AI",
+            "summary": "Workflows reaches general availability following SDK v4 and the natural-language workflow builder.",
+            "url": "https://docs.mistral.ai/resources/release-notes"
+        },
+        {
+            "domain": "swe_agents",
+            "category": "autonomous_swe_agent",
+            "date": "2026-12-17",
+            "name": "Lovable native mobile apps beta",
+            "provider": "Lovable",
+            "summary": "Adds native iPhone and Android app building in beta and bidirectional Azure DevOps synchronization.",
+            "url": "https://docs.lovable.dev/changelog"
         }
     ]
 }

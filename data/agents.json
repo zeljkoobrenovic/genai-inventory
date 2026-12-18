@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-10-10",
+    "updated_at": "2026-12-18",
     "categories": [
         {
             "category": "app_agent_platform",
@@ -40,12 +40,17 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Type-safe agent framework with structured outputs, tools, MCP, durable execution, and realtime model support. v2.52.0 (September 30) adds workspaces so harness tools (Coder, Shell, FileSystem) run locally or in E2B, Modal, or Fly.io Sprite sandboxes, and folds pydantic-ai-harness into every release; v2.55.0 (October 9) adds a `Conversation` object carried between runs, cross-provider prompt caching, and Postgres message/media stores, and requires Python 3.11+.",
+            "notes": "Type-safe Python framework for agents, tools, structured outputs, and durable execution. v2.82.0 (December 16) adds public durable-engine conformance checks, per-run-step dynamic capabilities, explicit decision-model rubrics, and end-user attribution.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.40.0",
                     "date": "2026-09-05"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/pydantic/pydantic-ai/releases/tag/v2.82.0",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -56,7 +61,7 @@
             "deployment_modes": [
                 "Library (Python/TypeScript)"
             ],
-            "notes": "Framework for agents, handoffs, sessions, tracing, guardrails, and sandboxed execution. v0.23.0 (October 1) adds configurable MCP listing page limits, opt-in Docker sandbox removal protection, configurable memory-consolidation turns, and an encrypted session-history scan budget, plus redaction of tool failure details and stricter tool-approval scoping.",
+            "notes": "Framework for agents, handoffs, sessions, tracing, and guardrails. Stable Python v0.27.0 (December 9) adds tool-call identifiers to realtime events and tracing; the separate v1.0.0-alpha.7 prerelease (December 14) extends Code Mode to stored Responses and adds specialists and concurrent children to its experimental Temporal adapter.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -67,6 +72,11 @@
                     "title": "Official release notes",
                     "url": "https://github.com/openai/openai-agents-python/releases/tag/v0.21.1",
                     "date": "2026-08-16"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/openai/openai-agents-python/releases",
+                    "date": "2026-12-14"
                 }
             ]
         },
@@ -78,13 +88,18 @@
                 "Library (Python/TypeScript)",
                 "Self-hosted runtime"
             ],
-            "notes": "Agent SDK built on Claude Code, with sessions, file and shell tools, permissions, hooks, subagents, skills, plugins, and MCP. Python v0.2.153 (September 15) adds system-prompt snapshots and v0.2.158 (September 23) a `verbatim_prompts` option; v0.2.165 (October 8) bundles Claude CLI 2.1.294.",
+            "notes": "Agent SDK built on Claude Code, with sessions, file and shell tools, permissions, hooks, subagents, skills, plugins, and MCP. Python v0.2.199 was released December 17.",
             "url": "https://code.claude.com/docs/en/agent-sdk/overview",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.152",
                     "date": "2026-09-02"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/anthropics/claude-agent-sdk-python/releases/tag/v0.2.199",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -96,13 +111,18 @@
                 "Library (.NET/Python/Go)",
                 "Open source"
             ],
-            "notes": "Successor to AutoGen and Semantic Kernel for provider-neutral agents, workflows, checkpoints, approvals, and Foundry integration. Python 1.18-1.19 (September 10-18) add shared vector-store abstractions with Azure AI Search, Redis, Cosmos DB, Qdrant, Postgres, and MongoDB connectors; 1.20.0 (October 2) redesigns Foundry hosting around persistent sandbox-isolated sessions and adds native computer use, and 1.21.0 (October 8) adds a maximum reasoning-effort option and an Oracle vector store.",
+            "notes": "Framework for provider-neutral agents, workflows, approvals, and Foundry integration. Python 1.28.0 (December 15) separates the Foundry hosting release candidate into shared infrastructure and protocol-specific hosts, makes A2A hosting optional, and preserves Responses API native search history for replay.",
             "url": "https://learn.microsoft.com/en-us/agent-framework/overview/",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.17.0",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/microsoft/agent-framework/releases/tag/python-1.28.0",
+                    "date": "2026-12-15"
                 }
             ]
         },
@@ -113,13 +133,18 @@
             "deployment_modes": [
                 "Library (Python/TypeScript/Go/Java)"
             ],
-            "notes": "Open-source framework for agents, tools, workflows, evaluation, and Google Cloud deployment, with Python, TypeScript, Go, and Java libraries. Python 2.9.0 (September 10) adds automatic model failover, a LiveKit voice runner, YAML-defined graph workflows, and MCP SDK 2.x; 2.10.0 (September 24) adds skill lifecycles and efficiency eval metrics, and 2.11.0 (October 1) adds run cancellation, tool confirmation in workflows, a ModelConsultTool, and a SQLite memory service.",
+            "notes": "Open-source framework for agents, tools, workflows, evaluation, and Google Cloud deployment. Python 2.17.0 adds multi-question classification with the Decisions API, complete App export as an MCP server, and live session context changes; 2.17.1 (December 17) forwards session IDs to LiteLLM and improves unversioned Gemini model compatibility.",
             "url": "https://google.github.io/adk-docs/",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/google/adk-python/releases/tag/v2.8.0",
                     "date": "2026-08-26"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/google/adk-python/releases",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -130,13 +155,18 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "OpenAI's primary agent API, with persistent conversations, built-in tools, remote MCP, and programmatic tool calling. Prompt Cache Diagnostics became generally available September 8; GPT-6.1 Sol (September 29) brings Multi-agent in beta through the Responses API, and an Ultrafast service tier (service_tier: \"ultrafast\") followed for GPT-6 Astra and, on October 8, GPT-6.1 Sol.",
+            "notes": "OpenAI's agent API with conversation state, built-in tools, and remote MCP. GPT-6.3 Astra support (December 11) adds direct audio input, a video-understanding tool, and persistent reasoning in beta for tool-using turns of up to 24 hours.",
             "url": "https://platform.openai.com/docs/api-reference/responses",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://developers.openai.com/api/docs/changelog",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://developers.openai.com/api/docs/changelog",
+                    "date": "2026-12-11"
                 }
             ]
         },
@@ -171,12 +201,17 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Claude's API for text, image, and structured tool use, with computer and browser toolsets. September added on-demand compaction (beta, September 14), cache diagnostics GA (September 23), and tools defined in mid-conversation system messages without breaking the prompt cache (beta, September 22) alongside Claude Opus 5.5, Sonnet 5.5, and Haiku 5.5 launches; October 7 SDK releases add beta helper classes that run the computer-use and browser-use tool loop.",
+            "notes": "Claude's API for multimodal messages, structured tool use, and computer interaction. OpenTelemetry export became generally available December 16, with tracing for advisor calls, MCP requests, and OpenAI-compatible chat-completion requests.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://platform.claude.com/docs/en/release-notes/overview",
                     "date": "2026-08-19"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -187,8 +222,15 @@
             "deployment_modes": [
                 "GCP"
             ],
-            "notes": "Google Cloud's managed agent platform, including config-driven Managed Agents, Agent Engine, enterprise search and grounding, tools, A2A interoperability, sandboxed execution, and persistent state. Computer Use and Shell sandboxes became generally available September 9 with VPC Service Controls, CMEK, and pause/resume, and Agent Platform SDK for Python 2.0.1 (September 18) moves the agent surface into a separate google-cloud-agentplatform package.",
-            "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents"
+            "notes": "Google Cloud platform for managed agents, tools, memory, evaluation, and governance. Semantic governance policies became generally available December 11; December 16 adds policy-level dry runs, and December 17 extends the Security page to the US jurisdictional console.",
+            "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/agents",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+                    "date": "2026-12-17"
+                }
+            ]
         },
         {
             "name": "Microsoft Foundry Agent Service",
@@ -197,8 +239,20 @@
             "deployment_modes": [
                 "Azure"
             ],
-            "notes": "Managed platform for prompt agents and hosted code agents, with Responses-compatible endpoints, model choice, tools, identity, scaling, observability, private networking, evaluations, and A2A support.",
-            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview"
+            "notes": "Managed platform for prompt and hosted agents with tools, identity, observability, and private networking. November documentation extends model-router compatibility across native tools, including preview A2A, Work IQ, Fabric IQ, and memory search; Foundry Toolkit also previews the managed Microsoft Copilot harness for prompt agents.",
+            "url": "https://learn.microsoft.com/en-us/azure/foundry/agents/overview",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://learn.microsoft.com/azure/foundry/openai/how-to/model-router-agents",
+                    "date": "2026-11"
+                },
+                {
+                    "title": "Microsoft Copilot harness support in Foundry Toolkit",
+                    "url": "https://azure.microsoft.com/en-us/updates?id=581468",
+                    "date": "2026-11-21"
+                }
+            ]
         },
         {
             "name": "Amazon Bedrock AgentCore",
@@ -207,7 +261,14 @@
             "deployment_modes": [
                 "AWS"
             ],
-            "notes": "Managed runtime and services for agents, including harness, browser, code interpreter, memory, identity, gateway, observability, evaluations, policies, and AWS Agent Registry. September 2026 added harness lifecycle hooks (Lambda allow/deny plus SNS/EventBridge notifications), persistent interactive shells over WebSocket, an Identity Consent Portal, and TypeScript framework support in Evaluations; October brought Gateway support for targets with private-CA TLS certificates."
+            "notes": "Managed services for agent runtime, memory, identity, tools, evaluation, and governance. December releases make Runtime V2 the default for new runtimes, add a Rust SDK and workload quarantine, and extend policies to third-party guardrails and streamed-response controls.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/release-notes.html",
+                    "date": "2026-12"
+                }
+            ]
         },
         {
             "name": "OpenRouter Actions",
@@ -225,7 +286,14 @@
             "deployment_modes": [
                 "Library (Python/JS)"
             ],
-            "notes": "Agent framework for tool calling, model integrations, middleware, and memory, built on LangGraph for durable, stateful agents. langchain 1.4.3 (September 28) adds Bedrock Mantle models to `init_chat_model` and repairs invalid tool calls in `create_agent`; 1.4.4 (October 8) retries summarization on context overflow."
+            "notes": "Framework for composing model, retrieval, and agent workflows. LangChain 1.7.0 (December 15) fixes PII redaction before streaming or persistence; langchain-openai 1.8.11 (December 17) adds Responses custom-tool input deltas and persistent-reasoning output support.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/langchain-ai/langchain/releases",
+                    "date": "2026-12-17"
+                }
+            ]
         },
         {
             "name": "LangGraph",
@@ -234,12 +302,17 @@
             "deployment_modes": [
                 "Library (Python/JS)"
             ],
-            "notes": "Graph-based runtime for stateful agents with durable execution, interrupts, resumable workflows, and human review. 1.2.12 (September 21) adds a `response_schema` to `interrupt()`, the CLI 0.4.32 (September 23) adds self-hosted deployment options, and 1.2.13 (October 5) fixes checkpoint forking and replay.",
+            "notes": "Graph-based runtime for stateful agents and durable workflows. v1.3.4 (December 16) deprecates per-invocation step_timeout; checkpoint 4.4.1 tightens allowed-module enforcement for legacy serialized constructors.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/langchain-ai/langgraph/releases/tag/sdk%3D%3D0.4.4",
                     "date": "2026-08-27"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/langchain-ai/langgraph/releases",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -250,7 +323,14 @@
             "deployment_modes": [
                 "Library (Python/JS)"
             ],
-            "notes": "RAG-first agents, tools, routers, observability; integrates with many vector stores."
+            "notes": "Framework for retrieval, data connectors, and agent workflows. v0.14.26 (November 13) refreshes integration dependency locks and raises affected Python version requirements for security fixes.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/run-llama/llama_index/releases/tag/v0.14.26",
+                    "date": "2026-11-13"
+                }
+            ]
         },
         {
             "name": "Semantic Kernel",
@@ -259,7 +339,14 @@
             "deployment_modes": [
                 "Library (.NET/Python/JS)"
             ],
-            "notes": "Established Microsoft SDK for plugins, connectors, memory, and agent orchestration. Microsoft Agent Framework is its direct next-generation successor; migration guidance is available for active projects."
+            "notes": "Microsoft SDK for plugins, connectors, memory, and orchestration, with Microsoft Agent Framework as its successor. Python 1.48.0 (December 8) requires Python 3.11+, tightens tool-argument and download-path validation, and improves final-answer streaming when automatic invocation limits are reached.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/microsoft/semantic-kernel/releases/tag/python-1.48.0",
+                    "date": "2026-12-08"
+                }
+            ]
         },
         {
             "name": "DSPy",
@@ -268,7 +355,14 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Declarative LLM programming framework that optimizes prompts and weights for chains and agents. DSPy 3.4.0 (September 25) adds Jev integration through the TypeSafe client, with experimental `Noul`, `Choice`, and `Score` decision types that return probabilities and confidence, and starts the LM-type migration due by 3.5."
+            "notes": "Framework for programming and optimizing language-model pipelines. DSPy 3.5 (November 10) graduates RLM, Flex, and GEPA, adds persistent conversation history and richer tool results, and introduces a lighter provider layer with new routing and adapter defaults.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/stanfordnlp/dspy/releases/tag/3.5.0",
+                    "date": "2026-11-10"
+                }
+            ]
         },
         {
             "name": "Haystack Agents",
@@ -277,7 +371,14 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Pipelines and agents with strong RAG and tool integration. Haystack 3.2.0 (September 24) adds an experimental SummarizationCompactor for agent context compaction and a TokenBudgetHook that caps tokens per agent run; 3.3.0 (October 1) speeds up SentenceWindowRetriever and fixes CJK BM25 tokenization."
+            "notes": "Framework for retrieval pipelines and tool-using agents. Haystack 3.6.0 (December 10) adds experimental hooks for a fallback final answer after exhausted agent steps and per-tool call budgets.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/deepset-ai/haystack/releases/tag/v3.6.0",
+                    "date": "2026-12-10"
+                }
+            ]
         },
         {
             "name": "Temporal.io",
@@ -286,7 +387,14 @@
             "deployment_modes": [
                 "Self-host/SaaS"
             ],
-            "notes": "Durable workflow orchestration used for long-running agent processes, providing retries, state persistence, and production reliability; often paired with OpenAI Agents SDK or LangGraph. Server v1.32.0 (September 11) makes Standalone Activities generally available and previews Standalone Nexus Operations started directly from a client."
+            "notes": "Durable workflow orchestration for long-running agent processes, with persistent state and retries. Server 1.33.0 (December 17) adds visibility-query improvements, public-preview Nexus endpoint encryption, and prerelease workflow and schedule time-skipping; self-hosted upgrades require a Visibility schema update.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/temporalio/temporal/releases/tag/v1.33.0",
+                    "date": "2026-12-17"
+                }
+            ]
         },
         {
             "name": "Model Context Protocol (MCP)",
@@ -295,7 +403,24 @@
             "deployment_modes": [
                 "Library/SDK (Python, TypeScript, C#, Java)"
             ],
-            "notes": "Open interoperability standard (2024) for exposing tools, data, and prompts to AI applications; adopted across OpenAI, Anthropic, Google, Microsoft, and most agent frameworks. The 2026-07-28 specification (published July 28, 2026) makes the protocol core stateless (no session handshake), adds Multi Round-Trip Requests, header-based routing, cacheable list results, hardened authorization (DCR deprecated in favor of CIMD), and a formal extensions framework (Tasks, MCP Apps, Enterprise Managed Authorization); Roots, Sampling, and Logging are deprecated. Tier 1 SDKs: TypeScript, Python, Go, C# (Rust in beta)."
+            "notes": "Open protocol for exposing tools, resources, and prompts to AI applications. The July 28 specification remains the current published revision; October 30 and December 17 announcements document Tier 1 conformance for the Ruby and Swift SDKs, while file transfer remains an experimental extension.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://blog.modelcontextprotocol.io/",
+                    "date": "2026-12-17"
+                },
+                {
+                    "title": "The official Swift SDK for MCP reaches Tier 1",
+                    "url": "https://blog.modelcontextprotocol.io/posts/swift-sdk-tier-1/",
+                    "date": "2026-12-17"
+                },
+                {
+                    "title": "The official Ruby SDK for MCP reaches Tier 1",
+                    "url": "https://blog.modelcontextprotocol.io/posts/ruby-sdk-tier-1/",
+                    "date": "2026-10-30"
+                }
+            ]
         },
         {
             "name": "Agent2Agent Protocol (A2A)",
@@ -316,8 +441,15 @@
                 "Open protocol",
                 "SDKs"
             ],
-            "notes": "Event-based protocol connecting agent backends to interactive frontends, covering streaming messages, tool calls, shared state, generative UI, and human-in-the-loop interaction. AG-UI 1.0 (September 17) freezes the specification and JSON Schema, with generated 1.0 SDKs for TypeScript, Python, and .NET and protobuf wire support.",
-            "url": "https://docs.ag-ui.com/introduction"
+            "notes": "Protocol connecting agents to interactive user interfaces through streamed events, shared state, and tool interactions. The December 15 release updates the Antigravity adapter to 0.2.2 with stronger MCP approval handling and frontend-tool collision checks.",
+            "url": "https://docs.ag-ui.com/introduction",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/ag-ui-protocol/ag-ui/releases/tag/release%2F2026-12-15",
+                    "date": "2026-12-15"
+                }
+            ]
         },
         {
             "name": "AutoGen",
@@ -326,7 +458,16 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Established conversational multi-agent framework with tool, model, human, and group-chat patterns. Microsoft Agent Framework is its direct next-generation successor; migration guidance is available for active projects."
+            "notes": "Conversational multi-agent framework for tools, models, human input, and group-chat patterns. Microsoft archived the repository on November 20, 2026; it is read-only, with Microsoft Agent Framework as its successor.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/microsoft/autogen/releases",
+                    "date": "2026-11-20"
+                }
+            ],
+            "status": "archived",
+            "archived_at": "2026-11-20"
         },
         {
             "name": "crewAI",
@@ -335,7 +476,14 @@
             "deployment_modes": [
                 "Library (Python/JS)"
             ],
-            "notes": "Role-based multi-agent teams, tasks, tools, flows, skills, and process supervision. 1.15.22-1.15.27 releases (September 16-October 9) add an `llm_overlay` to route agent roles to models, native Gemini 3.8 Flash, `crewai eval` with multi-model comparison and per-run cost tracking, Oracle integrations, an experimental job lifecycle runner, and DeepInfra as a provider."
+            "notes": "Framework for coordinating agents and persistent flows. v1.15.52 (December 11) graduates conversational agents and agent projects from experimental status, adds persisted-state inspection, and expands decision-model routing, guardrails, and asynchronous tools.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/crewAIInc/crewAI/releases/tag/1.15.52",
+                    "date": "2026-12-11"
+                }
+            ]
         },
         {
             "name": "FlowiseAI",
@@ -353,7 +501,14 @@
             "deployment_modes": [
                 "Self-host/SaaS"
             ],
-            "notes": "Workflow automation platform with LLM nodes, tools, and webhooks to operationalize agents. n8n Agents (preview on Cloud, beta self-hosted, from v2.32.3; announced August 5, 2026) are define-once agents with their own tab, usable from chat, workflows, Slack/Telegram/Linear channels, or schedules, with MCP tools, skills, sub-agents, memory, versioning, and approvals."
+            "notes": "Workflow automation platform with AI agents and tool integrations. n8n 3.6 (December 8) adds simplified Microsoft Teams setup for preview agents and makes its conversational workflow Assistant available on self-hosted Business and Enterprise plans.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.n8n.io/changelog",
+                    "date": "2026-12-08"
+                }
+            ]
         },
         {
             "name": "Zapier AI Actions",
@@ -362,7 +517,15 @@
             "deployment_modes": [
                 "SaaS"
             ],
-            "notes": "Natural-language actions that let agents operate 6000+ SaaS apps securely."
+            "notes": "Legacy natural-language action integration for connecting AI tools to Zapier applications. Zapier’s July 13, 2026 support notice says AI Actions is no longer developed or supported and directs users to Zapier MCP.",
+            "sources": [
+                {
+                    "title": "Official product release notes",
+                    "url": "https://help.zapier.com/hc/en-us/articles/21076527967117-Boost-your-productivity-with-OpenAI-GPTs-and-Zapier",
+                    "date": "2026-07-13"
+                }
+            ],
+            "status": "deprecated"
         },
         {
             "name": "Langfuse",
@@ -371,7 +534,7 @@
             "deployment_modes": [
                 "Self-host/SaaS"
             ],
-            "notes": "Agent tracing, prompt management, datasets, and evaluation platform; v4 became generally available August 17. September added evaluator backfills over up to six months of past observations (September 7), sandboxed bulk analysis by the Langfuse Assistant, rebuilt experiment results, and a Jev-as-a-judge evaluator option; Langfuse Cloud becomes v4-only on November 16.",
+            "notes": "Agent tracing, prompt management, datasets, and evaluation platform. December 10 adds beta management of whole-trace evaluation rules through the public API and MCP; December 17 adds custom facets for grouping traces in Topics.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -382,6 +545,16 @@
                     "title": "Official release notes",
                     "url": "https://langfuse.com/changelog/2026-08-27-stable-evaluator-api",
                     "date": "2026-08-27"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://langfuse.com/changelog/2026-12-10-trace-evaluations-api-mcp",
+                    "date": "2026-12-10"
+                },
+                {
+                    "title": "Custom facets in Topics",
+                    "url": "https://langfuse.com/changelog/2026-12-17-topics-custom-facets",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -392,7 +565,14 @@
             "deployment_modes": [
                 "SaaS"
             ],
-            "notes": "Experiment tracking plus eval pipelines and dashboards for agent performance."
+            "notes": "Experiment tracking, agent tracing, and evaluation tools. Weave 0.54.0 (October 23) removes deprecated server-module aliases following the server's move to wandb/core; 0.54.1 (November 5) improves TypeSafe state handling and records OpenAI Agents tool model-call IDs.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/wandb/weave/releases",
+                    "date": "2026-11-05"
+                }
+            ]
         },
         {
             "name": "OpenAI Evals",
@@ -401,7 +581,21 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Regression tests and dataset-driven evals to guard agent quality over time."
+            "notes": "Hosted evaluation API and dashboard for dataset-driven model and agent testing, shut down on November 30, 2026. OpenAI directs evaluation workflows to Promptfoo; the separate open-source openai/evals repository is distinct from this retired hosted service.",
+            "sources": [
+                {
+                    "title": "Official product release notes",
+                    "url": "https://developers.openai.com/api/reference/resources/evals/methods/list",
+                    "date": "2026-11-30"
+                },
+                {
+                    "title": "OpenAI deprecations: November 30 shutdowns",
+                    "url": "https://developers.openai.com/api/docs/deprecations",
+                    "date": "2026-11-30"
+                }
+            ],
+            "status": "retired",
+            "eol_date": "2026-11-30"
         },
         {
             "name": "AgentScope",
@@ -410,7 +604,14 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Developer-centric agent framework with unified interfaces, async execution, sandboxing, and eval tooling. v2.0.8 (September 8) adds a realtime voice agent, an A2AAgent, and agent-driven context compression; v2.0.9 (September 28) adds experimental standard operating procedures, a TeamPipeline, OpenAI Realtime, Gemini Live, and Grok Voice models, and a terminal UI."
+            "notes": "Agent framework with asynchronous execution, sandboxing, voice, retrieval, and evaluation tools. v2.0.13 (December 8) adds MiniMax voice cloning and newer model cards, alongside fixes for document parsing, uploads, realtime sessions, and background-task handling.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/agentscope-ai/agentscope/releases/tag/v2.0.13",
+                    "date": "2026-12-08"
+                }
+            ]
         },
         {
             "name": "Agent Lightning",
@@ -419,7 +620,14 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Microsoft's RL training framework for agents, decoupled from agent execution, with integrations for LangChain, OpenAI Agents SDK, and AutoGen. v1.0.2 (September 29) adds MoE coding-agent training for Qwen3.5-35B-A3B with CISPO and expert-routing replay, and passes image inputs from rollout traces into training."
+            "notes": "Microsoft's reinforcement-learning framework for agents, decoupled from agent execution. v1.0.4 (December 9) fixes reward handling in truncated trajectories, sandboxes Kubernetes job-template rendering, and validates evaluation batch settings before training starts.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/microsoft/agent-lightning/releases/tag/v1.0.4",
+                    "date": "2026-12-09"
+                }
+            ]
         },
         {
             "name": "Cerebrum (AIOS SDK)",
@@ -446,7 +654,14 @@
             "deployment_modes": [
                 "Library (Python)"
             ],
-            "notes": "Rail-spec safety & grounded flows; complements NVIDIA NIM and RAG stacks."
+            "notes": "Toolkit for policy checks around model and agent interactions. v0.25.0 (November 19) adds checks on agent tool calls and results, coding-agent hooks, and an experimental gateway; direct LLMRails and Colang runtimes are deprecated, with removal planned no earlier than 0.27.0.",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/NVIDIA-NeMo/Guardrails/releases/tag/v0.25.0",
+                    "date": "2026-11-19"
+                }
+            ]
         },
         {
             "name": "Rebuff",
@@ -476,8 +691,15 @@
                 "Library (TypeScript)",
                 "Self-host/Cloud"
             ],
-            "notes": "TypeScript agent framework with agents, tools, workflows, memory, RAG, evals, observability, MCP, and AG-UI. Core 1.68 (September 23) ships `@mastra/mcp` 2.0 on the MCP 2026-07-28 revision and Azure AI Search and Weaviate vector stores; 1.70 (September 25) adds per-request model routing, and 1.75 (October 7) adds span queries with token/cost aggregation and a stable `@mastra/connect` 1.0 with Microsoft Teams channels.",
-            "url": "https://mastra.ai/"
+            "notes": "TypeScript framework for agents, workflows, memory, and tools. Core 1.90.0 (December 17) adds enterprise Vault storage and scoped grants, enterprise agent identities with short-lived WorkOS tokens, semantic knowledge search, and deduplicated cross-process notifications.",
+            "url": "https://mastra.ai/",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/mastra-ai/mastra/releases/tag/%40mastra%2Fcore%401.90.0",
+                    "date": "2026-12-17"
+                }
+            ]
         },
         {
             "name": "Claude Managed Agents",
@@ -487,7 +709,7 @@
                 "Managed cloud service",
                 "Self-hosted sandbox integration"
             ],
-            "notes": "Managed Claude agent service with environments, skills, memory stores, and deployment controls. September 10 added an auto permission policy that lets the server run, deny, or pause each tool call for approval, plus ant CLI 1.32 to attach a terminal to a running session; October 9 added dynamic workflows (beta), where an agent writes a program that runs many agents in phases.",
+            "notes": "Managed agent runtime with durable sessions, tools, identity, and governance. Amazon Bedrock support entered beta December 1; December 9 adds custom-tool permission policies and beta asynchronous tools, and OpenTelemetry export became generally available December 16.",
             "url": "https://platform.claude.com/docs/en/release-notes/overview",
             "sources": [
                 {
@@ -499,6 +721,11 @@
                     "title": "Official release notes",
                     "url": "https://platform.claude.com/docs/en/release-notes/overview",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -529,7 +756,7 @@
                 "SaaS/API",
                 "Telephony"
             ],
-            "notes": "Platform for building, deploying, and monitoring voice agents on telephony. September added a hosted Voice Agents MCP server (September 16) and regression tests with simulated users graded by an AI judge (September 17); Bulbul V4 voices became selectable per agent on October 6.",
+            "notes": "Platform for building, deploying, and monitoring telephony voice agents. The December 10 update lets users edit active inbound deployments and outbound campaigns without pausing traffic, and extends outbound campaign duration to 400 days.",
             "url": "https://docs.sarvam.ai/conversations/releases",
             "sources": [
                 {
@@ -541,6 +768,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.sarvam.ai/conversations/releases",
                     "date": "2026-08-20"
+                },
+                {
+                    "title": "Official product release notes",
+                    "url": "https://docs.sarvam.ai/changelog",
+                    "date": "2026-12-10"
                 }
             ]
         },
@@ -551,13 +783,18 @@
             "deployment_modes": [
                 "Gemini Enterprise web app"
             ],
-            "notes": "Workflow Builder, formerly Agent Designer, became generally available September 3. Builds scheduled or on-demand workflows, connects enterprise applications, imports ADK and A2A agents, and makes workflows and chat agents available through chat mentions under administrator controls.",
+            "notes": "Visual workflow builder in Gemini Enterprise for agents, integrations, and scheduled automation. Since December 9, Gemini Agent steps can include existing or newly created skills, configured directly or added through the assistant.",
             "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes?authuser=993749347",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+                    "date": "2026-12-09"
                 }
             ]
         },
@@ -570,7 +807,7 @@
                 "CLI",
                 "Local web interface"
             ],
-            "notes": "Developer preview of DeepSeek's open-source agent runtime, built on Cordis with a plugin-based architecture; the dsh CLI starts a local web interface. v0.2.0-rc.1 (September 28) is the first 0.2.0 release candidate, moving automations into an optional plugin pack, and v0.2.1-alpha.2 (October 9) adds an experimental Git Worktrees plugin, shared AGENTS.md instructions, and working-directory APIs in the TypeScript and Python SDKs.",
+            "notes": "Developer preview of DeepSeek's open-source, plugin-based agent runtime with CLI and local web interfaces. The 0.3.0 release candidate series reached rc.4 on December 17, including a Bash-tool argument compatibility fix; it remains a prerelease.",
             "url": "https://github.com/deepseek-ai/deepseek-harness",
             "sources": [
                 {
@@ -582,6 +819,11 @@
                     "title": "DeepSeek Harness September 4 development",
                     "url": "https://github.com/deepseek-ai/deepseek-harness/commits/master/",
                     "date": "2026-09-04"
+                },
+                {
+                    "title": "Official release notes",
+                    "url": "https://github.com/deepseek-ai/deepseek-harness/releases/tag/dsh-v0.3.0-rc.4",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -593,8 +835,109 @@
                 "Managed cloud service",
                 "Self-hosted sandbox integration"
             ],
-            "notes": "OpenAI's managed agent API built on the Codex harness, with durable sessions, streaming, custom tools and MCP servers, and OpenAI-hosted or customer-provided sandboxes; public beta since September 10, 2026. Computer use in an OpenAI-hosted browser was added September 29.",
-            "url": "https://openai.com/index/introducing-the-agents-api/"
+            "notes": "Public-beta managed agent API with durable sessions and hosted tool execution. Outcome evaluation (December 14) lets a separate evaluator assess an agent's work against supplied criteria and request a revision within a configured iteration limit.",
+            "url": "https://openai.com/index/introducing-the-agents-api/",
+            "sources": [
+                {
+                    "title": "Official release notes",
+                    "url": "https://developers.openai.com/api/docs/changelog",
+                    "date": "2026-12-14"
+                }
+            ]
+        },
+        {
+            "name": "Deep Agents",
+            "provider": "LangChain",
+            "category": "app_agent_framework",
+            "deployment_modes": [
+                "Library (Python)",
+                "Self-hosted runtime"
+            ],
+            "notes": "Open-source agent harness with filesystem tools, planning, subagents, and skills. Python 0.7.53 shipped December 14, with recent fixes to automatic summaries and prompt-cache reuse.",
+            "url": "https://github.com/langchain-ai/deepagents",
+            "sources": [
+                {
+                    "title": "Deep Agents releases",
+                    "url": "https://github.com/langchain-ai/deepagents/releases",
+                    "date": "2026-12-14"
+                },
+                {
+                    "title": "Introducing Managed Deep Agents",
+                    "url": "https://www.langchain.com/blog/introducing-managed-deep-agents",
+                    "date": "2026-11-02"
+                }
+            ]
+        },
+        {
+            "name": "LangSmith Managed Deep Agents",
+            "provider": "LangChain",
+            "category": "app_agent_platform",
+            "deployment_modes": [
+                "LangSmith Cloud",
+                "SaaS/API"
+            ],
+            "notes": "Public-beta managed service for deploying the Deep Agents harness from a project folder. Its November 2 update documents durable threads, sandbox execution, persistent memory, schedules, per-user identity, and LangSmith tracing.",
+            "url": "https://www.langchain.com/blog/introducing-managed-deep-agents",
+            "sources": [
+                {
+                    "title": "Introducing Managed Deep Agents (updated November 2)",
+                    "url": "https://www.langchain.com/blog/introducing-managed-deep-agents",
+                    "date": "2026-11-02"
+                }
+            ]
+        },
+        {
+            "name": "Mistral Studio Managed Agents",
+            "provider": "Mistral AI",
+            "category": "app_agent_platform",
+            "deployment_modes": [
+                "SaaS/API"
+            ],
+            "notes": "Managed agent service released November 5, with HTTP API connectors, tracing, managed evaluation datasets, offline evaluation SDK, and evaluation of live traffic in Mistral Studio.",
+            "url": "https://docs.mistral.ai/resources/release-notes",
+            "sources": [
+                {
+                    "title": "Mistral release notes: Managed Agents",
+                    "url": "https://docs.mistral.ai/resources/release-notes",
+                    "date": "2026-11-05"
+                }
+            ]
+        },
+        {
+            "name": "Mistral Studio Workflows",
+            "provider": "Mistral AI",
+            "category": "workflow_lowcode",
+            "deployment_modes": [
+                "SaaS/API",
+                "SDK"
+            ],
+            "notes": "Studio workflow platform for building automations with natural-language instructions, webhooks, and triggers. Workflows SDK v4 shipped December 3, and Workflows reached general availability December 17.",
+            "url": "https://docs.mistral.ai/resources/release-notes",
+            "sources": [
+                {
+                    "title": "Mistral release notes: Workflows general availability",
+                    "url": "https://docs.mistral.ai/resources/release-notes",
+                    "date": "2026-12-17"
+                }
+            ]
+        },
+        {
+            "name": "Volcano Managed Agents",
+            "provider": "ByteDance / Volcano Engine",
+            "category": "app_agent_platform",
+            "deployment_modes": [
+                "Managed cloud",
+                "Hybrid tools and filesystem"
+            ],
+            "notes": "Managed agent-loop service announced December 16, with autoscaling, OpenViking cross-session memory, search, and execution observability. Tool execution, files, and networking can remain within the customer's environment while model inference and orchestration run in the cloud.",
+            "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+            "sources": [
+                {
+                    "title": "Volcano Engine FORCE: enterprise agent infrastructure",
+                    "url": "https://docs.volcengine.com/docs/force/02-efficiency-growth-agent-foundation?lang=zh",
+                    "date": "2026-12-16"
+                }
+            ]
         }
     ],
     "scope": "ai_application_development_agents",

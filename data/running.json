@@ -1,5 +1,5 @@
 {
-    "updated_at": "2026-10-10",
+    "updated_at": "2026-12-18",
     "categories": [
         {
             "category": "managed_api_llm",
@@ -55,7 +55,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed GPT-6 Astra, Sol, and Luna and GPT-6.1 Sol, plus image, voice, realtime, and embeddings APIs. The Agents API entered public beta on September 10 (hosted-browser computer use added September 29); Ultrafast mode now covers GPT-6 Astra and GPT-6.1 Sol, and a beta Decisions API launched October 6.",
+            "notes": "Managed GPT-6.3 Astra, GPT-6.2 Astra/Sol, GPT-6.1 Terra, GPT Image 2.6 and GPT Live 1.1 APIs, with restricted access to GPT-6 Cyber and GPT-6 Rosalind. Decisions became generally available October 22; GPT-6.3 Astra added persistent inference in beta on December 11. Self-serve fine-tuning shut down December 15, while existing fine-tuned models remain usable until their base models retire.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -71,6 +71,16 @@
                     "title": "Official release notes",
                     "url": "https://developers.openai.com/api/docs/changelog",
                     "date": "2026-08-21"
+                },
+                {
+                    "title": "OpenAI API release notes",
+                    "url": "https://developers.openai.com/api/docs/changelog",
+                    "date": "2026-12-15"
+                },
+                {
+                    "title": "OpenAI API deprecations",
+                    "url": "https://developers.openai.com/api/docs/deprecations",
+                    "date": "2026-12-15"
                 }
             ]
         },
@@ -81,7 +91,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Claude 5.5 models: Opus 5.5 (September 22, $4/$20 per million tokens, fast mode in research preview), Sonnet 5.5 (September 28), and Haiku 5.5 (October 7, 1M-token context), alongside Fable 5.1. Managed Agents gained auto permission policies and beta dynamic multi-agent workflows; Sonnet 4.5 retires from the API on November 30.",
+            "notes": "Managed Claude 5.5 and Fable 5.2 APIs, with Mythos 5.2 limited to verified organizations. Asynchronous tools entered beta December 9 and OpenTelemetry support became generally available December 16. Sonnet 4.5 and Opus 4.8 fast mode retired from the Claude API on November 30; standard Opus 4.8 remains available.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -97,6 +107,16 @@
                     "title": "Official release notes",
                     "url": "https://platform.claude.com/docs/en/release-notes/overview",
                     "date": "2026-08-10"
+                },
+                {
+                    "title": "Claude API release notes",
+                    "url": "https://platform.claude.com/docs/en/release-notes/overview",
+                    "date": "2026-12-16"
+                },
+                {
+                    "title": "Fable 5.2 release",
+                    "url": "https://platform.claude.com/docs/en/models/fable-5-2/whats-new-fable-5-2",
+                    "date": "2026-11-09"
                 }
             ]
         },
@@ -107,7 +127,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Gemini 3.8 Flash, Gemini 3.8 Live audio-to-audio models (GA September 15), Gemini 3.8 Flash TTS and Flash-Lite TTS with voice design and replication (GA September 22), and Nano Banana 2.1 image generation (GA October 6). Gemini 3.7 Flash and 3.5 Flash were deprecated on October 8 and are routed to newer Flash models.",
+            "notes": "Managed Gemini 4 Carbon, Hydrogen and Neon, alongside Gemini Omni 1.2 Flash, Genie 4, Nano Banana 3 and Lyria 4 media models. December releases added transcription, translation and full-duplex live APIs, plus Gemini Decision 2. Gemini 4 Argon now redirects to Carbon; older 2.5 Pro/Flash and Omni 1.1 Flash identifiers also redirect to successor models.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -123,6 +143,11 @@
                     "title": "Official release notes",
                     "url": "https://ai.google.dev/gemini-api/docs/changelog",
                     "date": "2026-08-26"
+                },
+                {
+                    "title": "Gemini API release notes",
+                    "url": "https://aistudio.google.com/docs/changelog",
+                    "date": "2026-12-16"
                 }
             ]
         },
@@ -133,7 +158,7 @@
             "deployment_modes": [
                 "SaaS/API (Azure)"
             ],
-            "notes": "OpenAI models on Azure with enterprise identity, networking, and governance controls. GPT-6 Astra, Sol, and Luna are available in Microsoft Foundry as of September 22 for production agents and high-volume workloads; access depends on deployment availability and quota.",
+            "notes": "OpenAI models on Azure with enterprise identity, networking and governance controls. GPT-6.2 Astra and Sol joined Microsoft Foundry at Ignite on November 17; deployment types and regional capacity vary by model.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -144,6 +169,11 @@
                     "title": "Official release notes",
                     "url": "https://learn.microsoft.com/en-us/azure/foundry/openai/how-to/responses",
                     "accessed_at": "2026-09-06"
+                },
+                {
+                    "title": "Microsoft Foundry at Ignite 2026",
+                    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+                    "date": "2026-11-17"
                 }
             ]
         },
@@ -154,12 +184,22 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Command, Embed, Rerank, and document-intelligence APIs, with Model Vault for isolated inference. Parse launched August 27 at $1.50 per 1,000 pages, with Model Vault and private-infrastructure deployment options.",
+            "notes": "Managed Command, Embed, Rerank, transcription and document-intelligence APIs. Rerank 5 launched October 21, Transcribe 2 and Nano on December 7, and Parse 5.1 on December 16. Model Vault expanded to third-party models and US/EU/Canada deployment on November 3; encrypted vaults remain US-only.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://cohere.com/blog/parse",
                     "date": "2026-08-27"
+                },
+                {
+                    "title": "Cohere release notes",
+                    "url": "https://docs.cohere.com/v2/changelog",
+                    "date": "2026-12-16"
+                },
+                {
+                    "title": "Cohere Model Vault expansion",
+                    "url": "https://docs.cohere.com/v2/changelog",
+                    "date": "2026-11-03"
                 }
             ]
         },
@@ -170,7 +210,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Mistral language, coding, OCR, speech, and moderation models with agent and retrieval tools, plus hosted partner models such as Z.ai GLM 5.3 (GA September 28). Mistral Large 4, an open-weight multimodal MoE model with a 1M-token context window, entered public preview on October 6; OCR 4.0 retired in favour of OCR 4.1.",
+            "notes": "Managed language, coding, audio, OCR and embedding APIs with Studio agent services. Mistral 5 Nano and Flash entered public preview December 17 with downloadable weights; Large 4 weights and reduced token prices arrived October 29. Recent releases include the Voxtral 3 audio suite and Clipstral multimodal embeddings.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -181,6 +221,21 @@
                     "title": "Official release notes",
                     "url": "https://mistral.ai/news/agentic-search/",
                     "date": "2026-08-20"
+                },
+                {
+                    "title": "Mistral 5 Nano and Flash",
+                    "url": "https://mistral.ai/news/mistral-5/",
+                    "date": "2026-12-17"
+                },
+                {
+                    "title": "Mistral Large 4 weights release",
+                    "url": "https://mistral.ai/news/mistral-large-4-oss/",
+                    "date": "2026-10-29"
+                },
+                {
+                    "title": "Mistral release notes",
+                    "url": "https://docs.mistral.ai/resources/release-notes",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -191,9 +246,14 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Jamba/J2 models, text & embeddings.",
+            "notes": "Hosted Jamba models and enterprise model customization. The AI21 post-training platform launched December 16, exposing evaluation and training workflows for customer-specific models alongside AI21 researchers; this does not establish a new public Jamba checkpoint.",
             "sources": [
-                "S9a"
+                "S9a",
+                {
+                    "title": "AI21 post-training platform",
+                    "url": "https://www.ai21.com/blog/ai21-post-training-platform/",
+                    "date": "2026-12-16"
+                }
             ]
         },
         {
@@ -204,9 +264,14 @@
                 "SaaS/API",
                 "EU hosting"
             ],
-            "notes": "Luminous/Alpha family with multimodal & explainability.",
+            "notes": "Hosted Aleph Alpha models for enterprise and public-sector applications. Bienenelfe 1.1 became available to developers through Opper on December 7, with requests routed through Stockholm to Aleph Alpha infrastructure in Germany; its Apache-2.0 weights also support self-hosting.",
             "sources": [
-                "S10"
+                "S10",
+                {
+                    "title": "Aleph Alpha x Opper",
+                    "url": "https://aleph-alpha.com/en/news/aleph-alpha-x-opper/",
+                    "date": "2026-12-07"
+                }
             ]
         },
         {
@@ -216,7 +281,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Grok reasoning, coding, voice, and image-generation models through compatible APIs. Grok 4.7 launched in September with a 500K-token context window and tiered pricing, and Grok Voice Transcribe 2.0 became the default speech-to-text model after 1.0 reached end of life on October 2.",
+            "notes": "Managed Grok text, reasoning, image, video and voice APIs. Grok Voice 3.0 launched October 14 and custom text-moderation guidelines followed October 27. Grok Build 0.1 reached API end of life November 19; ramp rate limits added December 14 can reject sudden usage spikes.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -227,6 +292,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.x.ai/developers/release-notes",
                     "date": "2026-08-28"
+                },
+                {
+                    "title": "Grok API release notes",
+                    "url": "https://docs.grok.com/developers/release-notes",
+                    "date": "2026-12-14"
                 }
             ]
         },
@@ -237,7 +307,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed DeepSeek V4 Pro and V4.1 Flash with Responses-compatible access and 1M-token context. V4.1 Flash, the first model of a new architecture family with native visual understanding, launched September 10 with lower API prices and replaced V4 Flash and V4 Flash Vision.",
+            "notes": "Managed DeepSeek V4 Pro and V4.1 Flash APIs with 1M-token context; deepseek-flash serves the December 14 checkpoint with improved computer use and parallel tool calling. November application APIs added hosted search, URL/file processing, OCR and speech; hosted model search/fetch no longer has a separate tool-call fee.",
             "url": "https://api-docs.deepseek.com/",
             "sources": [
                 {
@@ -249,6 +319,21 @@
                     "title": "Official release notes",
                     "url": "https://api-docs.deepseek.com/news/news260813/",
                     "date": "2026-08-13"
+                },
+                {
+                    "title": "DeepSeek API changelog",
+                    "url": "https://api-docs.deepseek.com/updates/",
+                    "date": "2026-12-14"
+                },
+                {
+                    "title": "DeepSeek API changelog",
+                    "url": "https://api-docs.deepseek.com/updates/",
+                    "date": "2026-11-13"
+                },
+                {
+                    "title": "DeepSeek API changelog",
+                    "url": "https://api-docs.deepseek.com/updates/",
+                    "date": "2026-11-18"
                 }
             ]
         },
@@ -259,7 +344,7 @@
             "deployment_modes": [
                 "SaaS/API (public preview)"
             ],
-            "notes": "API access to Meta's Muse models, including Muse Spark 1.3 with max reasoning from September 2. Muse Voice Transcribe launched September 1 for streaming speech recognition, speaker diarization, and endpointing.",
+            "notes": "Managed Muse models for reasoning, coding and multimodal generation. Wonder launched October 12 and Ember 1.1 on December 8; Muse Image 2 and Video 2 followed December 16. The Realtime Voice API launched December 17 for interactive speech applications.",
             "url": "https://dev.meta.ai/",
             "sources": [
                 {
@@ -271,6 +356,26 @@
                     "title": "Official release notes",
                     "url": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Muse Wonder",
+                    "url": "https://research.meta.ai/blog/muse-wonder",
+                    "date": "2026-10-12"
+                },
+                {
+                    "title": "Muse Ember 1.1",
+                    "url": "https://research.meta.ai/blog/muse-ember-1-1",
+                    "date": "2026-12-08"
+                },
+                {
+                    "title": "Muse Image 2 and Video 2",
+                    "url": "https://research.meta.ai/blog/muse-video2-and-image2",
+                    "date": "2026-12-16"
+                },
+                {
+                    "title": "Muse Realtime Voice",
+                    "url": "https://research.meta.ai/blog/muse-realtime-voice",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -281,7 +386,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed Qwen and partner-model APIs, including Qwen3.8 Max and Flash, realtime omni, speech, translation, image, and video models. September–October additions include Qwen3.8 Omni Flash Realtime, a decision-model preview for classification and scoring, Qwen-Image 2.1 Pro, and hosted DeepSeek V4.1 Flash.",
+            "notes": "Managed Qwen and partner-model APIs spanning text, vision, speech, image and video. Recent releases include Qwen4 Max, open-weight Qwen4 35B-A3B, the stable multimodal Decision Model and HappyWan video generation; Qwen4 Max reached Global Singapore deployment on December 7.",
             "url": "https://docs.qwencloud.com/changelog/models",
             "sources": [
                 {
@@ -298,6 +403,26 @@
                     "title": "Official release notes",
                     "url": "https://docs.qwencloud.com/changelog/models",
                     "date": "2026-08-19"
+                },
+                {
+                    "title": "QwenCloud model release notes",
+                    "url": "https://docs.qwencloud.com/changelog/models",
+                    "date": "2026-11-16"
+                },
+                {
+                    "title": "QwenCloud model release notes",
+                    "url": "https://docs.qwencloud.com/changelog/models",
+                    "date": "2026-11-25"
+                },
+                {
+                    "title": "QwenCloud model release notes",
+                    "url": "https://docs.qwencloud.com/changelog/models",
+                    "date": "2026-12-04"
+                },
+                {
+                    "title": "QwenCloud model release notes",
+                    "url": "https://docs.qwencloud.com/changelog/models",
+                    "date": "2026-12-07"
                 }
             ]
         },
@@ -308,7 +433,7 @@
             "deployment_modes": [
                 "AWS managed endpoints"
             ],
-            "notes": "Managed multi-provider model platform with regional endpoints and enterprise controls. OpenAI GPT-6 Astra became generally available on September 8, and Claude Opus 5.5 arrived September 22 with US, EU, AU, JP, and global cross-Region inference profiles.",
+            "notes": "Managed foundation models with AWS identity, networking, evaluation and customization services. Amazon Ergo launched December 1 with downloadable weights and Bedrock access; GPT-6.3 Astra became generally available December 11 through Mantle and Bedrock Runtime inference profiles.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -319,6 +444,16 @@
                     "title": "Official release notes",
                     "url": "https://aws.amazon.com/blogs/aws/anthropic-claude-fable-5-on-aws-mythos-class-capabilities-with-built-in-safeguards-now-available/",
                     "date": "2026-09-02"
+                },
+                {
+                    "title": "GPT-6.3 Astra on Amazon Bedrock",
+                    "url": "https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/model-card-openai-gpt-6-3-astra.html",
+                    "date": "2026-12-11"
+                },
+                {
+                    "title": "Amazon Ergo launch",
+                    "url": "https://www.aboutamazon.com/amazon-ergo",
+                    "date": "2026-12-01"
                 }
             ]
         },
@@ -329,11 +464,16 @@
             "deployment_modes": [
                 "Managed endpoints (SageMaker)"
             ],
-            "notes": "Deploy 400+ open-weights FMs incl. DeepSeek, Llama, Mistral.",
+            "notes": "Model discovery, customization and deployment on SageMaker infrastructure. The November inference update added managed NVIDIA Dynamo serving and Inference Gateway / Global Inference Gateway routing for HyperPod deployments, expanding the production-serving options available alongside JumpStart.",
             "sources": [
                 "S65",
                 "S65b",
-                "S65c"
+                "S65c",
+                {
+                    "title": "SageMaker inference: 2026 launches in review, part 2",
+                    "url": "https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-inference-2026-launches-in-review-part-2/",
+                    "date": "2026-11-19"
+                }
             ]
         },
         {
@@ -343,7 +483,7 @@
             "deployment_modes": [
                 "GCP managed endpoints"
             ],
-            "notes": "Google Cloud managed Gemini and partner-model access with grounding, tuning, evaluation, and model lifecycle controls. Current access includes Gemini 3.8 Flash and Claude Fable 5.1; model, feature, and regional availability vary.",
+            "notes": "Google Cloud model access, tuning, evaluation and governed deployment, with current releases documented under Gemini Enterprise Agent Platform. Gemini 4 Carbon became generally available November 10; its Carbon for Cyber variant requires Fairwind approval.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -354,6 +494,11 @@
                     "title": "Official release notes",
                     "url": "https://platform.claude.com/docs/en/release-notes/overview",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Gemini Enterprise Agent Platform release notes",
+                    "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+                    "date": "2026-11-10"
                 }
             ]
         },
@@ -364,7 +509,7 @@
             "deployment_modes": [
                 "Azure managed endpoints"
             ],
-            "notes": "Managed model catalog spanning OpenAI, Anthropic, Microsoft MAI, and other providers. September 22 additions include GPT-6 Astra, Sol, and Luna and Claude Opus 5.5 for long-running coding and knowledge work; model access and quotas vary by deployment.",
+            "notes": "Catalog and deployment platform for Microsoft, OpenAI and partner models with enterprise governance. Ignite on November 17 introduced GPT-6.2 models and generally available managed compute, alongside preview Baseten serving and automatic model routing.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -385,6 +530,11 @@
                     "title": "Official release notes",
                     "url": "https://microsoft.ai/news/mai-transcribe-2-is-the-fastest-most-accurate-and-cheapest-speech-recognition-model-in-the-world/",
                     "date": "2026-09-03"
+                },
+                {
+                    "title": "Microsoft Foundry at Ignite 2026",
+                    "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
+                    "date": "2026-11-17"
                 }
             ]
         },
@@ -411,9 +561,24 @@
             "deployment_modes": [
                 "Managed in-account"
             ],
-            "notes": "Built-in LLM functions and model access inside Snowflake.",
+            "notes": "Managed model inference and agents integrated with Snowflake data and governance. GPT-6.2 Astra/Sol became generally available December 10 and GPT-6.3 Astra entered preview December 11. Tools for Cortex AI Gateway became generally available December 8, including governed MCP tool access.",
             "sources": [
-                "S59"
+                "S59",
+                {
+                    "title": "GPT-6.3 Astra preview in Snowflake Cortex",
+                    "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-11-openai-gpt-63-astra-preview",
+                    "date": "2026-12-11"
+                },
+                {
+                    "title": "GPT-6.2 Astra and Sol GA",
+                    "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-10-openai-gpt-62-sol-astra-ga",
+                    "date": "2026-12-10"
+                },
+                {
+                    "title": "Tools for Cortex AI Gateway GA",
+                    "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga",
+                    "date": "2026-12-08"
+                }
             ]
         },
         {
@@ -423,7 +588,7 @@
             "deployment_modes": [
                 "Managed endpoints / serverless"
             ],
-            "notes": "Managed serving for custom, open-weight, and partner models through Foundation Model APIs and Unity Gateway. Unity Gateway APIs and developer tools became GA on September 16, with a ug CLI connecting coding agents; new models include GPT-6 Sol/Luna, GPT-6.1 Sol, Claude Opus 5.5, Grok 4.7, and DeepSeek V4.1 Flash.",
+            "notes": "Managed foundation-model and custom-model serving integrated with Databricks governance. GPT-6.3 Astra became available through Unity AI Gateway on December 11 with text/image input, function calling, reasoning and priority processing. Databricks retired its hosted GPT-5, GPT-5 Mini and GPT-5 Nano endpoints the same day without automatic redirects.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -439,6 +604,11 @@
                     "title": "Official release notes",
                     "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/september",
                     "date": "2026-09-01"
+                },
+                {
+                    "title": "Databricks December 2026 release notes",
+                    "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
+                    "date": "2026-12-11"
                 }
             ]
         },
@@ -449,9 +619,14 @@
             "deployment_modes": [
                 "OCI managed endpoints"
             ],
-            "notes": "Managed generative AI (models & tuning).",
+            "notes": "Managed language models on OCI with dedicated hosting and enterprise controls. IPv6 support arrived in OC1 on November 30, and selected text-generation models began automatic watermarking on December 2.",
             "sources": [
-                "S61"
+                "S61",
+                {
+                    "title": "OCI Generative AI release notes",
+                    "url": "https://docs.oracle.com/en-us/iaas/releasenotes/services/generative-ai/",
+                    "date": "2026-12-02"
+                }
             ]
         },
         {
@@ -474,9 +649,14 @@
                 "SaaS/API",
                 "serverless"
             ],
-            "notes": "High-throughput open-model inference and fine-tuning platform with serverless and dedicated endpoints. Together Link (October 5) connects coding agents such as Claude Code and Codex to open models like GLM 5.3 and Kimi K3 with automatic routing, and its dedicated NVIDIA B300 cluster on IBM Cloud is now offered for enterprise inference.",
+            "notes": "Serverless and dedicated inference and fine-tuning for open and partner models. Its deprecation schedule lists Qwen4 Max, several Qwen3.8/3.7/3.6 endpoints and multiple media models for removal on December 18, without direct replacements; availability must be checked per endpoint.",
             "sources": [
-                "S17"
+                "S17",
+                {
+                    "title": "Together model deprecations",
+                    "url": "https://docs.together.ai/docs/deprecations",
+                    "date": "2026-12-18"
+                }
             ]
         },
         {
@@ -487,9 +667,14 @@
                 "SaaS/API",
                 "serverless"
             ],
-            "notes": "Fast inference, fine-tuning, and RL for open models, also offered inside the Microsoft Foundry catalog. Ember-1, a Kimi K3-based model using about 40% fewer reasoning tokens, entered serverless research preview on September 23, and GLOBAL deployments now pool GPU capacity across regions behind a single endpoint.",
+            "notes": "Managed inference, training and evaluation for specialized models. The November 3 Forge launch added Ultra-fast inference in public preview, lower-priced Background Mode, multi-day prompt caching and Nexus routing. Sovereign deployment on customer-selected infrastructure entered private preview.",
             "sources": [
-                "S18"
+                "S18",
+                {
+                    "title": "Fireworks Forge product launches",
+                    "url": "https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence",
+                    "date": "2026-11-03"
+                }
             ]
         },
         {
@@ -512,10 +697,15 @@
                 "SaaS/API",
                 "VPC/VNet options"
             ],
-            "notes": "Production LLM inference; dedicated deployments.",
+            "notes": "Managed model inference and training with dedicated deployments and production operations. Baseten Sandboxes launched November 5, adding isolated execution environments for agent code, files and applications through SDKs, a CLI and management APIs.",
             "sources": [
                 "S21",
-                "S21b"
+                "S21b",
+                {
+                    "title": "Baseten Sandboxes are now available",
+                    "url": "https://www.baseten.co/resources/changelog/baseten-sandboxes-are-now-available/",
+                    "date": "2026-11-05"
+                }
             ]
         },
         {
@@ -525,10 +715,15 @@
             "deployment_modes": [
                 "Serverless GPUs"
             ],
-            "notes": "Bring-your-code serverless GPU compute for inference.",
+            "notes": "Serverless CPU/GPU infrastructure for inference, training and sandboxed agent execution. Python SDK 1.7.1 on December 16 expanded sandbox status reporting, event tailing and process reattachment.",
             "sources": [
                 "S22",
-                "S22b"
+                "S22b",
+                {
+                    "title": "Modal Python SDK release notes",
+                    "url": "https://modal.com/docs/sdk/py/releases",
+                    "date": "2026-12-16"
+                }
             ]
         },
         {
@@ -552,9 +747,14 @@
                 "SaaS/API",
                 "Dedicated endpoints"
             ],
-            "notes": "High-throughput LLM inference on Cerebras wafer-scale hardware with OpenAI-compatible chat completions and dedicated endpoints; also powers OpenAI's Ultrafast tier for GPT-5.6 Sol (up to 750 tokens/s).",
+            "notes": "Hosted low-latency inference on Cerebras systems. Production disaggregated inference launched November 17, combining GPU prefill with Cerebras decoding.",
             "sources": [
-                "S66"
+                "S66",
+                {
+                    "title": "Cerebras launches disaggregated inference",
+                    "url": "https://www.cerebras.ai/blog/cerebras-launches-disaggregated-inference",
+                    "date": "2026-11-17"
+                }
             ]
         },
         {
@@ -564,22 +764,40 @@
             "deployment_modes": [
                 "Serverless edge inference"
             ],
-            "notes": "Serverless GPU inference on Cloudflare's global network, unified with AI Gateway for Workers AI and third-party models. Cloudflare launched Clef and Clef-flash, its first open-source (Apache 2.0) decision models returning typed probabilities, on October 1, followed by multimodal Clef-omni on October 9.",
+            "notes": "Serverless model inference integrated with Workers and Cloudflare services. Clef 2 became available December 11 for structured extraction and classification with text/image inputs, JSON responses and batching of up to 32 requests; downloadable Apache-2.0 weights also support independent deployment.",
             "sources": [
-                "S67"
+                "S67",
+                {
+                    "title": "Clef 2 on Workers AI",
+                    "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
+                    "date": "2026-12-11"
+                }
             ]
         },
         {
-            "name": "Nebius AI Studio",
+            "name": "Nebius Token Factory (formerly AI Studio)",
             "provider": "Nebius",
             "category": "inference_cloud",
             "deployment_modes": [
                 "SaaS/API",
                 "GPU-backed endpoints"
             ],
-            "notes": "Managed open-source model inference for text, embeddings, image, guardrails, and vision workloads with configurable GPU-backed endpoint flavors.",
+            "notes": "Managed model inference now documented as Nebius Token Factory, with serverless and dedicated endpoints. The November 9 serverless model retirements did not affect dedicated endpoints; prompt caching supports reuse of shared prompt prefixes.",
             "sources": [
-                "S68"
+                "S68",
+                {
+                    "title": "November serverless model retirements",
+                    "url": "https://docs.tokenfactory.nebius.com/model-deprecations-november-2026",
+                    "date": "2026-11-09"
+                },
+                {
+                    "title": "Token Factory prompt caching",
+                    "url": "https://dev.nebius.com/cookbook/prompt-caching-token-factory",
+                    "date": "2026-12-15"
+                }
+            ],
+            "aliases": [
+                "Nebius AI Studio"
             ]
         },
         {
@@ -589,10 +807,20 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Meta-API routing across hundreds of models and providers with evaluation, spend controls, and observability. September–October additions include US in-region routing (alongside EU), a half-price Batch API across 70+ models, an API-key Security Center, and ElevenLabs speech models.",
+            "notes": "Unified access to model providers with routing, fallbacks and spending controls; it began powering Hugging Face Inference Providers language-model traffic on November 16. Decisions API v1 launched December 15 for typed extraction and classification across more than 50 supported models.",
             "sources": [
                 "S23",
-                "S63"
+                "S63",
+                {
+                    "title": "Hugging Face Inference Providers powered by OpenRouter",
+                    "url": "https://huggingface.co/blog/openrouter",
+                    "date": "2026-11-16"
+                },
+                {
+                    "title": "OpenRouter Decisions API v1",
+                    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+                    "date": "2026-12-15"
+                }
             ]
         },
         {
@@ -626,9 +854,14 @@
             "deployment_modes": [
                 "GPU cloud IaaS"
             ],
-            "notes": "GPU VMs & inference stacks for self-hosting.",
+            "notes": "GPU cloud with Kubernetes, Slurm and managed inference services. December 8 updates renamed Dedicated Inference on-demand capacity to preemptible capacity and added advisory availability signals; CKS also gained configurable scheduling priorities in November.",
             "sources": [
-                "S26"
+                "S26",
+                {
+                    "title": "CoreWeave product changelog",
+                    "url": "https://docs.coreweave.com/release-notes/changelog",
+                    "date": "2026-12-08"
+                }
             ]
         },
         {
@@ -638,9 +871,14 @@
             "deployment_modes": [
                 "GPU cloud IaaS"
             ],
-            "notes": "On-demand GPUs & clusters for training/inference.",
+            "notes": "GPU cloud for training and inference, including large dedicated clusters. Its November 16 deployment announcement described more than 10,000 NVIDIA Blackwell Ultra GPUs at its Quebec campus using NVIDIA photonics switches with co-packaged optics.",
             "sources": [
-                "S27"
+                "S27",
+                {
+                    "title": "Lambda large-scale photonics deployment",
+                    "url": "https://lambda.com/blog/worlds-first-large-scale-deployment-of-nvidia-photonics-switches-with-cpo",
+                    "date": "2026-11-16"
+                }
             ]
         },
         {
@@ -650,9 +888,14 @@
             "deployment_modes": [
                 "GPU cloud IaaS"
             ],
-            "notes": "Sustainable GPU cloud for AI workloads.",
+            "notes": "GPU cloud and managed inference through Crusoe Intelligence Foundry. A Fast serverless tier launched December 8; DeepSeek V4.1 Flash 1214 and Nemotron 3.5 Decision were added December 15.",
             "sources": [
-                "S30"
+                "S30",
+                {
+                    "title": "Crusoe 2026 release notes",
+                    "url": "https://docs.crusoe.ai/updates/2026/index.html",
+                    "date": "2026-12-15"
+                }
             ]
         },
         {
@@ -662,10 +905,20 @@
             "deployment_modes": [
                 "GPU serverless/Pods"
             ],
-            "notes": "Pods & serverless GPUs; templates for TGI/vLLM/SGLang.",
+            "notes": "GPU pods and serverless inference infrastructure with deployable open-source applications. RunPod Hub launched November 6 and scoped API keys followed November 12. REST API v1 retired November 15, requiring migration to v2.",
             "sources": [
                 "S28",
-                "S20r"
+                "S20r",
+                {
+                    "title": "RunPod Hub launch",
+                    "url": "https://www.runpod.io/blog/runpod-hub-launch-open-source-ai-repos",
+                    "date": "2026-11-06"
+                },
+                {
+                    "title": "RunPod release notes",
+                    "url": "https://github.com/runpod/docs/blob/main/release-notes.mdx",
+                    "date": "2026-11-15"
+                }
             ]
         },
         {
@@ -689,11 +942,16 @@
                 "Private datacenter",
                 "Air-gapped"
             ],
-            "notes": "NVIDIA NIM microservices, Model Store, secure on-prem AI.",
+            "notes": "Private AI platform on VMware Cloud Foundation with model serving, a curated model gallery, RAG and agent services. October guidance documents shared model runtimes across isolated tenant namespaces, governed GPU pooling and self-service private-cloud consumption.",
             "sources": [
                 "S32",
                 "S33",
-                "S32pdf"
+                "S32pdf",
+                {
+                    "title": "Governed multi-tenant private AI cloud with VCF 9",
+                    "url": "https://blogs.vmware.com/cloud-foundation/2026/10/28/new-whitepaper-architecting-a-governed-multi-tenant-private-ai-cloud-with-vcf-9/",
+                    "date": "2026-10-28"
+                }
             ]
         },
         {
@@ -703,11 +961,16 @@
             "deployment_modes": [
                 "Kubernetes (hybrid/on-prem)"
             ],
-            "notes": "Lifecycle mgmt & serving for predictive/gen-AI at scale.",
+            "notes": "Hybrid Kubernetes platform for models and agents. Red Hat AI 3.6 (December 8) makes batch inference, prefill/decode disaggregation and MCP Gateway generally available; OpenShell isolation, multi-cluster MaaS and expanded AI gateway capabilities remain technology previews.",
             "sources": [
                 "S34",
                 "S35",
-                "S38r"
+                "S38r",
+                {
+                    "title": "Red Hat AI 3.6",
+                    "url": "https://www.redhat.com/en/about/press-releases/red-hat-brings-autonomous-ai-agents-under-enterprise-control-red-hat-ai-36",
+                    "date": "2026-12-08"
+                }
             ]
         },
         {
@@ -717,11 +980,16 @@
             "deployment_modes": [
                 "Private cloud (on-prem)"
             ],
-            "notes": "Turnkey AI factory systems with NVIDIA GPUs.",
+            "notes": "Turnkey private AI factory with NVIDIA GPUs. The December 1 roadmap adds hybrid model routing for Q1 2027 and an XL configuration plus a dedicated CPU agent-execution tier for Q2 2027; these extensions are announced, with future availability.",
             "sources": [
                 "S17h",
                 "S17h2",
-                "S17h3"
+                "S17h3",
+                {
+                    "title": "HPE Private Cloud AI roadmap",
+                    "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/12/hpe-advances-agentic-ai-with-nvidia-to-give-enterprises-control-over-ai-agents-data-and-token-costs.html",
+                    "date": "2026-12-01"
+                }
             ]
         },
         {
@@ -731,12 +999,17 @@
             "deployment_modes": [
                 "On-prem/private cloud"
             ],
-            "notes": "Validated designs & turnkey ‘AI factory’ systems.",
+            "notes": "Validated infrastructure and software designs for private AI. The November 16 Codex reference architecture adds customer-controlled OpenShift Dev Spaces, local tool execution and governed enterprise context through Dell AI Data Platform MCP plugins, connected to OpenAI models.",
             "sources": [
                 "S17d",
                 "S17d2",
                 "S17d3",
-                "S17d4"
+                "S17d4",
+                {
+                    "title": "Codex reference architecture for Dell AI Factory",
+                    "url": "https://www.dell.com/en-us/blog/dell-brings-codex-to-dell-ai-factory-with-openai/",
+                    "date": "2026-11-16"
+                }
             ]
         },
         {
@@ -746,9 +1019,19 @@
             "deployment_modes": [
                 "Containers (on-prem/cloud/edge)"
             ],
-            "notes": "Inference microservices for LLMs (NGC, Triton, TensorRT-LLM).",
+            "notes": "Containerized inference microservices for cloud, private infrastructure and edge deployments. Late-2026 model support includes Nemotron 3.5 Transcribe for instruction-controlled speech recognition and Nemotron 3.5 Decision for option-probability scoring.",
             "sources": [
-                "S31"
+                "S31",
+                {
+                    "title": "Nemotron 3.5 Decision availability",
+                    "url": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-decision-brings-fast-accurate-decisions-to-ai-agents",
+                    "date": "2026-12-15"
+                },
+                {
+                    "title": "Nemotron 3.5 Transcribe deployment",
+                    "url": "https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Transcribe/",
+                    "date": "2026-10-28"
+                }
             ]
         },
         {
@@ -758,10 +1041,15 @@
             "deployment_modes": [
                 "On-prem/cloud/edge"
             ],
-            "notes": "Multi-framework inference server; LLM backends incl. TensorRT-LLM.",
+            "notes": "Multi-framework CPU/GPU inference server with HTTP and gRPC APIs. Version 2.75 / container 26.11 (November 17) adds PyTorch AOTI BF16 input/output support and fixes dynamic batching and stream backpressure; the TensorRT-LLM backend container is excluded from that release.",
             "sources": [
                 "S38",
-                "S41n"
+                "S41n",
+                {
+                    "title": "Triton 2.75 release",
+                    "url": "https://github.com/triton-inference-server/server/releases/tag/v2.75.0",
+                    "date": "2026-11-17"
+                }
             ]
         },
         {
@@ -771,11 +1059,21 @@
             "deployment_modes": [
                 "On-prem/cloud"
             ],
-            "notes": "High-performance LLM runtime and kernels for NVIDIA GPUs, also used as a Triton backend. The v1.3.0 release candidates (rc26–rc29, September) add DeepSeek-V4 Hopper and Rubin kernel support, Anthropic-compatible Messages APIs in trtllm-serve, and KV-cache manager V2 by default.",
+            "notes": "High-performance inference runtime for NVIDIA GPUs. Stable v1.3.0 (November 20) adds broader multimodal model support, Mamba-hybrid prefix caching and preview Rubin support; v1.4.0rc7 (December 15) remains a prerelease.",
             "sources": [
                 "S39",
                 "S41n2",
-                "S41n3"
+                "S41n3",
+                {
+                    "title": "TensorRT-LLM 1.3 stable release",
+                    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.3.0",
+                    "date": "2026-11-20"
+                },
+                {
+                    "title": "TensorRT-LLM 1.4 release candidate 7",
+                    "url": "https://github.com/NVIDIA/TensorRT-LLM/releases/tag/v1.4.0rc7",
+                    "date": "2026-12-15"
+                }
             ]
         },
         {
@@ -785,10 +1083,15 @@
             "deployment_modes": [
                 "Kubernetes"
             ],
-            "notes": "CRDs for serving predictive & generative models; LLM features.",
+            "notes": "Kubernetes model-serving APIs for predictive and generative workloads. The 0.22.0-rc1 preview (December 9) adds SGLang as an alternative LLM runtime and expands OCI model and kernel-cache configuration; it is not the stable release.",
             "sources": [
                 "S40",
-                "S40g"
+                "S40g",
+                {
+                    "title": "KServe 0.22 release candidate",
+                    "url": "https://github.com/kserve/kserve/releases/tag/v0.22.0-rc1",
+                    "date": "2026-12-09"
+                }
             ]
         },
         {
@@ -810,10 +1113,15 @@
             "deployment_modes": [
                 "On-prem/cloud"
             ],
-            "notes": "Distributed LLM serving with OpenAI-compatible APIs.",
+            "notes": "Distributed model serving with OpenAI-compatible LLM APIs. Ray 2.61 (December 5) enables cluster token authentication by default, including remote clusters, metrics, and Serve management interfaces; existing unauthenticated deployments require an explicit migration.",
             "sources": [
                 "S42",
-                "S42f"
+                "S42f",
+                {
+                    "title": "Ray 2.61 release",
+                    "url": "https://github.com/ray-project/ray/releases/tag/ray-2.61.0",
+                    "date": "2026-12-05"
+                }
             ]
         },
         {
@@ -823,10 +1131,15 @@
             "deployment_modes": [
                 "On-prem/cloud"
             ],
-            "notes": "Packaging & scaling LLM services; speculative decoding optimizations.",
+            "notes": "Packaging, deployment and scaling for model services. Version 1.4.40 (October 23) refreshes build tooling and certificate dependencies following the eMudhra intermediate-CA compromise; rebuilt and redeployed Bento images receive the fixes.",
             "sources": [
                 "S43",
-                "S43b"
+                "S43b",
+                {
+                    "title": "BentoML 1.4.40 security release",
+                    "url": "https://github.com/bentoml/BentoML/releases/tag/v1.4.40",
+                    "date": "2026-10-23"
+                }
             ]
         },
         {
@@ -836,12 +1149,17 @@
             "deployment_modes": [
                 "On-prem/cloud"
             ],
-            "notes": "High-throughput open-source model serving with paged KV cache and a Rust frontend. v0.29–v0.31 (September 9 – October 5) made Model Runner V2 the default, added DeepSeek V4.1 Flash with NVFP4 KV cache, weight-cache preloading for fast restarts, and prefill context parallelism.",
+            "notes": "Open-source model serving with paged KV cache and Python/Rust frontends. Version 0.35 (December 8) expands Kimi K3.1 Pro and HY4 serving, speculative decoding, structured-output backends and KV-cache offloading, with Python 3.14, CUDA 13.2 and ROCm 10.1 release builds.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/vllm-project/vllm/releases/tag/v0.28.0",
                     "date": "2026-08-26"
+                },
+                {
+                    "title": "vLLM 0.35 release",
+                    "url": "https://github.com/vllm-project/vllm/releases/tag/v0.35.0",
+                    "date": "2026-12-08"
                 }
             ]
         },
@@ -866,12 +1184,17 @@
             "deployment_modes": [
                 "On-prem/cloud"
             ],
-            "notes": "Open-source serving engine for language, vision-language, and diffusion models. v0.5.21 (October 2) lets prefill/decode instances switch roles without restart, moves the prefix cache to a Rust core, and adds DeepSeek V4.1 Flash plus Decisions and Score APIs.",
+            "notes": "Serving engine for language, vision-language and diffusion models. Version 1.0 (December 4) introduces sgl-router and an experimental Rust HTTP frontend, extends model/hardware support and tightens request validation, deprecated-option handling and admin-route authentication.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://github.com/sgl-project/sglang/releases/tag/v0.5.19",
                     "date": "2026-09-05"
+                },
+                {
+                    "title": "SGLang 1.0 release",
+                    "url": "https://github.com/sgl-project/sglang/releases/tag/v1.0.0",
+                    "date": "2026-12-04"
                 }
             ]
         },
@@ -896,9 +1219,14 @@
             "deployment_modes": [
                 "Local/edge/on-prem"
             ],
-            "notes": "CPU/GPU-portable LLM inference in C/C++; quantization support.",
+            "notes": "Portable C/C++ inference for CPUs and GPUs with GGUF quantization. December builds expand memory-constrained MoE serving; b13435 (December 17) adds automatic fitting of expert-cache, CPU-share and related loading settings.",
             "sources": [
-                "S47"
+                "S47",
+                {
+                    "title": "llama.cpp b13435",
+                    "url": "https://github.com/ggml-org/llama.cpp/releases/tag/b13435",
+                    "date": "2026-12-17"
+                }
             ]
         },
         {
@@ -908,7 +1236,7 @@
             "deployment_modes": [
                 "Laptop/desktop/server"
             ],
-            "notes": "Local model runner and cloud model service with compatible APIs and integrations for coding tools. v0.35 (September 28) added decision models such as Clef, Nimble, and Tev1 that return choices and probabilities, and v0.40 (September 25) runs supported architectures on the MLX engine by default on Apple Silicon.",
+            "notes": "Local model runner and cloud model service with compatible APIs for agents and coding tools. October 24 added streamed text-to-speech through Gradium Phonon on macOS, with Windows and Linux speech support still forthcoming in that announcement; December 17 added local MolmoWeb2 browser-agent models.",
             "sources": [
                 {
                     "title": "Official release notes",
@@ -919,6 +1247,16 @@
                     "title": "Official release notes",
                     "url": "https://ollama.com/blog/transparent-pricing",
                     "date": "2026-08-31"
+                },
+                {
+                    "title": "Ollama speech models",
+                    "url": "https://ollama.com/blog/speech-models",
+                    "date": "2026-10-24"
+                },
+                {
+                    "title": "Ollama 0.40.24",
+                    "url": "https://github.com/ollama/ollama/releases/tag/v0.40.24",
+                    "date": "2026-12-17"
                 }
             ]
         },
@@ -929,12 +1267,17 @@
             "deployment_modes": [
                 "Laptop/desktop"
             ],
-            "notes": "Desktop runtime for local models, with Bionic combining local and US-hosted open models for agent tasks. September updates added session references and introspection across compactions and the Splash engine for fast local Qwen3.8 on Apple Silicon.",
+            "notes": "Desktop runtime and Bionic agent environment for local and hosted open models. Agent Remote Control (November 16) lets users run agent projects on laptops, development boxes or cloud VMs and manage sessions from other devices through end-to-end encrypted LM Link.",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://lmstudio.ai/blog/skills",
                     "date": "2026-08-17"
+                },
+                {
+                    "title": "LM Studio Agent Remote Control",
+                    "url": "https://lmstudio.ai/blog/agent-remote-control",
+                    "date": "2026-11-16"
                 }
             ]
         },
@@ -959,9 +1302,14 @@
             "deployment_modes": [
                 "Laptop/desktop"
             ],
-            "notes": "Lightweight UI/server for local LLMs; roleplay/story use cases.",
+            "notes": "Local model server and interface for chat, writing and agents. Version 1.126.2 (December 4) adds Qwen4 and Ergo support, improves speculative decoding with vision, and extends automatic model swapping to music models.",
             "sources": [
-                "S52"
+                "S52",
+                {
+                    "title": "Koboldcpp 1.126.2",
+                    "url": "https://github.com/LostRuins/koboldcpp/releases/tag/v1.126.2",
+                    "date": "2026-12-04"
+                }
             ]
         },
         {
@@ -983,9 +1331,19 @@
             "deployment_modes": [
                 "Mac (Apple Silicon)"
             ],
-            "notes": "Apple-optimized local LLM library on MLX.",
+            "notes": "Apple Silicon inference library with local generation and serving. mlx-lm 0.32 (October 15) adds Muse Spark Open NVFP4 support and loading of unconverted models; subsequent October fixes correct Muse templates and model names.",
             "sources": [
-                "S53"
+                "S53",
+                {
+                    "title": "mlx-lm 0.32 release",
+                    "url": "https://github.com/ml-explore/mlx-lm/releases/tag/v0.32.0",
+                    "date": "2026-10-15"
+                },
+                {
+                    "title": "Muse Spark Open local MLX deployment",
+                    "url": "https://research.meta.ai/blog/muse-spark-open",
+                    "date": "2026-10-15"
+                }
             ]
         },
         {
@@ -995,9 +1353,14 @@
             "deployment_modes": [
                 "On-prem/edge/laptop"
             ],
-            "notes": "Optimized CPU/iGPU inference for LLMs with quantization.",
+            "notes": "Intel-optimized generative inference for CPU, GPU and NPU deployments. Version 2026.5.1 (December 10) extends DFlash/DSpark speculative decoding with continuous batching, Qwen3.8 vision serving and GGUF handling, and adds a model-export CLI.",
             "sources": [
-                "S54"
+                "S54",
+                {
+                    "title": "OpenVINO GenAI 2026.5.1",
+                    "url": "https://github.com/openvinotoolkit/openvino.genai/releases/tag/2026.5.1.0",
+                    "date": "2026-12-10"
+                }
             ]
         },
         {
@@ -1007,11 +1370,16 @@
             "deployment_modes": [
                 "On-device/edge/cloud"
             ],
-            "notes": "Run SLMs/LLMs on CPU/GPU/NPU; Windows ML & DirectML support.",
+            "notes": "Generative model execution across CPU, GPU and NPU backends. Version 0.20 (November 14) adds image-aware Engine requests, native Nemotron Bolt target/drafter execution, GGUF-backed weights, streaming ASR timestamps and per-model GPU memory budgets.",
             "sources": [
                 "S57",
                 "S58",
-                "S57p"
+                "S57p",
+                {
+                    "title": "ONNX Runtime GenAI 0.20",
+                    "url": "https://github.com/microsoft/onnxruntime-genai/releases/tag/v0.20.0",
+                    "date": "2026-11-14"
+                }
             ]
         },
         {
@@ -1021,9 +1389,19 @@
             "deployment_modes": [
                 "Edge devices"
             ],
-            "notes": "Embedded LLM/VLM deployment on Jetson platforms.",
+            "notes": "Embedded deployment platform for local language, vision and agent workloads. JetPack 7.2.2 (November 19) adds zero-copy AF_XDP networking and camera support; Nemotron Bolt E4B provides a small local conversational-agent model for Jetson systems.",
             "sources": [
-                "S55"
+                "S55",
+                {
+                    "title": "JetPack 7.2.2 production release",
+                    "url": "https://forums.developer.nvidia.com/t/jetpack-7-2-2-zero-copy-express-data-path-available-with-jetson-linux-39-2-2/389638",
+                    "date": "2026-11-19"
+                },
+                {
+                    "title": "Nemotron Bolt E4B for Jetson",
+                    "url": "https://research.nvidia.com/labs/nemotron/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB/",
+                    "date": "2026-10-23"
+                }
             ]
         },
         {
@@ -1033,9 +1411,14 @@
             "deployment_modes": [
                 "Mobile/PC (NPU)"
             ],
-            "notes": "On-device LLM workflows for Snapdragon platforms.",
+            "notes": "Tools and optimized models for Snapdragon mobile and PC inference. AI Hub Models 0.68 (December 2) improves Qwen3 8B on-device quantization and exposes tensor metadata through a stable protobuf schema without downloading complete model assets.",
             "sources": [
-                "S56"
+                "S56",
+                {
+                    "title": "Qualcomm AI Hub Models 0.68",
+                    "url": "https://github.com/qualcomm/ai-hub-models/releases/tag/v0.68.0",
+                    "date": "2026-12-02"
+                }
             ]
         },
         {
@@ -1045,9 +1428,19 @@
             "deployment_modes": [
                 "Hosted endpoints (research)"
             ],
-            "notes": "API access to OSS models on HPC hardware.",
+            "notes": "Institution-authenticated access to open models on dedicated ALCF hardware. December documentation exposes per-model API protocols, context limits, reasoning and tool-calling capabilities, with alcf-ai tooling for agent setup and image-segmentation workflows.",
             "sources": [
-                "S62"
+                "S62",
+                {
+                    "title": "ALCF available models and capability metadata",
+                    "url": "https://docs.alcf.anl.gov/services/inference-endpoints/models/",
+                    "date": "2026-12-09"
+                },
+                {
+                    "title": "ALCF AI coding agents",
+                    "url": "https://docs.alcf.anl.gov/dev-environment/ai-coding-agents/",
+                    "date": "2026-12-01"
+                }
             ]
         },
         {
@@ -1057,7 +1450,7 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Managed GLM reasoning, coding, and multimodal APIs. GLM-5.3-Flash launched August 26 with 1M-token context and Coding Plan access; published weights also support independent self-hosting.",
+            "notes": "Managed GLM reasoning, coding and multimodal APIs, including GLM-5.4 with 1M-token context, native visual understanding and Loop Transformer architecture. GLM-5.4 API access launched December 2; GLM-Legal also offers an application-based legal-workflow beta.",
             "url": "https://docs.z.ai/",
             "sources": [
                 {
@@ -1069,6 +1462,21 @@
                     "title": "Official release notes",
                     "url": "https://huggingface.co/zai-org/GLM-5.3-Flash",
                     "accessed_at": "2026-09-06"
+                },
+                {
+                    "title": "Z.ai announces GLM-5.4 API availability",
+                    "url": "https://x.com/Zai_org/status/2127978422441767192",
+                    "date": "2026-12-02"
+                },
+                {
+                    "title": "GLM-5.4 launch",
+                    "url": "https://z.ai/blog/glm-5.4",
+                    "date": "2026-11-23"
+                },
+                {
+                    "title": "GLM-Legal launch",
+                    "url": "https://z.ai/blog/glm-legal",
+                    "date": "2026-10-12"
                 }
             ]
         },
@@ -1079,13 +1487,110 @@
             "deployment_modes": [
                 "SaaS/API"
             ],
-            "notes": "Tencent Cloud API access to Hy models, including Hy3 and the open-weight Hy4 Preview released August 28. Hy4 Preview supports coding, office work, and research with a context window exceeding 1M tokens.",
+            "notes": "Tencent Cloud API access to Hy4 and Hy4 Flash with 1M context, alongside partner models. November–December releases add Hy3D 3.6 and Flash, PolyGen 3.0 variants, Hy-MT3 translation and Hy Image 3.5 generation and editing; Hy4 weights are also published for self-hosting.",
             "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
             "sources": [
                 {
                     "title": "Official release notes",
                     "url": "https://www.tencent.com/tencent-releases-and-open-sources-tencent-hy4-preview/",
                     "date": "2026-08-28"
+                },
+                {
+                    "title": "Tencent launches Hy4",
+                    "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
+                    "date": "2026-11-04"
+                },
+                {
+                    "title": "Tencent launches Hy4 Flash",
+                    "url": "https://www.tencent.com/tencent-launches-hy4-flash-to-power-high-speed-cost-efficient-ai-deployment-for-everyday-workflows/",
+                    "date": "2026-11-16"
+                },
+                {
+                    "title": "Hy4 published model card",
+                    "url": "https://huggingface.co/tencent/Hy4",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "title": "Hy4 Flash published model card",
+                    "url": "https://huggingface.co/tencent/Hy4-flash",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "title": "Tencent Cloud TokenHub dated product updates",
+                    "url": "https://cloud.tencent.cn/document/product/1823/130675",
+                    "date": "2026-12-17"
+                }
+            ]
+        },
+        {
+            "name": "Hugging Face Inference Providers",
+            "provider": "Hugging Face",
+            "category": "model_router_gateway",
+            "deployment_modes": [
+                "SaaS/API"
+            ],
+            "notes": "Routed inference through Hugging Face credentials and compatible APIs. Since November 16, OpenRouter powers language-model traffic and provider selection; dedicated Hugging Face Inference Endpoints remain a separate hosting service.",
+            "sources": [
+                {
+                    "title": "Inference Providers powered by OpenRouter",
+                    "url": "https://huggingface.co/blog/openrouter",
+                    "date": "2026-11-16"
+                }
+            ]
+        },
+        {
+            "name": "Langfuse AI Gateway",
+            "provider": "Langfuse",
+            "category": "model_router_gateway",
+            "deployment_modes": [
+                "SaaS/API",
+                "Self-hosted"
+            ],
+            "notes": "Open-source model gateway for governed access, routing and cost controls, integrated with Langfuse tracing. Launched in public beta November 9 with cloud and self-hosted deployment options.",
+            "sources": [
+                {
+                    "title": "Introducing Langfuse AI Gateway",
+                    "url": "https://langfuse.com/blog/introducing-gateway",
+                    "date": "2026-11-09"
+                }
+            ]
+        },
+        {
+            "name": "Fireworks Sovereign",
+            "provider": "Fireworks AI",
+            "category": "on_prem_platform",
+            "deployment_modes": [
+                "Customer infrastructure",
+                "Private cloud"
+            ],
+            "notes": "Fireworks inference and model-development stack on customer-selected infrastructure with control over data location and operations. Announced November 3 in private preview.",
+            "sources": [
+                {
+                    "title": "Fireworks Forge product launches",
+                    "url": "https://fireworks.ai/blog/fireworks-unveils-new-products-at-forge-to-help-companies-build-specialized-intelligence",
+                    "date": "2026-11-03"
+                }
+            ]
+        },
+        {
+            "name": "llm-d",
+            "provider": "llm-d Project",
+            "category": "open_source_inference_engine",
+            "deployment_modes": [
+                "Kubernetes (on-prem/cloud)"
+            ],
+            "url": "https://llm-d.ai/",
+            "notes": "Kubernetes distributed inference orchestration with cache-aware routing and prefill/decode separation. Version 1.1 (December 7) improves tenant flow control and operations, with fair-share QoS and peer synchronization plugins explicitly in alpha.",
+            "sources": [
+                {
+                    "title": "llm-d 1.1 release",
+                    "url": "https://github.com/llm-d/llm-d/releases/tag/v1.1.0",
+                    "date": "2026-12-07"
+                },
+                {
+                    "title": "llm-d batch inference in OpenShift AI",
+                    "url": "https://developers.redhat.com/articles/2026/12/08/batch-gateway-red-hat-openshift-ai-3-6",
+                    "date": "2026-12-08"
                 }
             ]
         }
