@@ -358,9 +358,9 @@
 
         .tools-year,
         .tools-cell {
-            width: 160px;
-            min-width: 160px;
-            max-width: 160px;
+            width: 640px;
+            min-width: 640px;
+            max-width: 640px;
         }
 
         .timeline-table thead .tools-year-latest {
@@ -589,9 +589,9 @@
 
             .tools-year,
             .tools-cell {
-                width: 180px;
-                min-width: 180px;
-                max-width: 180px;
+                width: 560px;
+                min-width: 560px;
+                max-width: 560px;
             }
         }
     </style>
@@ -1079,7 +1079,7 @@
             const match = /^\d{4}-(\d{2})/.exec(value || '');
             if (!match) return 0;
             const month = Number(match[1]);
-            return month >= 1 && month <= 12 ? (12 - month) * 5 : 0;
+            return month >= 1 && month <= 12 ? (12 - month) * 20 : 0;
         }
 
         function updateToolsTimeline(timeline) {
