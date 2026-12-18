@@ -17,11 +17,6 @@
             "description": "Specialized providers focused on high-performance model serving, fine-tuning, batch jobs, and dedicated or serverless endpoints."
         },
         {
-            "category": "model_router_gateway",
-            "group": "public cloud and services",
-            "description": "Abstraction layers for routing, fallback, caching, observability, cost controls, guardrails, and policy across many model providers."
-        },
-        {
             "category": "gpu_cloud_infrastructure",
             "group": "infrastructure",
             "description": "Raw GPU compute, GPU clusters, or serverless GPU pods you control to run your own inference stack."
@@ -175,6 +170,9 @@
                     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
                     "date": "2026-11-17"
                 }
+            ],
+            "gateway_ids": [
+                "azure-apim"
             ]
         },
         {
@@ -455,6 +453,9 @@
                     "url": "https://www.aboutamazon.com/amazon-ergo",
                     "date": "2026-12-01"
                 }
+            ],
+            "gateway_ids": [
+                "aws-agentcore"
             ]
         },
         {
@@ -500,6 +501,9 @@
                     "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
                     "date": "2026-11-10"
                 }
+            ],
+            "gateway_ids": [
+                "apigee"
             ]
         },
         {
@@ -536,6 +540,9 @@
                     "url": "https://devblogs.microsoft.com/foundry/whats-new-in-microsoft-foundry-ignite-2026/",
                     "date": "2026-11-17"
                 }
+            ],
+            "gateway_ids": [
+                "azure-apim"
             ]
         },
         {
@@ -552,6 +559,9 @@
                 "S37",
                 "S22news",
                 "S22a"
+            ],
+            "gateway_ids": [
+                "ibm-api-connect"
             ]
         },
         {
@@ -579,6 +589,9 @@
                     "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga",
                     "date": "2026-12-08"
                 }
+            ],
+            "gateway_ids": [
+                "snowflake"
             ]
         },
         {
@@ -610,6 +623,9 @@
                     "url": "https://docs.databricks.com/aws/en/release-notes/product/2026/december",
                     "date": "2026-12-11"
                 }
+            ],
+            "gateway_ids": [
+                "databricks"
             ]
         },
         {
@@ -639,6 +655,9 @@
             "notes": "Hosted endpoints with autoscaling & TGI/vLLM engines.",
             "sources": [
                 "S16"
+            ],
+            "gateway_ids": [
+                "huggingface"
             ]
         },
         {
@@ -772,6 +791,9 @@
                     "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/",
                     "date": "2026-12-11"
                 }
+            ],
+            "gateway_ids": [
+                "cloudflare"
             ]
         },
         {
@@ -798,53 +820,6 @@
             ],
             "aliases": [
                 "Nebius AI Studio"
-            ]
-        },
-        {
-            "name": "OpenRouter",
-            "provider": "OpenRouter",
-            "category": "model_router_gateway",
-            "deployment_modes": [
-                "SaaS/API"
-            ],
-            "notes": "Unified access to model providers with routing, fallbacks and spending controls; it began powering Hugging Face Inference Providers language-model traffic on November 16. Decisions API v1 launched December 15 for typed extraction and classification across more than 50 supported models.",
-            "sources": [
-                "S23",
-                "S63",
-                {
-                    "title": "Hugging Face Inference Providers powered by OpenRouter",
-                    "url": "https://huggingface.co/blog/openrouter",
-                    "date": "2026-11-16"
-                },
-                {
-                    "title": "OpenRouter Decisions API v1",
-                    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
-                    "date": "2026-12-15"
-                }
-            ]
-        },
-        {
-            "name": "Portkey",
-            "provider": "Portkey",
-            "category": "model_router_gateway",
-            "deployment_modes": [
-                "Gateway (SaaS/self-host)"
-            ],
-            "notes": "Model catalog, routing, guardrails, observability.",
-            "sources": [
-                "S24"
-            ]
-        },
-        {
-            "name": "Helicone Gateway",
-            "provider": "Helicone",
-            "category": "model_router_gateway",
-            "deployment_modes": [
-                "Gateway (open-source/SaaS)"
-            ],
-            "notes": "Routing, caching, telemetry for LLM APIs.",
-            "sources": [
-                "S25"
             ]
         },
         {
@@ -1523,39 +1498,6 @@
             ]
         },
         {
-            "name": "Hugging Face Inference Providers",
-            "provider": "Hugging Face",
-            "category": "model_router_gateway",
-            "deployment_modes": [
-                "SaaS/API"
-            ],
-            "notes": "Routed inference through Hugging Face credentials and compatible APIs. Since November 16, OpenRouter powers language-model traffic and provider selection; dedicated Hugging Face Inference Endpoints remain a separate hosting service.",
-            "sources": [
-                {
-                    "title": "Inference Providers powered by OpenRouter",
-                    "url": "https://huggingface.co/blog/openrouter",
-                    "date": "2026-11-16"
-                }
-            ]
-        },
-        {
-            "name": "Langfuse AI Gateway",
-            "provider": "Langfuse",
-            "category": "model_router_gateway",
-            "deployment_modes": [
-                "SaaS/API",
-                "Self-hosted"
-            ],
-            "notes": "Open-source model gateway for governed access, routing and cost controls, integrated with Langfuse tracing. Launched in public beta November 9 with cloud and self-hosted deployment options.",
-            "sources": [
-                {
-                    "title": "Introducing Langfuse AI Gateway",
-                    "url": "https://langfuse.com/blog/introducing-gateway",
-                    "date": "2026-11-09"
-                }
-            ]
-        },
-        {
             "name": "Fireworks Sovereign",
             "provider": "Fireworks AI",
             "category": "on_prem_platform",
@@ -1593,6 +1535,13 @@
                     "date": "2026-12-08"
                 }
             ]
+        }
+    ],
+    "related_sections": [
+        {
+            "id": "ai_gateways",
+            "label": "AI Gateways",
+            "description": "Compare routing, budgets, access controls, and governance across providers."
         }
     ]
 }

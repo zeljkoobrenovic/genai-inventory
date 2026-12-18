@@ -1,6 +1,6 @@
 ---
 name: update-inventory
-description: Refresh the GenAI inventory data (models, hosting, agents, SWE tools, timeline) with everything released since the last update, regenerate the site, and optionally draft a LinkedIn post. Use when asked to "update data", "update to today", "refresh the inventory", or "what's new since last update".
+description: Refresh the GenAI inventory data (models, hosting, gateways, agents, SWE tools, timeline) with everything released since the last update, regenerate the site, and optionally draft a LinkedIn post. Use when asked to "update data", "update to today", "refresh the inventory", or "what's new since last update".
 ---
 
 # Update the GenAI inventory
@@ -35,6 +35,7 @@ Roughly 10 agents; each writes JSON into `<scratch>/results/`:
 | baidu/tencent/bytedance/minimax/stepfun/01ai.json | Chinese labs 2 |
 | mistral/cohere/ai21/reka/sarvam.json | EU / other |
 | running.json | hosting options + hosting timeline milestones |
+| ai-gateways.json | gateway products, editions, capability evidence, lifecycle changes + gateway milestones |
 | agents_swe.json | agents.json + software-engineering.json + their milestones |
 
 Per-lab file shape (`lab` must equal the name in data.json):
@@ -44,6 +45,14 @@ Per-lab file shape (`lab` must equal the name in data.json):
 ```
 running.json shape: `option_updates[{name,notes,reason,source_url}]`, `option_additions[]`,
 `option_removals[]`, `timeline_additions[]`. agents_swe.json: `{agents:{…}, software_engineering:{…}, timeline_additions:[]}`.
+
+ai-gateways.json uses the running.json result shape, with updates identified by stable `id`
+and explicit `changes{}`. Preserve source IDs referenced by capability evidence. Include
+`sources[]` in additions and updates; the merge retains prior evidence. Do not report new
+gateway products as hosting additions. Related hosting/agent products use `gateway_ids[]`.
+Gateway research must distinguish free/open-source, paid, preview, and integration-only
+features; preserve aliases and lifecycle history. Use `accessed_at` for current documentation
+and an actual publication date for dated announcements and timeline milestones.
 
 Prompt essentials for every agent: today's date and the window; the allowed categories;
 "read the lab's section of data/data.json and copy field conventions"; "only include what
@@ -96,6 +105,7 @@ for already-merged additions; that is expected.
 ## 4. Regenerate, logos, commit
 
 - `python3 generate-docs.py`
+- `python3 scripts/check_data.py` validates gateway evidence, cross-links, and timeline categories.
 - Run `node scripts/check_logos.js` to list providers falling back to `logo.png` and mappings
   pointing at missing files. If asked to add logos (usually a follow-up):
   - First reuse unmapped files already in `docs/assets/`.

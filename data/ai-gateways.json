@@ -1,0 +1,2032 @@
+{
+    "updated_at": "2026-12-18",
+    "description": "Enterprise AI gateways and managed model routers.",
+    "categories": [
+        {
+            "category": "dedicated_gateway",
+            "label": "Dedicated gateways",
+            "group": "gateways",
+            "description": "Purpose-built model, tool, and agent gateways."
+        },
+        {
+            "category": "api_management_gateway",
+            "label": "API management",
+            "group": "platforms",
+            "description": "AI traffic governance in API management platforms."
+        },
+        {
+            "category": "cloud_platform_gateway",
+            "label": "Cloud and data platforms",
+            "group": "platforms",
+            "description": "Gateways integrated with cloud or data-platform governance."
+        },
+        {
+            "category": "model_router",
+            "label": "Managed model routers",
+            "group": "services",
+            "description": "Hosted model access, routing, and usage-control services."
+        }
+    ],
+    "capability_definitions": [
+        {
+            "id": "identity",
+            "label": "Identity and access",
+            "description": "SSO, roles, and controls on who can use or administer the gateway."
+        },
+        {
+            "id": "spend_controls",
+            "label": "Budgets and quotas",
+            "description": "Enforced budgets or consumption quotas; token limits alone are marked partial."
+        },
+        {
+            "id": "routing",
+            "label": "Routing and failover",
+            "description": "Model/provider routing, load balancing, and recovery from upstream failures."
+        },
+        {
+            "id": "guardrails",
+            "label": "Guardrails",
+            "description": "Prompt/response checks, redaction, or external safety-policy integrations."
+        },
+        {
+            "id": "audit_logs",
+            "label": "Administrative audit",
+            "description": "Logs of administrative or policy changes, distinct from inference request traces."
+        },
+        {
+            "id": "observability",
+            "label": "Observability",
+            "description": "Request, cost, latency, or tracing visibility."
+        },
+        {
+            "id": "mcp",
+            "label": "MCP gateway",
+            "description": "Proxying or governing MCP servers/tools, beyond exposing a product-specific MCP server."
+        },
+        {
+            "id": "a2a",
+            "label": "A2A gateway",
+            "description": "Proxying or governing Agent-to-Agent protocol traffic; generic HTTP passthrough is partial."
+        }
+    ],
+    "options": [
+        {
+            "id": "litellm",
+            "name": "LiteLLM",
+            "provider": "LiteLLM",
+            "category": "dedicated_gateway",
+            "url": "https://docs.litellm.ai/docs/enterprise",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "self_hosted"
+            ],
+            "deployment_notes": "Deploy the proxy in your own infrastructure or VPC.",
+            "license_model": "open_core",
+            "notes": "Open-source proxy for model APIs, MCP tools, and A2A agents, with a commercial enterprise tier.",
+            "edition_notes": "Enterprise licensing adds organization controls, audit logs, and support to the gateway.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Enterprise; limited free SSO",
+                    "notes": "SSO/SCIM and organization roles; free SSO has a user limit.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Open source",
+                    "notes": "Virtual keys, budgets, rate limits, and spend attribution.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Open source",
+                    "notes": "Provider load balancing, retries, and fallbacks.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Open source; integrations vary",
+                    "notes": "Gateway guardrail integrations.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Administrative changes to keys, teams, and models.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Open source; enterprise extensions",
+                    "notes": "Request logging and cost tracking; enterprise log destinations.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "MCP gateway with key and team access controls.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Agent Gateway",
+                    "notes": "Agent registry, scoped invocation, streaming, and logs.",
+                    "source_ids": [
+                        "a2a"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "enterprise",
+                    "title": "LiteLLM enterprise feature matrix",
+                    "url": "https://docs.litellm.ai/docs/enterprise",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "a2a",
+                    "title": "Agent Gateway (A2A)",
+                    "url": "https://docs.litellm.ai/docs/a2a",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "bifrost",
+            "name": "Bifrost",
+            "provider": "Maxim AI",
+            "category": "dedicated_gateway",
+            "url": "https://www.getmaxim.ai/resources/governance",
+            "aliases": [
+                "Bitfrost"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "self_hosted"
+            ],
+            "deployment_notes": "VPC, Kubernetes, on-premises, and enterprise air-gapped deployment.",
+            "license_model": "open_core",
+            "notes": "Model, MCP, and agent gateway with an open-source core and enterprise governance and deployment options.",
+            "edition_notes": "SSO, SCIM, administrative audits, and advanced security are enterprise features.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "SSO/OIDC, SCIM, RBAC, and access profiles.",
+                    "source_ids": [
+                        "governance"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Open source",
+                    "notes": "Budgets by customer, team, key, and provider; token/request limits.",
+                    "source_ids": [
+                        "governance"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Open source; enterprise extensions",
+                    "notes": "Weighted routing; enterprise deployment adds high availability.",
+                    "source_ids": [
+                        "governance",
+                        "deployment"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "PII, secrets, and prompt-injection security integrations.",
+                    "source_ids": [
+                        "security"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Signed administrative audit records.",
+                    "source_ids": [
+                        "governance"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway; enterprise exports",
+                    "notes": "Request logs and OpenTelemetry/Prometheus integrations.",
+                    "source_ids": [
+                        "deployment"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Tool filtering and access restrictions.",
+                    "source_ids": [
+                        "governance"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Agent Gateway; verify enterprise terms",
+                    "notes": "Agent registry and A2A transport mediation.",
+                    "source_ids": [
+                        "agents"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "governance",
+                    "title": "Bifrost governance",
+                    "url": "https://www.getmaxim.ai/resources/governance",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "deployment",
+                    "title": "Enterprise deployment",
+                    "url": "https://www.getmaxim.ai/resources/enterprise-deployment",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "security",
+                    "title": "AI security",
+                    "url": "https://www.getmaxim.ai/resources/ai-security",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "agents",
+                    "title": "Bifrost Agent Gateway",
+                    "url": "https://www.getmaxim.ai/agent-gateway",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "portkey",
+            "name": "Prisma AIRS AI Gateway",
+            "provider": "Palo Alto Networks / Portkey",
+            "category": "dedicated_gateway",
+            "url": "https://portkey.ai/docs/product/ai-gateway",
+            "aliases": [
+                "Portkey",
+                "Portkey AI Gateway"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted",
+                "hybrid"
+            ],
+            "deployment_notes": "Hosted service, open-source proxy, or enterprise hybrid deployment.",
+            "license_model": "open_core",
+            "notes": "Formerly Portkey; combines model routing with observability, governance, MCP, and agent gateways.",
+            "edition_notes": "The open-source gateway and commercial platform have different entitlements; hybrid deployments use a managed control plane.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "SSO and role-based administration.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Commercial platform",
+                    "notes": "Key/provider budgets and custom rate limits.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway; edition-dependent policies",
+                    "notes": "Conditional routing, fallbacks, load balancing, and circuit breakers.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Commercial platform / Enterprise",
+                    "notes": "Organization guardrails and PII controls.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Audit trails and log exports.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Commercial platform",
+                    "notes": "Request telemetry and external log destinations.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "MCP Gateway",
+                    "notes": "Remote MCP access and routing.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Agent Gateway",
+                    "notes": "A2A authentication, access control, and observability.",
+                    "source_ids": [
+                        "agents"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "Portkey / Prisma AIRS AI Gateway",
+                    "url": "https://portkey.ai/docs/product/ai-gateway",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "enterprise",
+                    "title": "Enterprise offering",
+                    "url": "https://portkey.ai/docs/product/enterprise-offering",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-10-01"
+                },
+                {
+                    "id": "agents",
+                    "title": "Agent Gateway",
+                    "url": "https://portkey.ai/docs/product/agent-gateway",
+                    "accessed_at": "2026-12-18"
+                }
+            ],
+            "legacy_source_ids": [
+                "S24"
+            ]
+        },
+        {
+            "id": "langfuse",
+            "name": "Langfuse AI Gateway",
+            "provider": "Langfuse",
+            "category": "dedicated_gateway",
+            "url": "https://langfuse.com/blog/introducing-gateway",
+            "aliases": [],
+            "status": "preview",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted"
+            ],
+            "deployment_notes": "Langfuse Cloud or self-hosted Langfuse.",
+            "license_model": "open_core",
+            "notes": "Public beta launched November 9, 2026, connecting model access and spend controls to Langfuse tracing.",
+            "edition_notes": "Gateway availability and platform enterprise entitlements should be checked separately.",
+            "capabilities": {
+                "identity": {
+                    "status": "partial",
+                    "edition": "Public beta",
+                    "notes": "Gateway keys and centrally approved models; SSO entitlement not established here.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "preview",
+                    "edition": "Public beta",
+                    "notes": "Budgets per key, user, group, and organization.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "partial",
+                    "edition": "Public beta",
+                    "notes": "Routes approved models to providers; failover scope not verified.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "preview",
+                    "edition": "Public beta",
+                    "notes": "PII, secrets, prompt-injection, and custom-pattern checks.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "preview",
+                    "edition": "Public beta",
+                    "notes": "Native Langfuse traces, cost dashboards, and exports.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Langfuse exposes a tracing MCP server; gateway proxy support is not established.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "launch",
+                    "title": "Introducing Langfuse AI Gateway",
+                    "url": "https://langfuse.com/blog/introducing-gateway",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-11-09"
+                },
+                {
+                    "id": "gateway",
+                    "title": "Gateway overview",
+                    "url": "https://langfuse.com/docs/gateway/overview",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "helicone",
+            "name": "Helicone Gateway",
+            "provider": "Helicone / Experiential Labs",
+            "category": "dedicated_gateway",
+            "url": "https://docs.helicone.ai/gateway/overview",
+            "aliases": [],
+            "status": "transition",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted"
+            ],
+            "deployment_notes": "Hosted gateway and self-hosted open-source components; confirm feature parity.",
+            "license_model": "open_core",
+            "notes": "Model gateway with integrated observability; entered maintenance mode in March 2026 and was acquired by Experiential Labs in December, with infrastructure migration planned.",
+            "edition_notes": "Experiential says existing keys, URLs, SDKs, and headers continue working; EU traffic remains on the Helicone EU deployment during the transition.",
+            "capabilities": {
+                "identity": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "Custom rate limits and cost tracking; hard budgets not verified.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Provider routing and automatic fallback.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "partial",
+                    "edition": "Gateway security integration",
+                    "notes": "LLM security is documented; edition and coverage require review.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Usage, cost, performance, and session visibility.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AI Gateway overview",
+                    "url": "https://docs.helicone.ai/gateway/overview",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "maintenance",
+                    "title": "Helicone maintenance announcement",
+                    "url": "https://www.helicone.ai/blog/joining-mintlify",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-03-03",
+                    "availability": "unavailable_at_review"
+                },
+                {
+                    "id": "code",
+                    "title": "Helicone open-source repository",
+                    "url": "https://github.com/Helicone/helicone",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "transition",
+                    "title": "Experiential acquires Helicone",
+                    "url": "https://www.experientiallabs.ai/blog/observability-and-helicone",
+                    "date": "2026-12",
+                    "accessed_at": "2026-12-18"
+                }
+            ],
+            "legacy_source_ids": [
+                "S25"
+            ]
+        },
+        {
+            "id": "agentgateway",
+            "name": "agentgateway",
+            "provider": "Solo.io / agentgateway",
+            "category": "dedicated_gateway",
+            "url": "https://docs.solo.io/agentgateway/standalone/latest/documentation/about/introduction/",
+            "aliases": [
+                "Solo Enterprise for agentgateway"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "self_hosted"
+            ],
+            "deployment_notes": "Standalone binary or Kubernetes deployment.",
+            "license_model": "open_core",
+            "notes": "Open-source proxy for model, MCP, A2A, and ordinary API traffic, with a Solo Enterprise distribution.",
+            "edition_notes": "Enterprise-only integrations are labeled in Solo documentation; open-source and enterprise support differ.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Gateway; enterprise extensions",
+                    "notes": "JWT/OIDC authentication and policy-based authorization.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "Request and distributed rate limiting; monetary budgets not verified.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Load balancing, retries, and traffic policies.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "guardrails": {
+                    "status": "partial",
+                    "edition": "Policy integrations",
+                    "notes": "External authorization can enforce policy; content coverage varies.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Telemetry for model, MCP, and agent traffic.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Stateful MCP proxying and tool authorization.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Native agent-to-agent traffic support.",
+                    "source_ids": [
+                        "docs"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "docs",
+                    "title": "Solo Enterprise for agentgateway introduction",
+                    "url": "https://docs.solo.io/agentgateway/standalone/latest/documentation/about/introduction/",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "enterprise",
+                    "title": "agentgateway enterprise offerings",
+                    "url": "https://agentgateway.dev/enterprise/",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "agentrouter",
+            "name": "AgentRouter",
+            "provider": "AgentRouter / Tetrate",
+            "category": "dedicated_gateway",
+            "url": "https://theagentrouter.ai/",
+            "aliases": [
+                "Envoy AI Gateway",
+                "Tetrate Agent Router"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "self_hosted",
+                "managed"
+            ],
+            "deployment_notes": "Local binary, Kubernetes, or Tetrate hosted routing service.",
+            "license_model": "open_core",
+            "notes": "Formerly Envoy AI Gateway; an Envoy-based model and MCP router with self-hosted and Tetrate-hosted options.",
+            "edition_notes": "Hosted-service and open-source entitlements differ; validate enterprise identity and audit requirements.",
+            "capabilities": {
+                "identity": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "Scoped credentials and caller-based tool filtering; SSO not verified.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "Token quotas by application, team, and model.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Provider fallbacks and inference-pool load balancing.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "OpenTelemetry GenAI metrics and tracing.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "MCP tool routing and filtered discovery.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AgentRouter project",
+                    "url": "https://theagentrouter.ai/",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "kong",
+            "name": "Kong AI Gateway",
+            "provider": "Kong",
+            "category": "api_management_gateway",
+            "url": "https://developer.konghq.com/ai-gateway/",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted",
+                "hybrid"
+            ],
+            "deployment_notes": "Dedicated Cloud, Konnect with customer data planes, or self-managed deployment.",
+            "license_model": "commercial",
+            "notes": "Runtime for Kong AI Management; version 2.4 announced intelligent routing, centralized policies, and advanced observability on December 17, 2026.",
+            "edition_notes": "AI Management and deployment entitlements are separate from the base open-source Kong Gateway.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Konnect AI Management",
+                    "notes": "Identity providers, roles, consumer groups, and virtual keys.",
+                    "source_ids": [
+                        "management"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "AI Cost Management",
+                    "notes": "Budgets, attribution, alerts, and identity-based spend caps.",
+                    "source_ids": [
+                        "management"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "AI Gateway",
+                    "notes": "Model/provider failover; 2.4 adds intelligent routing.",
+                    "source_ids": [
+                        "management",
+                        "release"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "AI Policies",
+                    "notes": "Request policies for guardrails and transformations.",
+                    "source_ids": [
+                        "management"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "available",
+                    "edition": "Konnect",
+                    "notes": "Authentication, authorization, and control-plane API access logs.",
+                    "source_ids": [
+                        "audit"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "AI Management",
+                    "notes": "Traffic, token costs, latency, and model/tool/agent traces.",
+                    "source_ids": [
+                        "management",
+                        "release"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "AI Gateway",
+                    "notes": "MCP server proxying and tool policies.",
+                    "source_ids": [
+                        "management"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "AI Gateway",
+                    "notes": "A2A and HTTP agent proxying.",
+                    "source_ids": [
+                        "management"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AI Gateway overview",
+                    "url": "https://developer.konghq.com/ai-gateway/",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "management",
+                    "title": "AI Management",
+                    "url": "https://developer.konghq.com/ai-management/",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "audit",
+                    "title": "Konnect audit logs",
+                    "url": "https://developer.konghq.com/konnect-platform/audit-logs/",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "release",
+                    "title": "AI Management 2.4",
+                    "url": "https://www.konghq.com/blog/product-releases/ai-management-2-4",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-12-17"
+                }
+            ]
+        },
+        {
+            "id": "azure-apim",
+            "name": "Azure API Management AI gateway",
+            "provider": "Microsoft Azure",
+            "category": "api_management_gateway",
+            "url": "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities",
+            "aliases": [
+                "Azure AI Gateway",
+                "Azure APIM"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted",
+                "hybrid"
+            ],
+            "deployment_notes": "Managed Azure gateways; self-hosted container support and policy parity depend on tier.",
+            "license_model": "commercial",
+            "notes": "AI policies in Azure API Management govern model APIs, MCP servers, and A2A agent APIs.",
+            "edition_notes": "Gateway type and service tier affect feature availability; unified model API translation is preview.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "API Management",
+                    "notes": "Managed identities, OAuth, and credential-manager authorization.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "AI policies; tier-dependent",
+                    "notes": "Per-consumer token quotas and rate limits; monetary budgets not established.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Backend policies; tier-dependent",
+                    "notes": "Weighted/priority routing, load balancing, and circuit breakers.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Azure AI Content Safety integration",
+                    "notes": "Prompt content-safety policies.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Azure Monitor / Application Insights",
+                    "notes": "Token metrics, prompts/completions, and consumer dimensions.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "API Management",
+                    "notes": "MCP server protection and API-to-MCP exposure.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "API Management",
+                    "notes": "Agent API support, including A2A.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AI gateway capabilities",
+                    "url": "https://learn.microsoft.com/en-us/azure/api-management/genai-gateway-capabilities",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "deployment",
+                    "title": "API Management gateway types",
+                    "url": "https://learn.microsoft.com/en-us/azure/api-management/api-management-gateways-overview",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "apigee",
+            "name": "Apigee AI gateway",
+            "provider": "Google Cloud",
+            "category": "api_management_gateway",
+            "url": "https://cloud.google.com/solutions/apigee-ai",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "hybrid"
+            ],
+            "deployment_notes": "Managed Apigee or hybrid runtime in customer infrastructure.",
+            "license_model": "commercial",
+            "notes": "Apigee applies API policies to model, MCP, and agent traffic across providers.",
+            "edition_notes": "Model Armor, external caches, and deployment editions have their own configuration and entitlements.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Apigee policies",
+                    "notes": "OAuth/JWT authentication and policy-based access.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "Token policies",
+                    "notes": "Token quotas and cost reports; hard monetary budgets not established.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Apigee policies",
+                    "notes": "Model routing, resilience policies, and caching.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Model Armor integration",
+                    "notes": "Prompt/response sanitization.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Apigee analytics",
+                    "notes": "LLM request logging, token usage, and cost reports.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Apigee",
+                    "notes": "MCP proxying and API-to-tool conversion.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Apigee",
+                    "notes": "A2A protocol support.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "Apigee AI",
+                    "url": "https://cloud.google.com/solutions/apigee-ai",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "hybrid",
+                    "title": "Apigee hybrid",
+                    "url": "https://cloud.google.com/apigee/hybrid",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "tyk",
+            "name": "Tyk AI Studio",
+            "provider": "Tyk",
+            "category": "api_management_gateway",
+            "url": "https://tyk.io/docs/ai-management/ai-studio/overview",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "self_hosted"
+            ],
+            "deployment_notes": "Self-hosted Docker deployment; Community and Enterprise editions.",
+            "license_model": "open_core",
+            "notes": "AI proxy and governance workspace with a Community edition and commercial enterprise controls.",
+            "edition_notes": "Enterprise adds enforced budgets, SSO/RBAC, advanced routers, guardrails, and administrative auditing.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "SAML/OIDC SSO and granular RBAC.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Enforced team budgets and alerts; Community tracks costs.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Community; Enterprise routers",
+                    "notes": "Basic failover; advanced model/semantic routing in Enterprise.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Guardrails and tool-call filters.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "Administrative audit trail.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Community; Enterprise extensions",
+                    "notes": "Cost tracking, metadata, and enterprise webhooks.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "mcp": {
+                    "status": "partial",
+                    "edition": "Enterprise / Tyk Dashboard",
+                    "notes": "MCP integration; gateway scope depends on the wider Tyk deployment.",
+                    "source_ids": [
+                        "editions"
+                    ]
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "editions",
+                    "title": "Tyk AI Studio editions",
+                    "url": "https://tyk.io/docs/ai-management/ai-studio/overview",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "wso2",
+            "name": "WSO2 AI Gateway",
+            "provider": "WSO2",
+            "category": "api_management_gateway",
+            "url": "https://wso2.github.io/docs-api-platform/faq/",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted",
+                "hybrid"
+            ],
+            "deployment_notes": "Cloud or self-hosted AI Workspace with separately deployed gateways.",
+            "license_model": "open_core",
+            "notes": "WSO2 API Platform governs LLM, MCP, and A2A proxies through an AI Workspace control plane.",
+            "edition_notes": "Open-source foundations and commercial platform components have separate licensing and support terms.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "AI Workspace / identity integration",
+                    "notes": "OAuth, OIDC, SAML, roles, and delegated authorization.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "AI Workspace / Gateway policies",
+                    "notes": "Cost caps, token quotas, and chargeback across model and tool usage.",
+                    "source_ids": [
+                        "deployment"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "LLM Proxy",
+                    "notes": "Model routing, failover, caching, and streaming.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Gateway policies",
+                    "notes": "LLM and agent guardrail policies.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "partial",
+                    "edition": "API Platform",
+                    "notes": "Lifecycle transitions are audited; full admin-change coverage not established.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Platform analytics",
+                    "notes": "Shared analytics across model, tool, and agent proxies.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "MCP Proxy",
+                    "notes": "Tool-level access, discovery filtering, and rate limits.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                },
+                "a2a": {
+                    "status": "available",
+                    "edition": "Agent artifacts",
+                    "notes": "Agent Cards, A2A bindings, authentication, and streaming.",
+                    "source_ids": [
+                        "faq"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "faq",
+                    "title": "WSO2 API Platform FAQ",
+                    "url": "https://wso2.github.io/docs-api-platform/faq/",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-10-16"
+                },
+                {
+                    "id": "deployment",
+                    "title": "AI Workspace self-hosting announcement",
+                    "url": "https://wso2.com/about/news/wso2-makes-ai-workspace-self-hostable/",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-08-25"
+                }
+            ]
+        },
+        {
+            "id": "ibm-api-connect",
+            "name": "IBM API Connect AI Gateway",
+            "provider": "IBM",
+            "category": "api_management_gateway",
+            "url": "https://www.ibm.com/new/announcements/ibm-api-connect-expands-its-ai-gateway-feature-to-additional-models-and-deployments",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed",
+                "self_hosted",
+                "hybrid"
+            ],
+            "deployment_notes": "Managed API Connect SaaS/Reserved or customer-operated API Connect.",
+            "license_model": "commercial",
+            "notes": "AI gateway policies within API Connect/DataPower govern access to model-provider APIs.",
+            "edition_notes": "DataPower Interact Gateway is a separate offering for broader tool and agent mediation; watsonx model-gateway beta is a different product.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "API Connect / DataPower",
+                    "notes": "Centralized policies controlling model API access.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "partial",
+                    "edition": "AI policies",
+                    "notes": "Token rate limits and analytics; monetary budget enforcement not verified.",
+                    "source_ids": [
+                        "interact"
+                    ]
+                },
+                "routing": {
+                    "status": "partial",
+                    "edition": "AI Gateway",
+                    "notes": "Provider API proxies; automatic cross-provider failover not established.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "API Connect analytics",
+                    "notes": "Organization-wide AI API usage dashboards.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "partial",
+                    "edition": "Separate Interact Gateway offering",
+                    "notes": "MCP mediation requires the associated Interact Gateway product.",
+                    "source_ids": [
+                        "interact"
+                    ]
+                },
+                "a2a": {
+                    "status": "partial",
+                    "edition": "Separate Interact Gateway offering",
+                    "notes": "Agent-interaction support is described for Interact Gateway.",
+                    "source_ids": [
+                        "interact"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "API Connect AI Gateway deployment expansion",
+                    "url": "https://www.ibm.com/new/announcements/ibm-api-connect-expands-its-ai-gateway-feature-to-additional-models-and-deployments",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "v12",
+                    "title": "API Connect V12 Reserved",
+                    "url": "https://cloud.ibm.com/docs/apiconnect?topic=apiconnect-v12rioverview",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-07-10"
+                },
+                {
+                    "id": "interact",
+                    "title": "DataPower Interact Gateway",
+                    "url": "https://www.ibm.com/products/datapower-interact-gateway",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "aws-agentcore",
+            "name": "Amazon Bedrock AgentCore Gateway",
+            "provider": "AWS",
+            "category": "cloud_platform_gateway",
+            "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html",
+            "aliases": [
+                "AgentCore Gateway"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "AWS-managed regional service; check feature and target availability by region.",
+            "license_model": "managed_service",
+            "notes": "Managed gateway for models, tools, and agents, including API-to-MCP conversion and provider routing.",
+            "edition_notes": "AgentCore Gateway, Identity, Policy, and observability services have separate configuration and pricing.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Gateway / AgentCore Identity",
+                    "notes": "Inbound and outbound authorization with managed credentials.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "routing": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "Model-provider routing; automatic model failover not established.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "CloudWatch integration",
+                    "notes": "Gateway operation monitoring and diagnostics.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "API/Lambda conversion, tool discovery, sessions, and streaming.",
+                    "source_ids": [
+                        "gateway",
+                        "features"
+                    ]
+                },
+                "a2a": {
+                    "status": "partial",
+                    "edition": "HTTP targets",
+                    "notes": "A2A endpoints via HTTP passthrough; protocol mediation not established.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AgentCore Gateway",
+                    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway.html",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "features",
+                    "title": "Gateway features",
+                    "url": "https://docs.aws.amazon.com/bedrock-agentcore/latest/devguide/gateway-features.html",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "databricks",
+            "name": "Databricks Unity Gateway",
+            "provider": "Databricks",
+            "category": "cloud_platform_gateway",
+            "url": "https://docs.databricks.com/aws/en/ai-gateway/",
+            "aliases": [
+                "Mosaic AI Gateway"
+            ],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Databricks workspace service; external model providers can use BYOK.",
+            "license_model": "managed_service",
+            "notes": "Formerly Mosaic AI Gateway; extends Unity Catalog governance to models, MCP services, and agent tool use.",
+            "edition_notes": "Custom approval guardrails are beta; validate feature availability in the selected workspace and cloud.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Unity Catalog",
+                    "notes": "Privileges on model services, providers, and MCP tools.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Unity Gateway",
+                    "notes": "Rate limits, per-user thresholds, and hard spending caps.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Unity Gateway",
+                    "notes": "Traffic splitting and model-provider fallbacks.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Service policies; some custom features beta",
+                    "notes": "Built-in and external checks; custom approval policies are beta.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "partial",
+                    "edition": "Request auditing",
+                    "notes": "Request/response tables documented; administrative audit scope not verified.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "System tables",
+                    "notes": "Requests, tokens, latency, and attributed cost.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Unity Catalog MCP services",
+                    "notes": "Tool filtering, permissions, and service policies.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "AI governance with Unity Gateway",
+                    "url": "https://docs.databricks.com/aws/en/ai-gateway/",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-12-17"
+                }
+            ]
+        },
+        {
+            "id": "snowflake",
+            "name": "Snowflake Cortex AI Gateway",
+            "provider": "Snowflake",
+            "category": "cloud_platform_gateway",
+            "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Snowflake-managed gateway; tool availability has documented regional exclusions.",
+            "license_model": "managed_service",
+            "notes": "Account-level gateway for Cortex inference and MCP tools; Tools became generally available on December 8, 2026.",
+            "edition_notes": "Granular tool access requires Advanced Governance; CoCo in Snowsight and Cortex Agents tool integrations remain preview.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Snowflake roles; tool add-on applies",
+                    "notes": "Gateway USAGE/MONITOR privileges; granular tool permissions cost extra.",
+                    "source_ids": [
+                        "gateway",
+                        "tools"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Cost management",
+                    "notes": "Team/user budgets and quotas; threshold actions can revoke access.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "partial",
+                    "edition": "Cortex inference",
+                    "notes": "One governed model endpoint; ML traffic splitting is a separate gateway.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "audit_logs": {
+                    "status": "partial",
+                    "edition": "Request traces",
+                    "notes": "Usage and traces documented; admin-change auditing not established here.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway; trace analytics preview",
+                    "notes": "Request spans, token counts, timing, and errors.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "available",
+                    "edition": "Tools; Advanced Governance for granular access",
+                    "notes": "MCP server/tool governance; some client integrations remain preview.",
+                    "source_ids": [
+                        "tools"
+                    ]
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "Cortex AI Gateway",
+                    "url": "https://docs.snowflake.com/en/user-guide/snowflake-cortex/cortex-ai-gateway",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "tools",
+                    "title": "Tools general availability",
+                    "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-12-08"
+                }
+            ]
+        },
+        {
+            "id": "cloudflare",
+            "name": "Cloudflare AI Gateway",
+            "provider": "Cloudflare",
+            "category": "model_router",
+            "url": "https://developers.cloudflare.com/ai-gateway/",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Cloudflare-managed service; upstream provider location is a separate choice.",
+            "license_model": "managed_service",
+            "notes": "Managed model gateway with caching, reliability controls, and usage analytics; identity and spend Policies are beta.",
+            "edition_notes": "Policy enforcement can use Cloudflare Access; advanced routing features have their own beta status.",
+            "capabilities": {
+                "identity": {
+                    "status": "preview",
+                    "edition": "Policies + Cloudflare Access",
+                    "notes": "Verified Access identity and group-based allow/block rules.",
+                    "source_ids": [
+                        "policies"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "preview",
+                    "edition": "Policies",
+                    "notes": "User/group spend caps, reset windows, and alerts.",
+                    "source_ids": [
+                        "policies"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway; advanced routing beta",
+                    "notes": "Retries and fallbacks; dynamic and automatic routers are beta.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "partial",
+                    "edition": "Policies beta",
+                    "notes": "Model/provider allowlists; content inspection not established here.",
+                    "source_ids": [
+                        "policies"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Requests, token usage, costs, and logs.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "Cloudflare AI Gateway",
+                    "url": "https://developers.cloudflare.com/ai-gateway/",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-11-04"
+                },
+                {
+                    "id": "policies",
+                    "title": "Policies (beta)",
+                    "url": "https://developers.cloudflare.com/ai-gateway/features/policies/",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "vercel",
+            "name": "Vercel AI Gateway",
+            "provider": "Vercel",
+            "category": "model_router",
+            "url": "https://vercel.com/docs/ai-gateway",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Vercel-managed gateway; client applications need not run on Vercel.",
+            "license_model": "managed_service",
+            "notes": "Hosted model endpoint usable from any application infrastructure, with provider routing and centralized usage controls.",
+            "edition_notes": "Gateway credentials, BYOK, budgets, and regional options have separate configuration; verify plan-specific governance.",
+            "capabilities": {
+                "identity": {
+                    "status": "partial",
+                    "edition": "Gateway",
+                    "notes": "API keys and deployment OIDC; organization SSO scope not verified here.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Gateway budgets",
+                    "notes": "Access policies and budgets for model consumption.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Gateway",
+                    "notes": "Model and provider fallback routing.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "guardrails": {
+                    "status": "partial",
+                    "edition": "Access policies",
+                    "notes": "Model/provider allowlists; content inspection not established here.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Gateway logs / trace drains",
+                    "notes": "Provider, latency, token costs, and routing attempts.",
+                    "source_ids": [
+                        "gateway"
+                    ]
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "gateway",
+                    "title": "Vercel AI Gateway",
+                    "url": "https://vercel.com/docs/ai-gateway",
+                    "accessed_at": "2026-12-18"
+                }
+            ]
+        },
+        {
+            "id": "openrouter",
+            "name": "OpenRouter",
+            "provider": "OpenRouter",
+            "category": "model_router",
+            "url": "https://openrouter.ai/enterprise",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Hosted service; regional routing and retention depend on selected providers and policies.",
+            "license_model": "managed_service",
+            "notes": "Managed multi-provider model router with enterprise identity, spend governance, and region-constrained routing.",
+            "edition_notes": "SSO/SCIM and contractual data controls are enterprise features; model/provider eligibility varies.",
+            "capabilities": {
+                "identity": {
+                    "status": "available",
+                    "edition": "Enterprise",
+                    "notes": "SSO, SCIM, and organization policy controls.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "available",
+                    "edition": "Organizations / guardrails",
+                    "notes": "Enforced budgets by workspace, API key, and member.",
+                    "source_ids": [
+                        "enterprise",
+                        "guardrails"
+                    ]
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Router",
+                    "notes": "Provider/model fallback and task/price-aware routing.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "guardrails": {
+                    "status": "available",
+                    "edition": "Guardrail policies",
+                    "notes": "Model/provider restrictions, retention rules, and content filters.",
+                    "source_ids": [
+                        "guardrails"
+                    ]
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "available",
+                    "edition": "Router / enterprise controls",
+                    "notes": "Usage, cost attribution, and logging controls.",
+                    "source_ids": [
+                        "enterprise"
+                    ]
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "enterprise",
+                    "title": "OpenRouter enterprise gateway",
+                    "url": "https://openrouter.ai/enterprise",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "id": "guardrails",
+                    "title": "Guardrails overview",
+                    "url": "https://openrouter.ai/docs/guides/features/guardrails/overview",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "title": "Hugging Face Inference Providers powered by OpenRouter",
+                    "url": "https://huggingface.co/blog/openrouter",
+                    "date": "2026-11-16",
+                    "id": "previous-2",
+                    "accessed_at": "2026-12-18"
+                },
+                {
+                    "title": "OpenRouter Decisions API v1",
+                    "url": "https://openrouter.ai/blog/announcements/decisions-api-v1/",
+                    "date": "2026-12-15",
+                    "id": "previous-3",
+                    "accessed_at": "2026-12-18"
+                }
+            ],
+            "legacy_source_ids": [
+                "S23",
+                "S63"
+            ]
+        },
+        {
+            "id": "huggingface",
+            "name": "Hugging Face Inference Providers",
+            "provider": "Hugging Face",
+            "category": "model_router",
+            "url": "https://huggingface.co/blog/openrouter",
+            "aliases": [],
+            "status": "active",
+            "verified_at": "2026-12-18",
+            "deployment_modes": [
+                "managed"
+            ],
+            "deployment_notes": "Managed routing service; this entry covers language-model provider access.",
+            "license_model": "managed_service",
+            "notes": "Hugging Face model access service; language-model traffic has used OpenRouter routing since November 16, 2026.",
+            "edition_notes": "OpenRouter enterprise entitlements do not automatically apply to Hugging Face users; dedicated Inference Endpoints remain a hosting product.",
+            "capabilities": {
+                "identity": {
+                    "status": "partial",
+                    "edition": "Hugging Face authentication",
+                    "notes": "Uses Hugging Face credentials; enterprise gateway SSO scope not established.",
+                    "source_ids": [
+                        "routing"
+                    ]
+                },
+                "spend_controls": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "routing": {
+                    "status": "available",
+                    "edition": "Language-model routing",
+                    "notes": "Provider selection and failover based on price, speed, and reliability.",
+                    "source_ids": [
+                        "routing"
+                    ]
+                },
+                "guardrails": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "audit_logs": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "observability": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "mcp": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                },
+                "a2a": {
+                    "status": "not_documented",
+                    "edition": "",
+                    "notes": "Not established in the reviewed gateway documentation.",
+                    "source_ids": []
+                }
+            },
+            "sources": [
+                {
+                    "id": "routing",
+                    "title": "Inference Providers powered by OpenRouter",
+                    "url": "https://huggingface.co/blog/openrouter",
+                    "accessed_at": "2026-12-18",
+                    "date": "2026-11-16"
+                }
+            ]
+        }
+    ]
+}

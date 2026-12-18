@@ -5,7 +5,7 @@ Usage:
     python3 scripts/merge_updates.py <results_dir> [YYYY-MM-DD]
 
 <results_dir> holds one JSON file per research agent:
-  * per-lab model files (any name except running.json / agents_swe.json):
+  * per-lab model files (any name except the option files below):
       {"lab": "<name as in data.json>", "additions": [model...], "updates":
        [{"id":..., "changes": {...}, "reason":...}], "removals": [...], ...}
   * running.json:
@@ -14,6 +14,7 @@ Usage:
   * agents_swe.json:
       {"agents": {option_updates/additions/removals}, "software_engineering": {...},
        "timeline_additions": [milestone...]}
+  * ai-gateways.json: same shape as running.json; updates may use id and changes{}.
 
 Rules: additions are inserted at the top of the lab's model list (the site sorts by
 release_date itself); duplicates by id/name are skipped; dict fields in updates are merged,
@@ -33,13 +34,33 @@ CATS = {'frontier_omni', 'reasoning', 'agentic_coding', 'media_generation',
 
 
 def load(p):
-    return json.load(open(p))
+    with open(p) as file:
+        return json.load(file)
 
 
 def save(p, d):
     with open(p, 'w') as f:
         json.dump(d, f, indent=4, ensure_ascii=False)
         f.write('\n')
+
+
+def merge_fields(target, changes):
+    """Keep earlier evidence while applying explicit, possibly nested field changes."""
+    for key, value in changes.items():
+        if key == 'sources' and isinstance(value, list):
+            sources = target.setdefault(key, [])
+            for source in value:
+                def identity(item):
+                    return (item.get('id') or item.get('url')) if isinstance(item, dict) else item
+                existing = next((s for s in sources if identity(s) == identity(source)), None)
+                if isinstance(existing, dict) and isinstance(source, dict):
+                    existing.update(source)
+                elif existing is None:
+                    sources.append(source)
+        elif isinstance(value, dict) and isinstance(target.get(key), dict):
+            merge_fields(target[key], value)
+        else:
+            target[key] = value
 
 
 def main():
@@ -55,7 +76,7 @@ def main():
     labs = {l['name']: l for l in data['frontier_labs']}
     for f in sorted(glob.glob(res + '*.json')):
         base = os.path.basename(f)
-        if base in ('running.json', 'agents_swe.json'):
+        if base in ('running.json', 'agents_swe.json', 'ai-gateways.json'):
             continue
         r = load(f)
         lab = labs.get(r.get('lab'))
@@ -95,20 +116,27 @@ def main():
     def apply_options(path, r):
         d = load(path)
         byname = {o['name']: o for o in d['options']}
+        byid = {o['id']: o for o in d['options'] if 'id' in o}
         for u in r.get('option_updates') or []:
-            o = byname.get(u['name'])
-            if not o:
-                log.append(f'!! {os.path.basename(path)}: unknown option {u["name"]}')
+            o = byid.get(u.get('id')) or byname.get(u.get('name'))
+            if o is None:
+                log.append(f'!! {os.path.basename(path)}: unknown option {u.get("id") or u.get("name")}')
                 continue
-            o['notes'] = u['notes']
-            log.append(f'  ~ {os.path.basename(path)}: {u["name"]}')
+            old_name = o['name']
+            changes = {key: u[key] for key in ('notes', 'sources') if key in u}
+            changes.update(u.get('changes', {}))
+            merge_fields(o, changes)
+            byname.pop(old_name, None)
+            byname[o['name']] = o
+            log.append(f'  ~ {os.path.basename(path)}: {o["name"]}')
         for a in r.get('option_additions') or []:
-            if a['name'] in byname:
+            if a['name'] in byname or (a.get('id') and a['id'] in byid):
                 log.append(f'  skip dup option {a["name"]}')
                 continue
-            a.pop('sources', None)
             d['options'].append(a)
             byname[a['name']] = a
+            if 'id' in a:
+                byid[a['id']] = a
             log.append(f'  + {os.path.basename(path)}: {a["name"]} [{a["category"]}]')
         for rm in r.get('option_removals') or []:
             log.append(f'  ? removal requested {os.path.basename(path)}: {rm} (NOT applied)')
@@ -119,6 +147,10 @@ def main():
     if os.path.exists(res + 'running.json'):
         r = load(res + 'running.json')
         apply_options(REPO + 'running.json', r)
+        tl_add += r.get('timeline_additions') or []
+    if os.path.exists(res + 'ai-gateways.json'):
+        r = load(res + 'ai-gateways.json')
+        apply_options(REPO + 'ai-gateways.json', r)
         tl_add += r.get('timeline_additions') or []
     if os.path.exists(res + 'agents_swe.json'):
         r = load(res + 'agents_swe.json')

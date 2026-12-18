@@ -83,8 +83,8 @@
             "url": "https://groq.com/newsroom/groq-acquires-definitive-intelligence-to-launch-groqcloud"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "dedicated_gateway",
             "date": "2023-08-23",
             "name": "Portkey AI Gateway",
             "provider": "Portkey",
@@ -785,8 +785,8 @@
             "url": "https://aws.amazon.com/about-aws/whats-new/2026/09/openai-gpt-6-astra-on-amazon-bedrock/"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "model_router",
             "date": "2026-09-09",
             "name": "OpenRouter US in-region routing",
             "provider": "OpenRouter",
@@ -821,8 +821,8 @@
             "url": "https://developers.openai.com/api/docs/changelog"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "model_router",
             "date": "2026-09-22",
             "name": "OpenRouter Batch API",
             "provider": "OpenRouter",
@@ -1100,8 +1100,8 @@
             "url": "https://www.baseten.co/resources/changelog/baseten-sandboxes-are-now-available/"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "dedicated_gateway",
             "date": "2026-11-09",
             "name": "Langfuse AI Gateway public beta",
             "provider": "Langfuse",
@@ -1127,8 +1127,8 @@
             "url": "https://aistudio.google.com/docs/changelog"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "model_router",
             "date": "2026-11-16",
             "name": "Hugging Face Inference Providers powered by OpenRouter",
             "provider": "Hugging Face",
@@ -1217,8 +1217,8 @@
             "url": "https://developers.cloudflare.com/changelog/post/2026-12-11-clef-2-workers-ai/"
         },
         {
-            "domain": "hosting",
-            "category": "model_router_gateway",
+            "domain": "ai_gateways",
+            "category": "model_router",
             "date": "2026-12-15",
             "name": "OpenRouter Decisions API v1",
             "provider": "OpenRouter",
@@ -1602,6 +1602,33 @@
             "provider": "Lovable",
             "summary": "Adds native iPhone and Android app building in beta and bidirectional Azure DevOps synchronization.",
             "url": "https://docs.lovable.dev/changelog"
+        },
+        {
+            "domain": "ai_gateways",
+            "category": "api_management_gateway",
+            "date": "2026-12-17",
+            "name": "Kong AI Management 2.4",
+            "provider": "Kong",
+            "summary": "Adds intelligent routing, centralized policies, and advanced AI observability.",
+            "url": "https://www.konghq.com/blog/product-releases/ai-management-2-4"
+        },
+        {
+            "domain": "ai_gateways",
+            "category": "api_management_gateway",
+            "date": "2026-08-25",
+            "name": "WSO2 AI Workspace self-hosting",
+            "provider": "WSO2",
+            "summary": "Makes the AI Gateway control plane available for self-hosted deployment.",
+            "url": "https://wso2.com/about/news/wso2-makes-ai-workspace-self-hostable/"
+        },
+        {
+            "domain": "ai_gateways",
+            "category": "cloud_platform_gateway",
+            "date": "2026-12-08",
+            "name": "Snowflake Cortex AI Gateway Tools GA",
+            "provider": "Snowflake",
+            "summary": "MCP tool access reaches general availability; some client integrations remain preview.",
+            "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-12-08-cortex-ai-gateway-tools-ga"
         }
     ]
 }

@@ -12,7 +12,7 @@ for (; end < t.length; end++) {
 eval(t.slice(start, end + 1));
 
 const pairs = new Map();
-for (const f of ['running', 'agents', 'software-engineering'])
+for (const f of ['running', 'ai-gateways', 'agents', 'software-engineering'])
     for (const o of JSON.parse(fs.readFileSync(`data/${f}.json`)).options) pairs.set(`${o.provider}|${o.name}`, f);
 for (const m of JSON.parse(fs.readFileSync('data/tools-timeline.json')).milestones) pairs.set(`${m.provider}|${m.name}`, 'timeline');
 

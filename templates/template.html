@@ -3,6 +3,7 @@
 
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Generative AI Inventory</title>
     <style>
         body {
@@ -444,6 +445,69 @@
             font-size: 10px;
         }
 
+        .tools-domain-ai_gateways { border-left-color: #70559a; background: #f5f2f9; }
+        .tools-domain-ai_gateways:hover { background: #ece5f5; }
+
+        .gateway-shell { padding: 24px; text-align: left; font-family: Ubuntu, Segoe UI, Arial, sans-serif; }
+        .gateway-shell h2 { margin: 0 0 8px; font-size: 25px; }
+        .gateway-intro { max-width: 900px; line-height: 1.5; color: #4b5057; }
+        .gateway-filters { display: flex; flex-wrap: wrap; gap: 14px; align-items: end; margin: 24px 0 16px; }
+        .gateway-filters label { display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; }
+        .gateway-filters input, .gateway-filters select, .gateway-shell button {
+            box-sizing: border-box; padding: 9px 10px; border: 1px solid #aeb5bf; border-radius: 4px;
+            background: white; color: #202734; font: inherit; font-size: 14px; min-height: 38px;
+        }
+        .gateway-filters input { width: 250px; }
+        .gateway-filters input::placeholder { color: #6a727c; }
+        .gateway-shell button { cursor: pointer; }
+        .gateway-shell button:disabled { opacity: .5; cursor: default; }
+        .gateway-shell button[aria-pressed="true"] { background: #343c51; color: white; }
+        .gateway-shell :focus-visible, .tab button:focus-visible { outline: 3px solid #376da8; outline-offset: 3px; }
+        .gateway-toolbar { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin: 12px 0; }
+        .gateway-toolbar p { flex: 1; margin: 0; font-size: 14px; min-width: 180px; }
+        .gateway-legend { font-size: 12px; line-height: 1.6; color: #505763; margin: 16px 0; }
+        .gateway-scroll { overflow: auto; max-height: 72vh; border: 1px solid #cbd0d7; border-radius: 5px; }
+        .gateway-table { border-collapse: separate; border-spacing: 0; width: 100%; min-width: 1180px; table-layout: fixed; font-size: 13px; line-height: 1.45; }
+        .gateway-table th, .gateway-table td { padding: 15px; border-bottom: 1px solid #dfe3e8; border-right: 1px solid #e7e9ed; vertical-align: top; }
+        .gateway-table thead th { position: sticky; top: 0; z-index: 2; background: #eef0f4; font-weight: 600; }
+        .gateway-table th:first-child { width: 230px; position: sticky; left: 0; z-index: 1; background: #f7f8fa; text-align: left; }
+        .gateway-table thead th:first-child { z-index: 3; background: #eef0f4; }
+        .gateway-table tr[data-selected="true"] th { background: #edf2fb; }
+        .gateway-table td { background: #fff; }
+        .gateway-heading { display: flex; align-items: flex-start; gap: 9px; }
+        .gateway-heading img { width: 27px; height: 27px; object-fit: contain; }
+        .gateway-heading a { color: #244c86; font-size: 15px; }
+        .gateway-meta { color: #606976; font-size: 12px; font-weight: normal; margin: 5px 0; }
+        .gateway-select { display: flex; align-items: center; gap: 6px; font-weight: normal; font-size: 12px; margin-top: 12px; cursor: pointer; }
+        .gateway-select input { width: 16px; height: 16px; }
+        .gateway-capability + .gateway-capability { margin-top: 18px; }
+        .gateway-capability strong { display: block; font-size: 12px; margin-bottom: 5px; }
+        .gateway-status { display: inline-block; border: 1px solid #bad1c5; border-radius: 3px; padding: 1px 5px; color: #25553e; background: #eef6f1; font-size: 11px; }
+        .gateway-status-preview { color: #58428c; background: #f2eef9; border-color: #cec1e6; }
+        .gateway-status-partial, .gateway-status-maintenance, .gateway-status-transition { color: #78551f; background: #fcf4e5; border-color: #e2c99e; }
+        .gateway-status-not_documented { color: #626873; background: #f2f3f5; border-color: #d7dbe1; }
+        .gateway-edition { display: block; color: #58606c; font-size: 11px; margin-top: 4px; }
+        .gateway-table details { margin-top: 10px; font-weight: normal; font-size: 12px; }
+        .gateway-table summary { cursor: pointer; color: #244c86; }
+        .gateway-table details p { margin: 7px 0; }
+        .gateway-table details a, .gateway-source { color: #244c86; text-decoration: underline; }
+        .gateway-source { font-size: 11px; white-space: nowrap; }
+        .gateway-sources { padding-left: 18px; line-height: 1.6; }
+        .gateway-empty { padding: 32px; border: 1px solid #cbd0d7; background: #f8f9fb; }
+        .related-section { margin: 0 0 20px; padding: 12px 16px; border-left: 3px solid #70559a; background: #f5f2f9; font-size: 14px; }
+        .related-section a, .gateway-related-link { color: #244c86; text-decoration: underline; }
+        .gateway-related-link { display: block; font-size: 11px; padding: 4px 8px 8px; }
+        @media (max-width: 700px) {
+            .gateway-shell { padding: 14px 10px; }
+            .gateway-filters { gap: 12px; }
+            .gateway-filters label { width: 100%; }
+            .gateway-filters input, .gateway-filters select { width: 100%; }
+            .gateway-table { min-width: 1040px; }
+            .gateway-table th:first-child { width: 124px; }
+            .gateway-table th, .gateway-table td { padding: 10px; }
+            .gateway-heading { flex-wrap: wrap; }
+        }
+
         .visually-hidden {
             position: absolute;
             width: 1px;
@@ -557,7 +621,9 @@
                 tablinks[i].className = tablinks[i].className.replace(" active", "");
             }
             document.getElementById(cityName).style.display = "block";
-            evt.currentTarget.className += " active";
+            const button = evt && evt.currentTarget ? evt.currentTarget :
+                document.querySelector('.tablinks[data-tab="' + cityName + '"]');
+            if (button) button.classList.add('active');
         }
     </script>
     <script>
@@ -672,6 +738,15 @@
             if (label.includes('github')) return 'github.jpg';
             if (label.includes('model context protocol')) return 'mcp.png';
 
+            if (label.includes('litellm')) return 'litellm.png';
+            if (label.includes('maxim')) return 'bifrost.png';
+            if (label.includes('kong')) return 'kong.png';
+            if (label.includes('tyk')) return 'tyk.jpg';
+            if (label.includes('wso2')) return 'wso2.png';
+            if (label.includes('solo.io')) return 'agentgateway.png';
+            if (label.includes('agentrouter')) return 'agentrouter.png';
+            if (label.includes('vercel')) return 'vercel.png';
+
             return 'logo.png';
         }
     </script>
@@ -698,6 +773,7 @@
         <button class="tablinks active" onclick="openTab(event, 'llms')">LLMs</button>
         <button class="tablinks" onclick="openTab(event, 'llm_timeline')">LLM Timeline</button>
         <button class="tablinks" style="color: blue" onclick="openTab(event, 'running')">LLM Hosting</button>
+        <button class="tablinks" data-tab="ai_gateways" style="color: blue" onclick="openTab(event, 'ai_gateways')">AI Gateways</button>
         <button class="tablinks" style="color: blue" onclick="openTab(event, 'agents')">AI App Agents</button>
         <button class="tablinks" style="color: blue" onclick="openTab(event, 'software_agents')">SWE Agents</button>
         <button class="tablinks" style="color: blue" onclick="openTab(event, 'tools_timeline')">Tools Timeline</button>
@@ -734,6 +810,35 @@
         <div id="content_agents" style="text-align: left;"></div>
     </div>
 
+    <div id="ai_gateways" class="tabcontent">
+        <div class="gateway-shell">
+            <h2>Enterprise AI Gateways</h2>
+            <p class="gateway-intro">Compare the services that control access to models, tools, and agents.
+                Select gateways to build a shortlist, then inspect the editions and sources behind each capability.</p>
+            <div class="gateway-filters">
+                <label for="gateway-search">Search<input id="gateway-search" type="search" placeholder="Name, provider, or capability…"></label>
+                <label for="gateway-category">Category<select id="gateway-category"><option value="">All categories</option></select></label>
+                <label for="gateway-deployment">Deployment<select id="gateway-deployment">
+                    <option value="">All deployments</option><option value="managed">Managed service</option>
+                    <option value="self_hosted">Self-hosted</option><option value="hybrid">Hybrid control/data planes</option>
+                </select></label>
+                <label for="gateway-capability">Required capability<select id="gateway-capability"><option value="">Any capability</option></select></label>
+                <button id="gateway-reset" type="button">Reset</button>
+            </div>
+            <div class="gateway-toolbar">
+                <p id="gateway-count" aria-live="polite"></p>
+                <button id="gateway-compare" type="button" aria-pressed="false" disabled>Compare selected (0)</button>
+                <button id="gateway-clear" type="button" disabled>Clear selection</button>
+            </div>
+            <p class="gateway-legend"><b>Available</b> applies to the stated edition. <b>Preview</b> is not general availability.
+                <b>Partial</b> means narrower scope or a separate integration. <b>Not verified</b> means the reviewed sources do not establish support.
+                Capability filters include Available and Preview. Administrative audit logs are separate from request traces.</p>
+            <div id="content_gateways"></div>
+            <p class="gateway-legend">Gateway location and upstream inference location are separate. Self-hosting a gateway does not keep requests to external models on premises.
+                Review region, retention, and edition requirements with the provider. <span id="gateway-reviewed"></span></p>
+        </div>
+    </div>
+
     <div id="software_agents" class="tabcontent" style="">
         <div id="content_software_agents" style="text-align: left;"></div>
     </div>
@@ -741,6 +846,7 @@
     <script>
         const data = "${data}".frontier_labs;
         const running = "${running}";
+        const gateways = "${gateways}";
         const agents = "${agents}";
         const softwareAgents = "${software_agents}";
         const toolsTimeline = "${tools_timeline}";
@@ -946,7 +1052,11 @@
                 autonomous_swe_agent: 'domain_agent_product.png',
                 ide_cli_coding_agent: 'logo.png',
                 enterprise_dev_platform_agent: 'audience.png',
-                code_review_quality_agent: 'clarity.png'
+                code_review_quality_agent: 'clarity.png',
+                dedicated_gateway: 'model_router_gateway.png',
+                api_management_gateway: 'model_router_gateway.png',
+                cloud_platform_gateway: 'model_router_gateway.png',
+                model_router: 'model_router_gateway.png'
             };
             return images[category] || category + '.png';
         }
@@ -975,6 +1085,7 @@
         function updateToolsTimeline(timeline) {
             const domains = [
                 { id: 'hosting', label: 'LLM hosting', inventory: running },
+                { id: 'ai_gateways', label: 'AI gateways', inventory: gateways },
                 { id: 'app_agents', label: 'App agents', inventory: agents },
                 { id: 'swe_agents', label: 'SWE agents', inventory: softwareAgents }
             ];
@@ -999,7 +1110,7 @@
 
             domains.forEach(domain => {
                 domain.inventory.categories.forEach((category, categoryIndex) => {
-                    const categoryName = displayCategoryName(category.category);
+                    const categoryName = category.label || displayCategoryName(category.category);
                     const categoryTitle = categoryName + ': ' + category.description;
                     const rowClass = categoryIndex === 0 ? ' class="tools-domain-start"' : '';
                     html += '<tr' + rowClass + '>';
@@ -1128,6 +1239,9 @@
             const groups = categoryGroups(categories);
 
             html += '<div style="padding: 20px">';
+            (list.related_sections || []).forEach(section => {
+                html += '<p class="related-section"><a href="#' + escapeHtml(section.id) + '">' + escapeHtml(section.label) + '</a> — ' + escapeHtml(section.description) + '</p>';
+            });
             html += '<table>';
             html += '<tr style="font-size: 80%; text-align: center">';
             groups.forEach(group => {
@@ -1159,14 +1273,17 @@
                 html += '<td style="vertical-align: top">';
                 list.options.filter(o => o.category === category.category).forEach(option => {
                     const optionUrl = option.url || ('https://google.com/search?q=' + encodeURIComponent(option.provider + ' ' + option.name));
-                    html += '<a target="_blank" href="' + optionUrl + '">'
                     html += '<div style="padding: 0px; margin: 8px; margin-bottom: 18px; border: 1px solid lightgrey; box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;">';
+                    html += '<a target="_blank" rel="noopener" href="' + escapeHtml(optionUrl) + '">';
                         html += '<div style="margin-bottom: 3px; background-color: #f8f8f8;padding: 2px">';
                         html += '<div style="lightgrey; vertical-align: middle; display: inline-block"><img src="assets/' + imageOf(option.provider, option.name) + '" style="vertical-align: middle; height: 26px; width: 26px; vertical-align: top; object-fit: contain;" onerror="this.onerror=null;this.src=\'assets/logo.png\';"></div>';
                         html += '<div style="vertical-align: middle; overflow: hidden; text-overflow: ellipsis; padding-left: 4px; display: inline-block; width: 80px; font-size: 60%; color: grey">' + option.provider + '</div>';
                         html += '</div>';
                         html += '<div style="padding: 4px; font-size: 80%">' + option.name + '</div>';
                     html += '</a>';
+                    (option.gateway_ids || []).forEach(id => {
+                        html += '<a class="gateway-related-link" href="#gateway=' + encodeURIComponent(id) + '">Gateway comparison →</a>';
+                    });
                     html += '</div>';
                 });
                 html += '</td>';
@@ -1178,12 +1295,168 @@
             document.getElementById('content_' + name).innerHTML = html;
         }
 
+        const gatewaySelection = new Set();
+        let gatewayCompareOnly = false;
+        let gatewayFocusId = '';
+        const gatewayLabels = {
+            available: 'Available', preview: 'Preview', partial: 'Partial', not_documented: 'Not verified',
+            managed: 'Managed service', self_hosted: 'Self-hosted', hybrid: 'Hybrid',
+            open_core: 'Open source + commercial', commercial: 'Commercial', managed_service: 'Managed service',
+            transition: 'Ownership transition', maintenance: 'Maintenance'
+        };
+
+        function gatewayEvidence(option, capability) {
+            const item = option.capabilities[capability.id];
+            const links = item.source_ids.map(id => {
+                const source = option.sources.find(s => s.id === id);
+                return '<a class="gateway-source" target="_blank" rel="noopener" href="' + escapeHtml(source.url) + '">' + escapeHtml(source.title) + '</a>';
+            }).join(' · ');
+            return '<div class="gateway-capability"><strong>' + escapeHtml(capability.label) + '</strong>' +
+                '<span class="gateway-status gateway-status-' + escapeHtml(item.status) + '">' + gatewayLabels[item.status] + '</span>' +
+                (item.edition ? '<span class="gateway-edition">' + escapeHtml(item.edition) + '</span>' : '') +
+                '<details><summary>Scope' + (links ? ' and sources' : '') + '</summary><p>' + escapeHtml(item.notes) + '</p>' + links + '</details></div>';
+        }
+
+        function updateGateways() {
+            const query = document.getElementById('gateway-search').value.toLowerCase().trim();
+            const category = document.getElementById('gateway-category').value;
+            const deployment = document.getElementById('gateway-deployment').value;
+            const capability = document.getElementById('gateway-capability').value;
+            const list = gateways.options.filter(option => {
+                const text = [option.name, option.provider, ...option.aliases, option.notes, option.edition_notes,
+                    option.deployment_notes, ...Object.values(option.capabilities).flatMap(c => [c.edition, c.notes])].join(' ').toLowerCase();
+                return (!gatewayFocusId || option.id === gatewayFocusId) &&
+                    (!query || text.includes(query)) && (!category || option.category === category) &&
+                    (!deployment || option.deployment_modes.includes(deployment)) &&
+                    (!capability || ['available', 'preview'].includes(option.capabilities[capability].status)) &&
+                    (!gatewayCompareOnly || gatewaySelection.has(option.id));
+            });
+            document.getElementById('gateway-count').textContent = list.length + ' of ' + gateways.options.length +
+                ' gateways' + (gatewayCompareOnly ? ' · selected only' : '') + ' · reviewed ' + gateways.updated_at;
+            const compare = document.getElementById('gateway-compare');
+            compare.textContent = gatewayCompareOnly ? 'Show all gateways' : 'Compare selected (' + gatewaySelection.size + ')';
+            compare.disabled = gatewaySelection.size === 0 && !gatewayCompareOnly;
+            compare.setAttribute('aria-pressed', String(gatewayCompareOnly));
+            document.getElementById('gateway-clear').disabled = gatewaySelection.size === 0;
+            if (!list.length) {
+                document.getElementById('content_gateways').innerHTML = '<p class="gateway-empty">No gateways match these filters. Use Reset to see all gateways.</p>';
+                return;
+            }
+            let html = '<div class="gateway-scroll" tabindex="0" role="region" aria-label="Gateway comparison; scroll horizontally for more capabilities">' +
+                '<table class="gateway-table"><caption class="visually-hidden">Enterprise AI gateway capabilities and editions, reviewed ' + escapeHtml(gateways.updated_at) + '</caption>' +
+                '<thead><tr><th scope="col">Gateway</th><th scope="col">Deployment</th><th scope="col">Access and spend</th>' +
+                '<th scope="col">Routing and safety</th><th scope="col">Audit and visibility</th><th scope="col">Tools and agents</th></tr></thead><tbody>';
+            list.forEach(option => {
+                const categoryLabel = gateways.categories.find(c => c.category === option.category).label;
+                html += '<tr data-gateway-id="' + escapeHtml(option.id) + '" data-selected="' + gatewaySelection.has(option.id) + '"><th scope="row">' +
+                    '<div class="gateway-heading"><img src="assets/' + escapeHtml(imageOf(option.provider, option.name)) + '" alt="" loading="lazy">' +
+                    '<a target="_blank" rel="noopener" href="' + escapeHtml(option.url) + '">' + escapeHtml(option.name) + '</a></div>' +
+                    '<div class="gateway-meta">' + escapeHtml(option.provider) + '<br>' + escapeHtml(categoryLabel) + '</div>';
+                if (option.status !== 'active') {
+                    html += '<span class="gateway-status gateway-status-' + escapeHtml(option.status) + '">' + (option.status === 'preview' ? 'Public beta' : gatewayLabels[option.status]) + '</span>';
+                }
+                html += '<label class="gateway-select"><input type="checkbox" id="select-' + escapeHtml(option.id) + '" data-gateway-select="' + escapeHtml(option.id) + '"' +
+                    (gatewaySelection.has(option.id) ? ' checked' : '') + ' aria-label="Select ' + escapeHtml(option.name) + ' for comparison">Select to compare</label>' +
+                    '<details><summary>About and sources</summary><p>' + escapeHtml(option.notes) + '</p><p>' + escapeHtml(option.edition_notes) + '</p>' +
+                    '<p>Reviewed ' + escapeHtml(option.verified_at) + ' · <a href="#gateway=' + encodeURIComponent(option.id) + '">Link to this gateway</a></p><ol class="gateway-sources">';
+                option.sources.forEach(source => {
+                    html += '<li><a target="_blank" rel="noopener" href="' + escapeHtml(source.url) + '">' + escapeHtml(source.title) + '</a>' +
+                        (source.date ? ' (' + escapeHtml(source.date) + ')' : '') +
+                        (source.availability === 'unavailable_at_review' ? ' — historical page unavailable; indexed announcement reviewed' : '') + '</li>';
+                });
+                html += '</ol></details></th><td><strong>' + option.deployment_modes.map(mode => gatewayLabels[mode]).join(' · ') + '</strong>' +
+                    '<p>' + escapeHtml(option.deployment_notes) + '</p><span class="gateway-edition">' + escapeHtml(gatewayLabels[option.license_model]) + '</span></td>';
+                for (let index = 0; index < gateways.capability_definitions.length; index += 2) {
+                    html += '<td>' + gatewayEvidence(option, gateways.capability_definitions[index]) +
+                        gatewayEvidence(option, gateways.capability_definitions[index + 1]) + '</td>';
+                }
+                html += '</tr>';
+            });
+            html += '</tbody></table></div>';
+            const focusedId = document.activeElement.id;
+            const oldScroll = document.querySelector('.gateway-scroll');
+            const position = oldScroll ? [oldScroll.scrollLeft, oldScroll.scrollTop] : [0, 0];
+            document.getElementById('content_gateways').innerHTML = html;
+            const scroll = document.querySelector('.gateway-scroll');
+            [scroll.scrollLeft, scroll.scrollTop] = position;
+            if (focusedId.startsWith('select-')) document.getElementById(focusedId)?.focus({ preventScroll: true });
+        }
+
+        function resetGatewayFilters() {
+            ['gateway-search', 'gateway-category', 'gateway-deployment', 'gateway-capability'].forEach(id => {
+                document.getElementById(id).value = '';
+            });
+            gatewayFocusId = '';
+        }
+
+        function navigateToGateway() {
+            if (location.hash !== '#ai_gateways' && !location.hash.startsWith('#gateway=')) return;
+            resetGatewayFilters();
+            gatewayCompareOnly = false;
+            const id = location.hash.slice('#gateway='.length);
+            const option = gateways.options.find(o => o.id === id);
+            if (option) {
+                gatewayFocusId = option.id;
+                document.getElementById('gateway-search').value = option.name;
+            }
+            openTab(null, 'ai_gateways');
+            updateGateways();
+        }
+
+        function initializeGateways() {
+            const category = document.getElementById('gateway-category');
+            gateways.categories.forEach(c => category.add(new Option(c.label, c.category)));
+            const capability = document.getElementById('gateway-capability');
+            gateways.capability_definitions.forEach(c => capability.add(new Option(c.label, c.id)));
+            ['gateway-search', 'gateway-category', 'gateway-deployment', 'gateway-capability'].forEach(id => {
+                document.getElementById(id).addEventListener(id === 'gateway-search' ? 'input' : 'change', () => {
+                    gatewayFocusId = '';
+                    updateGateways();
+                });
+            });
+            document.getElementById('gateway-reset').addEventListener('click', () => {
+                resetGatewayFilters();
+                gatewayCompareOnly = false;
+                updateGateways();
+            });
+            document.getElementById('gateway-compare').addEventListener('click', () => {
+                gatewayCompareOnly = !gatewayCompareOnly;
+                resetGatewayFilters();
+                updateGateways();
+            });
+            document.getElementById('gateway-clear').addEventListener('click', () => {
+                gatewaySelection.clear();
+                gatewayCompareOnly = false;
+                updateGateways();
+            });
+            document.getElementById('content_gateways').addEventListener('change', event => {
+                const id = event.target.dataset.gatewaySelect;
+                if (!id) return;
+                if (event.target.checked) gatewaySelection.add(id);
+                else gatewaySelection.delete(id);
+                if (!gatewaySelection.size) gatewayCompareOnly = false;
+                updateGateways();
+            });
+            document.getElementById('gateway-reviewed').textContent = 'Sources reviewed through ' + gateways.updated_at + '.';
+            document.addEventListener('click', event => {
+                const link = event.target.closest('a[href="#ai_gateways"], a[href^="#gateway="]');
+                if (!link || event.ctrlKey || event.metaKey || event.shiftKey || event.altKey) return;
+                event.preventDefault();
+                if (location.hash === link.getAttribute('href')) navigateToGateway();
+                else location.hash = link.getAttribute('href');
+            });
+            window.addEventListener('hashchange', navigateToGateway);
+            updateGateways();
+            navigateToGateway();
+        }
+
         update();
         updateLlmTimeline(data);
         updateToolsTimeline(toolsTimeline);
         updateRunning(running, 'running');
         updateRunning(agents, 'agents');
         updateRunning(softwareAgents, 'software_agents');
+        initializeGateways();
     </script>
 </body>
 
